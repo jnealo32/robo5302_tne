@@ -1,0 +1,24 @@
+[3.252s] Invoking command in '/home/tne/ros2_ws/src/lidar_stop': PYTHONPATH=/home/tne/ros2_ws/build/lidar_stop/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tne/ros2_ws/install/lidar_stop/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/lidar_stop build --build-base /home/tne/ros2_ws/build/lidar_stop/build install --record /home/tne/ros2_ws/build/lidar_stop/install.log --single-version-externally-managed install_data
+[4.630s] running egg_info
+[4.633s] writing ../../build/lidar_stop/lidar_stop.egg-info/PKG-INFO
+[4.634s] writing dependency_links to ../../build/lidar_stop/lidar_stop.egg-info/dependency_links.txt
+[4.636s] writing entry points to ../../build/lidar_stop/lidar_stop.egg-info/entry_points.txt
+[4.637s] writing requirements to ../../build/lidar_stop/lidar_stop.egg-info/requires.txt
+[4.638s] writing top-level names to ../../build/lidar_stop/lidar_stop.egg-info/top_level.txt
+[4.648s] reading manifest file '../../build/lidar_stop/lidar_stop.egg-info/SOURCES.txt'
+[4.653s] writing manifest file '../../build/lidar_stop/lidar_stop.egg-info/SOURCES.txt'
+[4.654s] running build
+[4.655s] running build_py
+[4.655s] copying lidar_stop/lidar_safety_controller.py -> /home/tne/ros2_ws/build/lidar_stop/build/lib/lidar_stop
+[4.658s] running install
+[4.659s] running install_lib
+[4.662s] copying /home/tne/ros2_ws/build/lidar_stop/build/lib/lidar_stop/lidar_safety_controller.py -> /home/tne/ros2_ws/install/lidar_stop/lib/python3.10/site-packages/lidar_stop
+[4.665s] byte-compiling /home/tne/ros2_ws/install/lidar_stop/lib/python3.10/site-packages/lidar_stop/lidar_safety_controller.py to lidar_safety_controller.cpython-310.pyc
+[4.669s] running install_data
+[4.670s] running install_egg_info
+[4.681s] removing '/home/tne/ros2_ws/install/lidar_stop/lib/python3.10/site-packages/lidar_stop-0.0.0-py3.10.egg-info' (and everything under it)
+[4.683s] Copying ../../build/lidar_stop/lidar_stop.egg-info to /home/tne/ros2_ws/install/lidar_stop/lib/python3.10/site-packages/lidar_stop-0.0.0-py3.10.egg-info
+[4.689s] running install_scripts
+[4.781s] Installing lidar_safety_controller script to /home/tne/ros2_ws/install/lidar_stop/lib/lidar_stop
+[4.783s] writing list of installed files to '/home/tne/ros2_ws/build/lidar_stop/install.log'
+[4.917s] Invoked command in '/home/tne/ros2_ws/src/lidar_stop' returned '0': PYTHONPATH=/home/tne/ros2_ws/build/lidar_stop/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tne/ros2_ws/install/lidar_stop/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/lidar_stop build --build-base /home/tne/ros2_ws/build/lidar_stop/build install --record /home/tne/ros2_ws/build/lidar_stop/install.log --single-version-externally-managed install_data

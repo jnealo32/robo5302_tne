@@ -1,0 +1,54 @@
+[3.090s] Invoking command in '/home/tne/ros2_ws/build/rplidar_ros': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/tne/ros2_ws/install/rover_controller:/opt/ros/humble /usr/bin/cmake --build /home/tne/ros2_ws/build/rplidar_ros -- -j4 -l4
+[3.636s] [ 47%] Built target rplidar_node
+[3.681s] [ 52%] Built target rplidar_client
+[3.714s] [100%] Built target rplidar_composition
+[3.840s] Invoked command in '/home/tne/ros2_ws/build/rplidar_ros' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/tne/ros2_ws/install/rover_controller:/opt/ros/humble /usr/bin/cmake --build /home/tne/ros2_ws/build/rplidar_ros -- -j4 -l4
+[3.843s] Invoking command in '/home/tne/ros2_ws/build/rplidar_ros': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/tne/ros2_ws/install/rover_controller:/opt/ros/humble /usr/bin/cmake --install /home/tne/ros2_ws/build/rplidar_ros
+[3.928s] -- Install configuration: ""
+[3.934s] -- Execute custom install script
+[3.940s] -- Up-to-date symlink: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/launch/rplidar_a1_launch.py
+[3.956s] -- Up-to-date symlink: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/launch/rplidar_a2m12_launch.py
+[3.956s] -- Up-to-date symlink: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/launch/rplidar_a2m7_launch.py
+[3.957s] -- Up-to-date symlink: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/launch/rplidar_a2m8_launch.py
+[3.958s] -- Up-to-date symlink: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/launch/rplidar_a3_launch.py
+[3.958s] -- Up-to-date symlink: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/launch/rplidar_c1_launch.py
+[3.959s] -- Up-to-date symlink: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/launch/rplidar_s1_launch.py
+[3.960s] -- Up-to-date symlink: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/launch/rplidar_s1_tcp_launch.py
+[3.960s] -- Up-to-date symlink: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/launch/rplidar_s2_launch.py
+[3.961s] -- Up-to-date symlink: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/launch/rplidar_s2e_launch.py
+[3.961s] -- Up-to-date symlink: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/launch/rplidar_s3_launch.py
+[3.993s] -- Up-to-date symlink: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/launch/rplidar_t1_launch.py
+[3.993s] -- Up-to-date symlink: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/launch/view_rplidar_a1_launch.py
+[3.994s] -- Up-to-date symlink: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/launch/view_rplidar_a2m12_launch.py
+[3.995s] -- Up-to-date symlink: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/launch/view_rplidar_a2m7_launch.py
+[4.002s] -- Up-to-date symlink: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/launch/view_rplidar_a2m8_launch.py
+[4.005s] -- Up-to-date symlink: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/launch/view_rplidar_a3_launch.py
+[4.008s] -- Up-to-date symlink: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/launch/view_rplidar_c1_launch.py
+[4.012s] -- Up-to-date symlink: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/launch/view_rplidar_s1_launch.py
+[4.015s] -- Up-to-date symlink: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/launch/view_rplidar_s1_tcp_launch.py
+[4.018s] -- Up-to-date symlink: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/launch/view_rplidar_s2_launch.py
+[4.021s] -- Up-to-date symlink: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/launch/view_rplidar_s2e_launch.py
+[4.025s] -- Up-to-date symlink: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/launch/view_rplidar_s3_launch.py
+[4.028s] -- Up-to-date symlink: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/launch/view_rplidar_t1_launch.py
+[4.032s] -- Up-to-date symlink: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/rviz/rplidar_ros.rviz
+[4.036s] -- Up-to-date symlink: /home/tne/ros2_ws/install/rplidar_ros/lib/rplidar_ros/rplidar_node
+[4.039s] -- Up-to-date symlink: /home/tne/ros2_ws/install/rplidar_ros/lib/rplidar_ros/rplidar_composition
+[4.041s] -- Up-to-date symlink: /home/tne/ros2_ws/install/rplidar_ros/lib/rplidar_ros/rplidar_client
+[4.049s] -- Up-to-date symlink: /home/tne/ros2_ws/install/rplidar_ros/share/ament_index/resource_index/package_run_dependencies/rplidar_ros
+[4.051s] -- Up-to-date symlink: /home/tne/ros2_ws/install/rplidar_ros/share/ament_index/resource_index/parent_prefix_path/rplidar_ros
+[4.055s] -- Up-to-date symlink: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/environment/ament_prefix_path.sh
+[4.061s] -- Up-to-date symlink: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/environment/ament_prefix_path.dsv
+[4.085s] -- Up-to-date symlink: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/environment/path.sh
+[4.088s] -- Up-to-date symlink: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/environment/path.dsv
+[4.088s] -- Up-to-date symlink: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/local_setup.bash
+[4.089s] -- Up-to-date symlink: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/local_setup.sh
+[4.090s] -- Up-to-date symlink: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/local_setup.zsh
+[4.090s] -- Up-to-date symlink: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/local_setup.dsv
+[4.091s] -- Symlinking: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/package.dsv
+[4.100s] -- Up-to-date symlink: /home/tne/ros2_ws/install/rplidar_ros/share/ament_index/resource_index/packages/rplidar_ros
+[4.106s] -- Up-to-date symlink: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/cmake/ament_cmake_export_dependencies-extras.cmake
+[4.113s] -- Up-to-date symlink: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/cmake/ament_cmake_export_include_directories-extras.cmake
+[4.115s] -- Up-to-date symlink: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/cmake/rplidar_rosConfig.cmake
+[4.124s] -- Up-to-date symlink: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/cmake/rplidar_rosConfig-version.cmake
+[4.126s] -- Up-to-date symlink: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/package.xml
+[4.129s] Invoked command in '/home/tne/ros2_ws/build/rplidar_ros' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/tne/ros2_ws/install/rover_controller:/opt/ros/humble /usr/bin/cmake --install /home/tne/ros2_ws/build/rplidar_ros

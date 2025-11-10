@@ -1,0 +1,3 @@
+[console_scripts]
+rs_color_tracker = rs_color.rs_color_tracking_node:main
+

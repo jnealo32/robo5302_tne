@@ -1,0 +1,433 @@
+[0.775s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.775s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=4, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0xffff99b52bc0>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0xffff99b52710>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0xffff99b52710>>, mixin_verb=('build',))
+[2.047s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[2.047s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[2.047s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[2.048s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[2.048s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[2.048s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[2.048s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/tne/ros2_ws'
+[2.049s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[2.049s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[2.050s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[2.050s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[2.050s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[2.050s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[2.051s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[2.051s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[2.051s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[2.156s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[2.156s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[2.157s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[2.157s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[2.157s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[2.158s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[2.158s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[2.158s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[2.159s] Level 1:colcon.colcon_core.package_identification:_identify(captured_frames) by extensions ['ignore', 'ignore_ament_install']
+[2.159s] Level 1:colcon.colcon_core.package_identification:_identify(captured_frames) by extension 'ignore'
+[2.160s] Level 1:colcon.colcon_core.package_identification:_identify(captured_frames) by extension 'ignore_ament_install'
+[2.160s] Level 1:colcon.colcon_core.package_identification:_identify(captured_frames) by extensions ['colcon_pkg']
+[2.160s] Level 1:colcon.colcon_core.package_identification:_identify(captured_frames) by extension 'colcon_pkg'
+[2.160s] Level 1:colcon.colcon_core.package_identification:_identify(captured_frames) by extensions ['colcon_meta']
+[2.160s] Level 1:colcon.colcon_core.package_identification:_identify(captured_frames) by extension 'colcon_meta'
+[2.161s] Level 1:colcon.colcon_core.package_identification:_identify(captured_frames) by extensions ['ros']
+[2.161s] Level 1:colcon.colcon_core.package_identification:_identify(captured_frames) by extension 'ros'
+[2.161s] Level 1:colcon.colcon_core.package_identification:_identify(captured_frames) by extensions ['cmake', 'python']
+[2.161s] Level 1:colcon.colcon_core.package_identification:_identify(captured_frames) by extension 'cmake'
+[2.162s] Level 1:colcon.colcon_core.package_identification:_identify(captured_frames) by extension 'python'
+[2.162s] Level 1:colcon.colcon_core.package_identification:_identify(captured_frames) by extensions ['python_setup_py']
+[2.162s] Level 1:colcon.colcon_core.package_identification:_identify(captured_frames) by extension 'python_setup_py'
+[2.163s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[2.163s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[2.163s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[2.164s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[2.165s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[2.165s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[2.165s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[2.166s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[2.166s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[2.166s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[2.166s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[2.167s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[2.167s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[2.167s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[2.167s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[2.168s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[2.168s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[2.168s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[2.168s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[2.168s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[2.169s] Level 1:colcon.colcon_core.package_identification:_identify(src/ROBO_rover) by extensions ['ignore', 'ignore_ament_install']
+[2.169s] Level 1:colcon.colcon_core.package_identification:_identify(src/ROBO_rover) by extension 'ignore'
+[2.169s] Level 1:colcon.colcon_core.package_identification:_identify(src/ROBO_rover) by extension 'ignore_ament_install'
+[2.170s] Level 1:colcon.colcon_core.package_identification:_identify(src/ROBO_rover) by extensions ['colcon_pkg']
+[2.170s] Level 1:colcon.colcon_core.package_identification:_identify(src/ROBO_rover) by extension 'colcon_pkg'
+[2.170s] Level 1:colcon.colcon_core.package_identification:_identify(src/ROBO_rover) by extensions ['colcon_meta']
+[2.170s] Level 1:colcon.colcon_core.package_identification:_identify(src/ROBO_rover) by extension 'colcon_meta'
+[2.170s] Level 1:colcon.colcon_core.package_identification:_identify(src/ROBO_rover) by extensions ['ros']
+[2.171s] Level 1:colcon.colcon_core.package_identification:_identify(src/ROBO_rover) by extension 'ros'
+[2.171s] Level 1:colcon.colcon_core.package_identification:_identify(src/ROBO_rover) by extensions ['cmake', 'python']
+[2.171s] Level 1:colcon.colcon_core.package_identification:_identify(src/ROBO_rover) by extension 'cmake'
+[2.171s] Level 1:colcon.colcon_core.package_identification:_identify(src/ROBO_rover) by extension 'python'
+[2.172s] Level 1:colcon.colcon_core.package_identification:_identify(src/ROBO_rover) by extensions ['python_setup_py']
+[2.172s] Level 1:colcon.colcon_core.package_identification:_identify(src/ROBO_rover) by extension 'python_setup_py'
+[2.172s] Level 1:colcon.colcon_core.package_identification:_identify(src/lidar_stop) by extensions ['ignore', 'ignore_ament_install']
+[2.173s] Level 1:colcon.colcon_core.package_identification:_identify(src/lidar_stop) by extension 'ignore'
+[2.173s] Level 1:colcon.colcon_core.package_identification:_identify(src/lidar_stop) by extension 'ignore_ament_install'
+[2.173s] Level 1:colcon.colcon_core.package_identification:_identify(src/lidar_stop) by extensions ['colcon_pkg']
+[2.173s] Level 1:colcon.colcon_core.package_identification:_identify(src/lidar_stop) by extension 'colcon_pkg'
+[2.173s] Level 1:colcon.colcon_core.package_identification:_identify(src/lidar_stop) by extensions ['colcon_meta']
+[2.173s] Level 1:colcon.colcon_core.package_identification:_identify(src/lidar_stop) by extension 'colcon_meta'
+[2.174s] Level 1:colcon.colcon_core.package_identification:_identify(src/lidar_stop) by extensions ['ros']
+[2.174s] Level 1:colcon.colcon_core.package_identification:_identify(src/lidar_stop) by extension 'ros'
+[2.193s] DEBUG:colcon.colcon_core.package_identification:Package 'src/lidar_stop' with type 'ros.ament_python' and name 'lidar_stop'
+[2.194s] Level 1:colcon.colcon_core.package_identification:_identify(src/lidar_test) by extensions ['ignore', 'ignore_ament_install']
+[2.195s] Level 1:colcon.colcon_core.package_identification:_identify(src/lidar_test) by extension 'ignore'
+[2.195s] Level 1:colcon.colcon_core.package_identification:_identify(src/lidar_test) by extension 'ignore_ament_install'
+[2.196s] Level 1:colcon.colcon_core.package_identification:_identify(src/lidar_test) by extensions ['colcon_pkg']
+[2.196s] Level 1:colcon.colcon_core.package_identification:_identify(src/lidar_test) by extension 'colcon_pkg'
+[2.196s] Level 1:colcon.colcon_core.package_identification:_identify(src/lidar_test) by extensions ['colcon_meta']
+[2.197s] Level 1:colcon.colcon_core.package_identification:_identify(src/lidar_test) by extension 'colcon_meta'
+[2.197s] Level 1:colcon.colcon_core.package_identification:_identify(src/lidar_test) by extensions ['ros']
+[2.197s] Level 1:colcon.colcon_core.package_identification:_identify(src/lidar_test) by extension 'ros'
+[2.201s] DEBUG:colcon.colcon_core.package_identification:Package 'src/lidar_test' with type 'ros.ament_python' and name 'lidar_test'
+[2.201s] Level 1:colcon.colcon_core.package_identification:_identify(src/robo_rover) by extensions ['ignore', 'ignore_ament_install']
+[2.202s] Level 1:colcon.colcon_core.package_identification:_identify(src/robo_rover) by extension 'ignore'
+[2.202s] Level 1:colcon.colcon_core.package_identification:_identify(src/robo_rover) by extension 'ignore_ament_install'
+[2.202s] Level 1:colcon.colcon_core.package_identification:_identify(src/robo_rover) by extensions ['colcon_pkg']
+[2.202s] Level 1:colcon.colcon_core.package_identification:_identify(src/robo_rover) by extension 'colcon_pkg'
+[2.203s] Level 1:colcon.colcon_core.package_identification:_identify(src/robo_rover) by extensions ['colcon_meta']
+[2.203s] Level 1:colcon.colcon_core.package_identification:_identify(src/robo_rover) by extension 'colcon_meta'
+[2.203s] Level 1:colcon.colcon_core.package_identification:_identify(src/robo_rover) by extensions ['ros']
+[2.203s] Level 1:colcon.colcon_core.package_identification:_identify(src/robo_rover) by extension 'ros'
+[2.207s] DEBUG:colcon.colcon_core.package_identification:Package 'src/robo_rover' with type 'ros.ament_cmake' and name 'robo_rover'
+[2.208s] Level 1:colcon.colcon_core.package_identification:_identify(src/rover_controller) by extensions ['ignore', 'ignore_ament_install']
+[2.208s] Level 1:colcon.colcon_core.package_identification:_identify(src/rover_controller) by extension 'ignore'
+[2.209s] Level 1:colcon.colcon_core.package_identification:_identify(src/rover_controller) by extension 'ignore_ament_install'
+[2.209s] Level 1:colcon.colcon_core.package_identification:_identify(src/rover_controller) by extensions ['colcon_pkg']
+[2.209s] Level 1:colcon.colcon_core.package_identification:_identify(src/rover_controller) by extension 'colcon_pkg'
+[2.209s] Level 1:colcon.colcon_core.package_identification:_identify(src/rover_controller) by extensions ['colcon_meta']
+[2.209s] Level 1:colcon.colcon_core.package_identification:_identify(src/rover_controller) by extension 'colcon_meta'
+[2.210s] Level 1:colcon.colcon_core.package_identification:_identify(src/rover_controller) by extensions ['ros']
+[2.210s] Level 1:colcon.colcon_core.package_identification:_identify(src/rover_controller) by extension 'ros'
+[2.213s] DEBUG:colcon.colcon_core.package_identification:Package 'src/rover_controller' with type 'ros.ament_python' and name 'rover_controller'
+[2.213s] Level 1:colcon.colcon_core.package_identification:_identify(src/rplidar_ros) by extensions ['ignore', 'ignore_ament_install']
+[2.214s] Level 1:colcon.colcon_core.package_identification:_identify(src/rplidar_ros) by extension 'ignore'
+[2.214s] Level 1:colcon.colcon_core.package_identification:_identify(src/rplidar_ros) by extension 'ignore_ament_install'
+[2.214s] Level 1:colcon.colcon_core.package_identification:_identify(src/rplidar_ros) by extensions ['colcon_pkg']
+[2.215s] Level 1:colcon.colcon_core.package_identification:_identify(src/rplidar_ros) by extension 'colcon_pkg'
+[2.215s] Level 1:colcon.colcon_core.package_identification:_identify(src/rplidar_ros) by extensions ['colcon_meta']
+[2.215s] Level 1:colcon.colcon_core.package_identification:_identify(src/rplidar_ros) by extension 'colcon_meta'
+[2.215s] Level 1:colcon.colcon_core.package_identification:_identify(src/rplidar_ros) by extensions ['ros']
+[2.215s] Level 1:colcon.colcon_core.package_identification:_identify(src/rplidar_ros) by extension 'ros'
+[2.219s] DEBUG:colcon.colcon_core.package_identification:Package 'src/rplidar_ros' with type 'ros.ament_cmake' and name 'rplidar_ros'
+[2.220s] Level 1:colcon.colcon_core.package_identification:_identify(src/rs_color) by extensions ['ignore', 'ignore_ament_install']
+[2.220s] Level 1:colcon.colcon_core.package_identification:_identify(src/rs_color) by extension 'ignore'
+[2.220s] Level 1:colcon.colcon_core.package_identification:_identify(src/rs_color) by extension 'ignore_ament_install'
+[2.221s] Level 1:colcon.colcon_core.package_identification:_identify(src/rs_color) by extensions ['colcon_pkg']
+[2.221s] Level 1:colcon.colcon_core.package_identification:_identify(src/rs_color) by extension 'colcon_pkg'
+[2.221s] Level 1:colcon.colcon_core.package_identification:_identify(src/rs_color) by extensions ['colcon_meta']
+[2.221s] Level 1:colcon.colcon_core.package_identification:_identify(src/rs_color) by extension 'colcon_meta'
+[2.221s] Level 1:colcon.colcon_core.package_identification:_identify(src/rs_color) by extensions ['ros']
+[2.221s] Level 1:colcon.colcon_core.package_identification:_identify(src/rs_color) by extension 'ros'
+[2.224s] DEBUG:colcon.colcon_core.package_identification:Package 'src/rs_color' with type 'ros.ament_python' and name 'rs_color'
+[2.224s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[2.225s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[2.225s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[2.225s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[2.225s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[2.438s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[2.439s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[2.455s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 6 installed packages in /home/tne/ros2_ws/install
+[2.465s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 271 installed packages in /opt/ros/humble
+[2.471s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[2.647s] Level 5:colcon.colcon_core.verb:set package 'lidar_stop' build argument 'cmake_args' from command line to 'None'
+[2.647s] Level 5:colcon.colcon_core.verb:set package 'lidar_stop' build argument 'cmake_target' from command line to 'None'
+[2.647s] Level 5:colcon.colcon_core.verb:set package 'lidar_stop' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[2.647s] Level 5:colcon.colcon_core.verb:set package 'lidar_stop' build argument 'cmake_clean_cache' from command line to 'False'
+[2.648s] Level 5:colcon.colcon_core.verb:set package 'lidar_stop' build argument 'cmake_clean_first' from command line to 'False'
+[2.648s] Level 5:colcon.colcon_core.verb:set package 'lidar_stop' build argument 'cmake_force_configure' from command line to 'False'
+[2.648s] Level 5:colcon.colcon_core.verb:set package 'lidar_stop' build argument 'ament_cmake_args' from command line to 'None'
+[2.648s] Level 5:colcon.colcon_core.verb:set package 'lidar_stop' build argument 'catkin_cmake_args' from command line to 'None'
+[2.648s] Level 5:colcon.colcon_core.verb:set package 'lidar_stop' build argument 'catkin_skip_building_tests' from command line to 'False'
+[2.648s] DEBUG:colcon.colcon_core.verb:Building package 'lidar_stop' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/tne/ros2_ws/build/lidar_stop', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/tne/ros2_ws/install/lidar_stop', 'merge_install': False, 'path': '/home/tne/ros2_ws/src/lidar_stop', 'symlink_install': False, 'test_result_base': None}
+[2.650s] Level 5:colcon.colcon_core.verb:set package 'lidar_test' build argument 'cmake_args' from command line to 'None'
+[2.650s] Level 5:colcon.colcon_core.verb:set package 'lidar_test' build argument 'cmake_target' from command line to 'None'
+[2.650s] Level 5:colcon.colcon_core.verb:set package 'lidar_test' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[2.650s] Level 5:colcon.colcon_core.verb:set package 'lidar_test' build argument 'cmake_clean_cache' from command line to 'False'
+[2.650s] Level 5:colcon.colcon_core.verb:set package 'lidar_test' build argument 'cmake_clean_first' from command line to 'False'
+[2.650s] Level 5:colcon.colcon_core.verb:set package 'lidar_test' build argument 'cmake_force_configure' from command line to 'False'
+[2.650s] Level 5:colcon.colcon_core.verb:set package 'lidar_test' build argument 'ament_cmake_args' from command line to 'None'
+[2.651s] Level 5:colcon.colcon_core.verb:set package 'lidar_test' build argument 'catkin_cmake_args' from command line to 'None'
+[2.651s] Level 5:colcon.colcon_core.verb:set package 'lidar_test' build argument 'catkin_skip_building_tests' from command line to 'False'
+[2.651s] DEBUG:colcon.colcon_core.verb:Building package 'lidar_test' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/tne/ros2_ws/build/lidar_test', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/tne/ros2_ws/install/lidar_test', 'merge_install': False, 'path': '/home/tne/ros2_ws/src/lidar_test', 'symlink_install': False, 'test_result_base': None}
+[2.652s] Level 5:colcon.colcon_core.verb:set package 'robo_rover' build argument 'cmake_args' from command line to 'None'
+[2.653s] Level 5:colcon.colcon_core.verb:set package 'robo_rover' build argument 'cmake_target' from command line to 'None'
+[2.653s] Level 5:colcon.colcon_core.verb:set package 'robo_rover' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[2.653s] Level 5:colcon.colcon_core.verb:set package 'robo_rover' build argument 'cmake_clean_cache' from command line to 'False'
+[2.653s] Level 5:colcon.colcon_core.verb:set package 'robo_rover' build argument 'cmake_clean_first' from command line to 'False'
+[2.653s] Level 5:colcon.colcon_core.verb:set package 'robo_rover' build argument 'cmake_force_configure' from command line to 'False'
+[2.653s] Level 5:colcon.colcon_core.verb:set package 'robo_rover' build argument 'ament_cmake_args' from command line to 'None'
+[2.653s] Level 5:colcon.colcon_core.verb:set package 'robo_rover' build argument 'catkin_cmake_args' from command line to 'None'
+[2.653s] Level 5:colcon.colcon_core.verb:set package 'robo_rover' build argument 'catkin_skip_building_tests' from command line to 'False'
+[2.653s] DEBUG:colcon.colcon_core.verb:Building package 'robo_rover' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/tne/ros2_ws/build/robo_rover', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/tne/ros2_ws/install/robo_rover', 'merge_install': False, 'path': '/home/tne/ros2_ws/src/robo_rover', 'symlink_install': False, 'test_result_base': None}
+[2.655s] Level 5:colcon.colcon_core.verb:set package 'rover_controller' build argument 'cmake_args' from command line to 'None'
+[2.655s] Level 5:colcon.colcon_core.verb:set package 'rover_controller' build argument 'cmake_target' from command line to 'None'
+[2.655s] Level 5:colcon.colcon_core.verb:set package 'rover_controller' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[2.655s] Level 5:colcon.colcon_core.verb:set package 'rover_controller' build argument 'cmake_clean_cache' from command line to 'False'
+[2.655s] Level 5:colcon.colcon_core.verb:set package 'rover_controller' build argument 'cmake_clean_first' from command line to 'False'
+[2.656s] Level 5:colcon.colcon_core.verb:set package 'rover_controller' build argument 'cmake_force_configure' from command line to 'False'
+[2.656s] Level 5:colcon.colcon_core.verb:set package 'rover_controller' build argument 'ament_cmake_args' from command line to 'None'
+[2.656s] Level 5:colcon.colcon_core.verb:set package 'rover_controller' build argument 'catkin_cmake_args' from command line to 'None'
+[2.656s] Level 5:colcon.colcon_core.verb:set package 'rover_controller' build argument 'catkin_skip_building_tests' from command line to 'False'
+[2.656s] DEBUG:colcon.colcon_core.verb:Building package 'rover_controller' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/tne/ros2_ws/build/rover_controller', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/tne/ros2_ws/install/rover_controller', 'merge_install': False, 'path': '/home/tne/ros2_ws/src/rover_controller', 'symlink_install': False, 'test_result_base': None}
+[2.658s] Level 5:colcon.colcon_core.verb:set package 'rplidar_ros' build argument 'cmake_args' from command line to 'None'
+[2.658s] Level 5:colcon.colcon_core.verb:set package 'rplidar_ros' build argument 'cmake_target' from command line to 'None'
+[2.658s] Level 5:colcon.colcon_core.verb:set package 'rplidar_ros' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[2.658s] Level 5:colcon.colcon_core.verb:set package 'rplidar_ros' build argument 'cmake_clean_cache' from command line to 'False'
+[2.658s] Level 5:colcon.colcon_core.verb:set package 'rplidar_ros' build argument 'cmake_clean_first' from command line to 'False'
+[2.658s] Level 5:colcon.colcon_core.verb:set package 'rplidar_ros' build argument 'cmake_force_configure' from command line to 'False'
+[2.659s] Level 5:colcon.colcon_core.verb:set package 'rplidar_ros' build argument 'ament_cmake_args' from command line to 'None'
+[2.659s] Level 5:colcon.colcon_core.verb:set package 'rplidar_ros' build argument 'catkin_cmake_args' from command line to 'None'
+[2.659s] Level 5:colcon.colcon_core.verb:set package 'rplidar_ros' build argument 'catkin_skip_building_tests' from command line to 'False'
+[2.659s] DEBUG:colcon.colcon_core.verb:Building package 'rplidar_ros' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/tne/ros2_ws/build/rplidar_ros', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/tne/ros2_ws/install/rplidar_ros', 'merge_install': False, 'path': '/home/tne/ros2_ws/src/rplidar_ros', 'symlink_install': False, 'test_result_base': None}
+[2.661s] Level 5:colcon.colcon_core.verb:set package 'rs_color' build argument 'cmake_args' from command line to 'None'
+[2.661s] Level 5:colcon.colcon_core.verb:set package 'rs_color' build argument 'cmake_target' from command line to 'None'
+[2.661s] Level 5:colcon.colcon_core.verb:set package 'rs_color' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[2.661s] Level 5:colcon.colcon_core.verb:set package 'rs_color' build argument 'cmake_clean_cache' from command line to 'False'
+[2.661s] Level 5:colcon.colcon_core.verb:set package 'rs_color' build argument 'cmake_clean_first' from command line to 'False'
+[2.661s] Level 5:colcon.colcon_core.verb:set package 'rs_color' build argument 'cmake_force_configure' from command line to 'False'
+[2.661s] Level 5:colcon.colcon_core.verb:set package 'rs_color' build argument 'ament_cmake_args' from command line to 'None'
+[2.661s] Level 5:colcon.colcon_core.verb:set package 'rs_color' build argument 'catkin_cmake_args' from command line to 'None'
+[2.662s] Level 5:colcon.colcon_core.verb:set package 'rs_color' build argument 'catkin_skip_building_tests' from command line to 'False'
+[2.662s] DEBUG:colcon.colcon_core.verb:Building package 'rs_color' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/tne/ros2_ws/build/rs_color', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/tne/ros2_ws/install/rs_color', 'merge_install': False, 'path': '/home/tne/ros2_ws/src/rs_color', 'symlink_install': False, 'test_result_base': None}
+[2.662s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[2.666s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[2.667s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/tne/ros2_ws/src/lidar_stop' with build type 'ament_python'
+[2.668s] Level 1:colcon.colcon_core.shell:create_environment_hook('lidar_stop', 'ament_prefix_path')
+[2.690s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[2.691s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tne/ros2_ws/install/lidar_stop/share/lidar_stop/hook/ament_prefix_path.ps1'
+[2.695s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/tne/ros2_ws/install/lidar_stop/share/lidar_stop/hook/ament_prefix_path.dsv'
+[2.699s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tne/ros2_ws/install/lidar_stop/share/lidar_stop/hook/ament_prefix_path.sh'
+[2.704s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.705s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.728s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/tne/ros2_ws/src/lidar_test' with build type 'ament_python'
+[2.730s] Level 1:colcon.colcon_core.shell:create_environment_hook('lidar_test', 'ament_prefix_path')
+[2.732s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tne/ros2_ws/install/lidar_test/share/lidar_test/hook/ament_prefix_path.ps1'
+[2.735s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/tne/ros2_ws/install/lidar_test/share/lidar_test/hook/ament_prefix_path.dsv'
+[2.740s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tne/ros2_ws/install/lidar_test/share/lidar_test/hook/ament_prefix_path.sh'
+[2.744s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.744s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.767s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/tne/ros2_ws/src/robo_rover' with build type 'ament_cmake'
+[2.768s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/tne/ros2_ws/src/robo_rover'
+[2.770s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.770s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.791s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/tne/ros2_ws/src/rover_controller' with build type 'ament_python'
+[2.793s] Level 1:colcon.colcon_core.shell:create_environment_hook('rover_controller', 'ament_prefix_path')
+[2.794s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tne/ros2_ws/install/rover_controller/share/rover_controller/hook/ament_prefix_path.ps1'
+[2.796s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/tne/ros2_ws/install/rover_controller/share/rover_controller/hook/ament_prefix_path.dsv'
+[2.801s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tne/ros2_ws/install/rover_controller/share/rover_controller/hook/ament_prefix_path.sh'
+[2.805s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.805s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[4.131s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/tne/ros2_ws/src/lidar_stop'
+[4.132s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[4.132s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[5.480s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/tne/ros2_ws/src/lidar_test'
+[5.481s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[5.482s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[5.518s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/tne/ros2_ws/build/robo_rover': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/tne/ros2_ws/install/rs_color:/home/tne/ros2_ws/install/rover_controller:/home/tne/ros2_ws/install/lidar_test:/home/tne/ros2_ws/install/lidar_stop:/opt/ros/humble /usr/bin/cmake --build /home/tne/ros2_ws/build/robo_rover -- -j4 -l4
+[7.093s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/tne/ros2_ws/src/rover_controller'
+[7.094s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[7.094s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[10.111s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/tne/ros2_ws/src/lidar_stop': PYTHONPATH=/home/tne/ros2_ws/build/lidar_stop/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tne/ros2_ws/install/lidar_stop/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/lidar_stop build --build-base /home/tne/ros2_ws/build/lidar_stop/build install --record /home/tne/ros2_ws/build/lidar_stop/install.log --single-version-externally-managed install_data
+[10.123s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/tne/ros2_ws/src/lidar_test': PYTHONPATH=/home/tne/ros2_ws/build/lidar_test/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tne/ros2_ws/install/lidar_test/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/lidar_test build --build-base /home/tne/ros2_ws/build/lidar_test/build install --record /home/tne/ros2_ws/build/lidar_test/install.log --single-version-externally-managed install_data
+[10.139s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/tne/ros2_ws/src/rover_controller': PYTHONPATH=/home/tne/ros2_ws/build/rover_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tne/ros2_ws/install/rover_controller/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/rover_controller build --build-base /home/tne/ros2_ws/build/rover_controller/build install --record /home/tne/ros2_ws/build/rover_controller/install.log --single-version-externally-managed install_data
+[11.711s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/tne/ros2_ws/build/robo_rover' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/tne/ros2_ws/install/rs_color:/home/tne/ros2_ws/install/rover_controller:/home/tne/ros2_ws/install/lidar_test:/home/tne/ros2_ws/install/lidar_stop:/opt/ros/humble /usr/bin/cmake --build /home/tne/ros2_ws/build/robo_rover -- -j4 -l4
+[11.767s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/tne/ros2_ws/build/robo_rover': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/tne/ros2_ws/install/rs_color:/home/tne/ros2_ws/install/rover_controller:/home/tne/ros2_ws/install/lidar_test:/home/tne/ros2_ws/install/lidar_stop:/opt/ros/humble /usr/bin/cmake --install /home/tne/ros2_ws/build/robo_rover
+[12.167s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(robo_rover)
+[12.173s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/tne/ros2_ws/build/robo_rover' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/tne/ros2_ws/install/rs_color:/home/tne/ros2_ws/install/rover_controller:/home/tne/ros2_ws/install/lidar_test:/home/tne/ros2_ws/install/lidar_stop:/opt/ros/humble /usr/bin/cmake --install /home/tne/ros2_ws/build/robo_rover
+[12.212s] Level 1:colcon.colcon_core.environment:checking '/home/tne/ros2_ws/install/robo_rover' for CMake module files
+[12.228s] Level 1:colcon.colcon_core.environment:checking '/home/tne/ros2_ws/install/robo_rover' for CMake config files
+[12.250s] Level 1:colcon.colcon_core.shell:create_environment_hook('robo_rover', 'cmake_prefix_path')
+[12.255s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tne/ros2_ws/install/robo_rover/share/robo_rover/hook/cmake_prefix_path.ps1'
+[12.260s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/tne/ros2_ws/install/robo_rover/share/robo_rover/hook/cmake_prefix_path.dsv'
+[12.289s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tne/ros2_ws/install/robo_rover/share/robo_rover/hook/cmake_prefix_path.sh'
+[12.373s] Level 1:colcon.colcon_core.environment:checking '/home/tne/ros2_ws/install/robo_rover/lib'
+[12.375s] Level 1:colcon.colcon_core.environment:checking '/home/tne/ros2_ws/install/robo_rover/bin'
+[12.376s] Level 1:colcon.colcon_core.environment:checking '/home/tne/ros2_ws/install/robo_rover/lib/pkgconfig/robo_rover.pc'
+[12.377s] Level 1:colcon.colcon_core.environment:checking '/home/tne/ros2_ws/install/robo_rover/lib/python3.10/site-packages'
+[12.382s] Level 1:colcon.colcon_core.environment:checking '/home/tne/ros2_ws/install/robo_rover/bin'
+[12.387s] INFO:colcon.colcon_core.shell:Creating package script '/home/tne/ros2_ws/install/robo_rover/share/robo_rover/package.ps1'
+[12.396s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/tne/ros2_ws/install/robo_rover/share/robo_rover/package.dsv'
+[12.402s] INFO:colcon.colcon_core.shell:Creating package script '/home/tne/ros2_ws/install/robo_rover/share/robo_rover/package.sh'
+[12.410s] INFO:colcon.colcon_core.shell:Creating package script '/home/tne/ros2_ws/install/robo_rover/share/robo_rover/package.bash'
+[12.421s] INFO:colcon.colcon_core.shell:Creating package script '/home/tne/ros2_ws/install/robo_rover/share/robo_rover/package.zsh'
+[12.428s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/tne/ros2_ws/install/robo_rover/share/colcon-core/packages/robo_rover)
+[12.435s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(robo_rover)
+[12.437s] Level 1:colcon.colcon_core.environment:checking '/home/tne/ros2_ws/install/robo_rover' for CMake module files
+[12.441s] Level 1:colcon.colcon_core.environment:checking '/home/tne/ros2_ws/install/robo_rover' for CMake config files
+[12.450s] Level 1:colcon.colcon_core.shell:create_environment_hook('robo_rover', 'cmake_prefix_path')
+[12.452s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tne/ros2_ws/install/robo_rover/share/robo_rover/hook/cmake_prefix_path.ps1'
+[12.456s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/tne/ros2_ws/install/robo_rover/share/robo_rover/hook/cmake_prefix_path.dsv'
+[12.460s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tne/ros2_ws/install/robo_rover/share/robo_rover/hook/cmake_prefix_path.sh'
+[12.465s] Level 1:colcon.colcon_core.environment:checking '/home/tne/ros2_ws/install/robo_rover/lib'
+[12.467s] Level 1:colcon.colcon_core.environment:checking '/home/tne/ros2_ws/install/robo_rover/bin'
+[12.467s] Level 1:colcon.colcon_core.environment:checking '/home/tne/ros2_ws/install/robo_rover/lib/pkgconfig/robo_rover.pc'
+[12.468s] Level 1:colcon.colcon_core.environment:checking '/home/tne/ros2_ws/install/robo_rover/lib/python3.10/site-packages'
+[12.470s] Level 1:colcon.colcon_core.environment:checking '/home/tne/ros2_ws/install/robo_rover/bin'
+[12.472s] INFO:colcon.colcon_core.shell:Creating package script '/home/tne/ros2_ws/install/robo_rover/share/robo_rover/package.ps1'
+[12.475s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/tne/ros2_ws/install/robo_rover/share/robo_rover/package.dsv'
+[12.478s] INFO:colcon.colcon_core.shell:Creating package script '/home/tne/ros2_ws/install/robo_rover/share/robo_rover/package.sh'
+[12.481s] INFO:colcon.colcon_core.shell:Creating package script '/home/tne/ros2_ws/install/robo_rover/share/robo_rover/package.bash'
+[12.485s] INFO:colcon.colcon_core.shell:Creating package script '/home/tne/ros2_ws/install/robo_rover/share/robo_rover/package.zsh'
+[12.488s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/tne/ros2_ws/install/robo_rover/share/colcon-core/packages/robo_rover)
+[12.493s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/tne/ros2_ws/src/rplidar_ros' with build type 'ament_cmake'
+[12.495s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/tne/ros2_ws/src/rplidar_ros'
+[12.496s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[12.497s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[12.538s] Level 1:colcon.colcon_core.environment:checking '/home/tne/ros2_ws/install/lidar_stop' for CMake module files
+[12.544s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/tne/ros2_ws/src/lidar_stop' returned '0': PYTHONPATH=/home/tne/ros2_ws/build/lidar_stop/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tne/ros2_ws/install/lidar_stop/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/lidar_stop build --build-base /home/tne/ros2_ws/build/lidar_stop/build install --record /home/tne/ros2_ws/build/lidar_stop/install.log --single-version-externally-managed install_data
+[12.546s] Level 1:colcon.colcon_core.environment:checking '/home/tne/ros2_ws/install/lidar_stop' for CMake config files
+[12.567s] Level 1:colcon.colcon_core.environment:checking '/home/tne/ros2_ws/install/lidar_stop/lib'
+[12.576s] Level 1:colcon.colcon_core.environment:checking '/home/tne/ros2_ws/install/lidar_stop/bin'
+[12.579s] Level 1:colcon.colcon_core.environment:checking '/home/tne/ros2_ws/install/lidar_stop/lib/pkgconfig/lidar_stop.pc'
+[12.583s] Level 1:colcon.colcon_core.environment:checking '/home/tne/ros2_ws/install/lidar_stop/lib/python3.10/site-packages'
+[12.588s] Level 1:colcon.colcon_core.shell:create_environment_hook('lidar_stop', 'pythonpath')
+[12.592s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tne/ros2_ws/install/lidar_stop/share/lidar_stop/hook/pythonpath.ps1'
+[12.609s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/tne/ros2_ws/install/lidar_stop/share/lidar_stop/hook/pythonpath.dsv'
+[12.630s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tne/ros2_ws/install/lidar_stop/share/lidar_stop/hook/pythonpath.sh'
+[12.640s] Level 1:colcon.colcon_core.environment:checking '/home/tne/ros2_ws/install/lidar_stop/bin'
+[12.641s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(lidar_stop)
+[12.644s] INFO:colcon.colcon_core.shell:Creating package script '/home/tne/ros2_ws/install/lidar_stop/share/lidar_stop/package.ps1'
+[12.652s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/tne/ros2_ws/install/lidar_stop/share/lidar_stop/package.dsv'
+[12.658s] INFO:colcon.colcon_core.shell:Creating package script '/home/tne/ros2_ws/install/lidar_stop/share/lidar_stop/package.sh'
+[12.671s] INFO:colcon.colcon_core.shell:Creating package script '/home/tne/ros2_ws/install/lidar_stop/share/lidar_stop/package.bash'
+[12.680s] INFO:colcon.colcon_core.shell:Creating package script '/home/tne/ros2_ws/install/lidar_stop/share/lidar_stop/package.zsh'
+[12.690s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/tne/ros2_ws/install/lidar_stop/share/colcon-core/packages/lidar_stop)
+[12.696s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/tne/ros2_ws/src/rs_color' with build type 'ament_python'
+[12.698s] Level 1:colcon.colcon_core.shell:create_environment_hook('rs_color', 'ament_prefix_path')
+[12.700s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tne/ros2_ws/install/rs_color/share/rs_color/hook/ament_prefix_path.ps1'
+[12.706s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/tne/ros2_ws/install/rs_color/share/rs_color/hook/ament_prefix_path.dsv'
+[12.714s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tne/ros2_ws/install/rs_color/share/rs_color/hook/ament_prefix_path.sh'
+[12.724s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[12.725s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[12.810s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/tne/ros2_ws/build/rplidar_ros': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/tne/ros2_ws/install/rs_color:/home/tne/ros2_ws/install/rover_controller:/home/tne/ros2_ws/install/lidar_test:/home/tne/ros2_ws/install/lidar_stop:/opt/ros/humble /usr/bin/cmake --build /home/tne/ros2_ws/build/rplidar_ros -- -j4 -l4
+[12.815s] Level 1:colcon.colcon_core.environment:checking '/home/tne/ros2_ws/install/lidar_test' for CMake module files
+[12.819s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/tne/ros2_ws/src/lidar_test' returned '0': PYTHONPATH=/home/tne/ros2_ws/build/lidar_test/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tne/ros2_ws/install/lidar_test/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/lidar_test build --build-base /home/tne/ros2_ws/build/lidar_test/build install --record /home/tne/ros2_ws/build/lidar_test/install.log --single-version-externally-managed install_data
+[12.823s] Level 1:colcon.colcon_core.environment:checking '/home/tne/ros2_ws/install/lidar_test' for CMake config files
+[12.827s] Level 1:colcon.colcon_core.environment:checking '/home/tne/ros2_ws/install/lidar_test/lib'
+[12.828s] Level 1:colcon.colcon_core.environment:checking '/home/tne/ros2_ws/install/lidar_test/bin'
+[12.828s] Level 1:colcon.colcon_core.environment:checking '/home/tne/ros2_ws/install/lidar_test/lib/pkgconfig/lidar_test.pc'
+[12.830s] Level 1:colcon.colcon_core.environment:checking '/home/tne/ros2_ws/install/lidar_test/lib/python3.10/site-packages'
+[12.831s] Level 1:colcon.colcon_core.shell:create_environment_hook('lidar_test', 'pythonpath')
+[12.832s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tne/ros2_ws/install/lidar_test/share/lidar_test/hook/pythonpath.ps1'
+[12.836s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/tne/ros2_ws/install/lidar_test/share/lidar_test/hook/pythonpath.dsv'
+[12.841s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tne/ros2_ws/install/lidar_test/share/lidar_test/hook/pythonpath.sh'
+[12.846s] Level 1:colcon.colcon_core.environment:checking '/home/tne/ros2_ws/install/lidar_test/bin'
+[12.847s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(lidar_test)
+[12.849s] INFO:colcon.colcon_core.shell:Creating package script '/home/tne/ros2_ws/install/lidar_test/share/lidar_test/package.ps1'
+[12.853s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/tne/ros2_ws/install/lidar_test/share/lidar_test/package.dsv'
+[12.860s] INFO:colcon.colcon_core.shell:Creating package script '/home/tne/ros2_ws/install/lidar_test/share/lidar_test/package.sh'
+[12.863s] INFO:colcon.colcon_core.shell:Creating package script '/home/tne/ros2_ws/install/lidar_test/share/lidar_test/package.bash'
+[12.866s] INFO:colcon.colcon_core.shell:Creating package script '/home/tne/ros2_ws/install/lidar_test/share/lidar_test/package.zsh'
+[12.869s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/tne/ros2_ws/install/lidar_test/share/colcon-core/packages/lidar_test)
+[14.416s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/tne/ros2_ws/src/rs_color'
+[14.417s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[14.417s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[14.440s] Level 1:colcon.colcon_core.environment:checking '/home/tne/ros2_ws/install/rover_controller' for CMake module files
+[14.443s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/tne/ros2_ws/src/rover_controller' returned '0': PYTHONPATH=/home/tne/ros2_ws/build/rover_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tne/ros2_ws/install/rover_controller/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/rover_controller build --build-base /home/tne/ros2_ws/build/rover_controller/build install --record /home/tne/ros2_ws/build/rover_controller/install.log --single-version-externally-managed install_data
+[14.445s] Level 1:colcon.colcon_core.environment:checking '/home/tne/ros2_ws/install/rover_controller' for CMake config files
+[14.449s] Level 1:colcon.colcon_core.environment:checking '/home/tne/ros2_ws/install/rover_controller/lib'
+[14.449s] Level 1:colcon.colcon_core.environment:checking '/home/tne/ros2_ws/install/rover_controller/bin'
+[14.450s] Level 1:colcon.colcon_core.environment:checking '/home/tne/ros2_ws/install/rover_controller/lib/pkgconfig/rover_controller.pc'
+[14.451s] Level 1:colcon.colcon_core.environment:checking '/home/tne/ros2_ws/install/rover_controller/lib/python3.10/site-packages'
+[14.451s] Level 1:colcon.colcon_core.shell:create_environment_hook('rover_controller', 'pythonpath')
+[14.452s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tne/ros2_ws/install/rover_controller/share/rover_controller/hook/pythonpath.ps1'
+[14.455s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/tne/ros2_ws/install/rover_controller/share/rover_controller/hook/pythonpath.dsv'
+[14.457s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tne/ros2_ws/install/rover_controller/share/rover_controller/hook/pythonpath.sh'
+[14.460s] Level 1:colcon.colcon_core.environment:checking '/home/tne/ros2_ws/install/rover_controller/bin'
+[14.460s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(rover_controller)
+[14.462s] INFO:colcon.colcon_core.shell:Creating package script '/home/tne/ros2_ws/install/rover_controller/share/rover_controller/package.ps1'
+[14.465s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/tne/ros2_ws/install/rover_controller/share/rover_controller/package.dsv'
+[14.467s] INFO:colcon.colcon_core.shell:Creating package script '/home/tne/ros2_ws/install/rover_controller/share/rover_controller/package.sh'
+[14.470s] INFO:colcon.colcon_core.shell:Creating package script '/home/tne/ros2_ws/install/rover_controller/share/rover_controller/package.bash'
+[14.472s] INFO:colcon.colcon_core.shell:Creating package script '/home/tne/ros2_ws/install/rover_controller/share/rover_controller/package.zsh'
+[14.473s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/tne/ros2_ws/install/rover_controller/share/colcon-core/packages/rover_controller)
+[16.299s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/tne/ros2_ws/src/rs_color': PYTHONPATH=/home/tne/ros2_ws/build/rs_color/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tne/ros2_ws/install/rs_color/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/rs_color build --build-base /home/tne/ros2_ws/build/rs_color/build install --record /home/tne/ros2_ws/build/rs_color/install.log --single-version-externally-managed install_data
+[18.618s] Level 1:colcon.colcon_core.environment:checking '/home/tne/ros2_ws/install/rs_color' for CMake module files
+[18.621s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/tne/ros2_ws/src/rs_color' returned '0': PYTHONPATH=/home/tne/ros2_ws/build/rs_color/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tne/ros2_ws/install/rs_color/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/rs_color build --build-base /home/tne/ros2_ws/build/rs_color/build install --record /home/tne/ros2_ws/build/rs_color/install.log --single-version-externally-managed install_data
+[18.623s] Level 1:colcon.colcon_core.environment:checking '/home/tne/ros2_ws/install/rs_color' for CMake config files
+[18.628s] Level 1:colcon.colcon_core.environment:checking '/home/tne/ros2_ws/install/rs_color/lib'
+[18.630s] Level 1:colcon.colcon_core.environment:checking '/home/tne/ros2_ws/install/rs_color/bin'
+[18.630s] Level 1:colcon.colcon_core.environment:checking '/home/tne/ros2_ws/install/rs_color/lib/pkgconfig/rs_color.pc'
+[18.632s] Level 1:colcon.colcon_core.environment:checking '/home/tne/ros2_ws/install/rs_color/lib/python3.10/site-packages'
+[18.633s] Level 1:colcon.colcon_core.shell:create_environment_hook('rs_color', 'pythonpath')
+[18.634s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tne/ros2_ws/install/rs_color/share/rs_color/hook/pythonpath.ps1'
+[18.638s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/tne/ros2_ws/install/rs_color/share/rs_color/hook/pythonpath.dsv'
+[18.641s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tne/ros2_ws/install/rs_color/share/rs_color/hook/pythonpath.sh'
+[18.646s] Level 1:colcon.colcon_core.environment:checking '/home/tne/ros2_ws/install/rs_color/bin'
+[18.647s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(rs_color)
+[18.649s] INFO:colcon.colcon_core.shell:Creating package script '/home/tne/ros2_ws/install/rs_color/share/rs_color/package.ps1'
+[18.656s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/tne/ros2_ws/install/rs_color/share/rs_color/package.dsv'
+[18.660s] INFO:colcon.colcon_core.shell:Creating package script '/home/tne/ros2_ws/install/rs_color/share/rs_color/package.sh'
+[18.664s] INFO:colcon.colcon_core.shell:Creating package script '/home/tne/ros2_ws/install/rs_color/share/rs_color/package.bash'
+[18.669s] INFO:colcon.colcon_core.shell:Creating package script '/home/tne/ros2_ws/install/rs_color/share/rs_color/package.zsh'
+[18.674s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/tne/ros2_ws/install/rs_color/share/colcon-core/packages/rs_color)
+[87.982s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/tne/ros2_ws/build/rplidar_ros' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/tne/ros2_ws/install/rs_color:/home/tne/ros2_ws/install/rover_controller:/home/tne/ros2_ws/install/lidar_test:/home/tne/ros2_ws/install/lidar_stop:/opt/ros/humble /usr/bin/cmake --build /home/tne/ros2_ws/build/rplidar_ros -- -j4 -l4
+[87.994s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/tne/ros2_ws/build/rplidar_ros': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/tne/ros2_ws/install/rs_color:/home/tne/ros2_ws/install/rover_controller:/home/tne/ros2_ws/install/lidar_test:/home/tne/ros2_ws/install/lidar_stop:/opt/ros/humble /usr/bin/cmake --install /home/tne/ros2_ws/build/rplidar_ros
+[88.104s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(rplidar_ros)
+[88.106s] Level 1:colcon.colcon_core.environment:checking '/home/tne/ros2_ws/install/rplidar_ros' for CMake module files
+[88.109s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/tne/ros2_ws/build/rplidar_ros' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/tne/ros2_ws/install/rs_color:/home/tne/ros2_ws/install/rover_controller:/home/tne/ros2_ws/install/lidar_test:/home/tne/ros2_ws/install/lidar_stop:/opt/ros/humble /usr/bin/cmake --install /home/tne/ros2_ws/build/rplidar_ros
+[88.112s] Level 1:colcon.colcon_core.environment:checking '/home/tne/ros2_ws/install/rplidar_ros' for CMake config files
+[88.119s] Level 1:colcon.colcon_core.shell:create_environment_hook('rplidar_ros', 'cmake_prefix_path')
+[88.121s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/hook/cmake_prefix_path.ps1'
+[88.123s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/hook/cmake_prefix_path.dsv'
+[88.125s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/hook/cmake_prefix_path.sh'
+[88.128s] Level 1:colcon.colcon_core.environment:checking '/home/tne/ros2_ws/install/rplidar_ros/lib'
+[88.128s] Level 1:colcon.colcon_core.environment:checking '/home/tne/ros2_ws/install/rplidar_ros/bin'
+[88.129s] Level 1:colcon.colcon_core.environment:checking '/home/tne/ros2_ws/install/rplidar_ros/lib/pkgconfig/rplidar_ros.pc'
+[88.130s] Level 1:colcon.colcon_core.environment:checking '/home/tne/ros2_ws/install/rplidar_ros/lib/python3.10/site-packages'
+[88.131s] Level 1:colcon.colcon_core.environment:checking '/home/tne/ros2_ws/install/rplidar_ros/bin'
+[88.133s] INFO:colcon.colcon_core.shell:Creating package script '/home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/package.ps1'
+[88.135s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/package.dsv'
+[88.137s] INFO:colcon.colcon_core.shell:Creating package script '/home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/package.sh'
+[88.139s] INFO:colcon.colcon_core.shell:Creating package script '/home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/package.bash'
+[88.141s] INFO:colcon.colcon_core.shell:Creating package script '/home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/package.zsh'
+[88.143s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/tne/ros2_ws/install/rplidar_ros/share/colcon-core/packages/rplidar_ros)
+[88.146s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(rplidar_ros)
+[88.147s] Level 1:colcon.colcon_core.environment:checking '/home/tne/ros2_ws/install/rplidar_ros' for CMake module files
+[88.150s] Level 1:colcon.colcon_core.environment:checking '/home/tne/ros2_ws/install/rplidar_ros' for CMake config files
+[88.155s] Level 1:colcon.colcon_core.shell:create_environment_hook('rplidar_ros', 'cmake_prefix_path')
+[88.156s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/hook/cmake_prefix_path.ps1'
+[88.158s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/hook/cmake_prefix_path.dsv'
+[88.160s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/hook/cmake_prefix_path.sh'
+[88.163s] Level 1:colcon.colcon_core.environment:checking '/home/tne/ros2_ws/install/rplidar_ros/lib'
+[88.163s] Level 1:colcon.colcon_core.environment:checking '/home/tne/ros2_ws/install/rplidar_ros/bin'
+[88.163s] Level 1:colcon.colcon_core.environment:checking '/home/tne/ros2_ws/install/rplidar_ros/lib/pkgconfig/rplidar_ros.pc'
+[88.164s] Level 1:colcon.colcon_core.environment:checking '/home/tne/ros2_ws/install/rplidar_ros/lib/python3.10/site-packages'
+[88.166s] Level 1:colcon.colcon_core.environment:checking '/home/tne/ros2_ws/install/rplidar_ros/bin'
+[88.168s] INFO:colcon.colcon_core.shell:Creating package script '/home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/package.ps1'
+[88.172s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/package.dsv'
+[88.174s] INFO:colcon.colcon_core.shell:Creating package script '/home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/package.sh'
+[88.177s] INFO:colcon.colcon_core.shell:Creating package script '/home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/package.bash'
+[88.179s] INFO:colcon.colcon_core.shell:Creating package script '/home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/package.zsh'
+[88.181s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/tne/ros2_ws/install/rplidar_ros/share/colcon-core/packages/rplidar_ros)
+[88.183s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[88.187s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[88.187s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[88.187s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[88.421s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[88.422s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[88.422s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[88.486s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[88.487s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/tne/ros2_ws/install/local_setup.ps1'
+[88.492s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/tne/ros2_ws/install/_local_setup_util_ps1.py'
+[88.501s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/tne/ros2_ws/install/setup.ps1'
+[88.509s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/tne/ros2_ws/install/local_setup.sh'
+[88.513s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/tne/ros2_ws/install/_local_setup_util_sh.py'
+[88.516s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/tne/ros2_ws/install/setup.sh'
+[88.524s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/tne/ros2_ws/install/local_setup.bash'
+[88.530s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/tne/ros2_ws/install/setup.bash'
+[88.538s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/tne/ros2_ws/install/local_setup.zsh'
+[88.548s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/tne/ros2_ws/install/setup.zsh'

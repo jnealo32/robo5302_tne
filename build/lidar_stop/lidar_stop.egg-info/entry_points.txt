@@ -1,0 +1,4 @@
+[console_scripts]
+checkin_controller = lidar_stop.checkin_controller:main
+lidar_safety_controller = lidar_stop.lidar_safety_controller:main
+

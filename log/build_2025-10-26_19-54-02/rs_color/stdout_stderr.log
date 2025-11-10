@@ -1,0 +1,23 @@
+running egg_info
+writing ../../build/rs_color/rs_color.egg-info/PKG-INFO
+writing dependency_links to ../../build/rs_color/rs_color.egg-info/dependency_links.txt
+writing entry points to ../../build/rs_color/rs_color.egg-info/entry_points.txt
+writing requirements to ../../build/rs_color/rs_color.egg-info/requires.txt
+writing top-level names to ../../build/rs_color/rs_color.egg-info/top_level.txt
+reading manifest file '../../build/rs_color/rs_color.egg-info/SOURCES.txt'
+adding license file 'LICENSE'
+writing manifest file '../../build/rs_color/rs_color.egg-info/SOURCES.txt'
+running build
+running build_py
+copying rs_color/color_test.py -> /home/tne/ros2_ws/build/rs_color/build/lib/rs_color
+running install
+running install_lib
+copying /home/tne/ros2_ws/build/rs_color/build/lib/rs_color/color_test.py -> /home/tne/ros2_ws/install/rs_color/lib/python3.10/site-packages/rs_color
+byte-compiling /home/tne/ros2_ws/install/rs_color/lib/python3.10/site-packages/rs_color/color_test.py to color_test.cpython-310.pyc
+running install_data
+running install_egg_info
+removing '/home/tne/ros2_ws/install/rs_color/lib/python3.10/site-packages/rs_color-0.0.0-py3.10.egg-info' (and everything under it)
+Copying ../../build/rs_color/rs_color.egg-info to /home/tne/ros2_ws/install/rs_color/lib/python3.10/site-packages/rs_color-0.0.0-py3.10.egg-info
+running install_scripts
+Installing rs_color_tracker script to /home/tne/ros2_ws/install/rs_color/lib/rs_color
+writing list of installed files to '/home/tne/ros2_ws/build/rs_color/install.log'

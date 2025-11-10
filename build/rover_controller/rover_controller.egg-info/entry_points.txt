@@ -1,0 +1,4 @@
+[console_scripts]
+rover_teleop = rover_controller.rover_teleop:main
+rover_xteleop = rover_controller.rover_xteleop:main
+

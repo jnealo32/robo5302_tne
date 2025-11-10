@@ -1,0 +1,24 @@
+[3.258s] Invoking command in '/home/tne/ros2_ws/src/slam': PYTHONPATH=/home/tne/ros2_ws/build/slam/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tne/ros2_ws/install/slam/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/slam build --build-base /home/tne/ros2_ws/build/slam/build install --record /home/tne/ros2_ws/build/slam/install.log --single-version-externally-managed install_data
+[4.624s] running egg_info
+[4.626s] writing ../../build/slam/slam.egg-info/PKG-INFO
+[4.628s] writing dependency_links to ../../build/slam/slam.egg-info/dependency_links.txt
+[4.630s] writing entry points to ../../build/slam/slam.egg-info/entry_points.txt
+[4.633s] writing requirements to ../../build/slam/slam.egg-info/requires.txt
+[4.636s] writing top-level names to ../../build/slam/slam.egg-info/top_level.txt
+[4.641s] reading manifest file '../../build/slam/slam.egg-info/SOURCES.txt'
+[4.646s] writing manifest file '../../build/slam/slam.egg-info/SOURCES.txt'
+[4.649s] running build
+[4.652s] running build_py
+[4.654s] copying slam/imu_to_odom.py -> /home/tne/ros2_ws/build/slam/build/lib/slam
+[4.657s] running install
+[4.661s] running install_lib
+[4.667s] copying /home/tne/ros2_ws/build/slam/build/lib/slam/imu_to_odom.py -> /home/tne/ros2_ws/install/slam/lib/python3.10/site-packages/slam
+[4.670s] byte-compiling /home/tne/ros2_ws/install/slam/lib/python3.10/site-packages/slam/imu_to_odom.py to imu_to_odom.cpython-310.pyc
+[4.674s] running install_data
+[4.680s] running install_egg_info
+[4.689s] removing '/home/tne/ros2_ws/install/slam/lib/python3.10/site-packages/slam-0.0.0-py3.10.egg-info' (and everything under it)
+[4.690s] Copying ../../build/slam/slam.egg-info to /home/tne/ros2_ws/install/slam/lib/python3.10/site-packages/slam-0.0.0-py3.10.egg-info
+[4.695s] running install_scripts
+[4.775s] Installing imu_to_odom script to /home/tne/ros2_ws/install/slam/lib/slam
+[4.777s] writing list of installed files to '/home/tne/ros2_ws/build/slam/install.log'
+[4.901s] Invoked command in '/home/tne/ros2_ws/src/slam' returned '0': PYTHONPATH=/home/tne/ros2_ws/build/slam/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tne/ros2_ws/install/slam/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/slam build --build-base /home/tne/ros2_ws/build/slam/build install --record /home/tne/ros2_ws/build/slam/install.log --single-version-externally-managed install_data

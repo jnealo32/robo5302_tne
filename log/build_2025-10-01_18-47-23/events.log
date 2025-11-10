@@ -1,0 +1,189 @@
+[0.000000] (-) TimerEvent: {}
+[0.000934] (robo_rover) JobQueued: {'identifier': 'robo_rover', 'dependencies': OrderedDict()}
+[0.002027] (rover_controller) JobQueued: {'identifier': 'rover_controller', 'dependencies': OrderedDict()}
+[0.002259] (rplidar_ros) JobQueued: {'identifier': 'rplidar_ros', 'dependencies': OrderedDict()}
+[0.002416] (robo_rover) JobStarted: {'identifier': 'robo_rover'}
+[0.032824] (rover_controller) JobStarted: {'identifier': 'rover_controller'}
+[0.064030] (rplidar_ros) JobStarted: {'identifier': 'rplidar_ros'}
+[0.092194] (robo_rover) JobProgress: {'identifier': 'robo_rover', 'progress': 'cmake'}
+[0.095826] (robo_rover) JobProgress: {'identifier': 'robo_rover', 'progress': 'build'}
+[0.098840] (robo_rover) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/tne/ros2_ws/build/robo_rover', '--', '-j4', '-l4'], 'cwd': '/home/tne/ros2_ws/build/robo_rover', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'tne'), ('SSH_CLIENT', '100.123.29.116 51445 22'), ('XDG_SESSION_TYPE', 'tty'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/tne'), ('OLDPWD', '/home/tne'), ('SSH_TTY', '/dev/pts/2'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLCON_PREFIX_PATH', '/home/tne/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'tne'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm'), ('XDG_SESSION_ID', '7'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/tne/.local/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('LANG', 'en_US.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/home/tne/ros2_ws/install/rplidar_ros:/home/tne/ros2_ws/install/robo_rover:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/tne/ros2_ws/build/robo_rover'), ('LC_ALL', 'en_US.UTF-8'), ('SSH_CONNECTION', '100.123.29.116 51445 100.114.240.40 22'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/tne/ros2_ws/install/robo_rover/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/tne/ros2_ws/install/rplidar_ros:/home/tne/ros2_ws/install/robo_rover:/opt/ros/humble')]), 'shell': False}
+[0.111689] (-) TimerEvent: {}
+[0.212488] (-) TimerEvent: {}
+[0.313568] (-) TimerEvent: {}
+[0.414683] (-) TimerEvent: {}
+[0.515962] (-) TimerEvent: {}
+[0.618201] (-) TimerEvent: {}
+[0.721731] (-) TimerEvent: {}
+[0.824487] (-) TimerEvent: {}
+[0.926753] (-) TimerEvent: {}
+[1.027603] (-) TimerEvent: {}
+[1.128341] (-) TimerEvent: {}
+[1.229158] (-) TimerEvent: {}
+[1.330051] (-) TimerEvent: {}
+[1.431205] (-) TimerEvent: {}
+[1.532001] (-) TimerEvent: {}
+[1.632972] (-) TimerEvent: {}
+[1.710859] (robo_rover) StdoutLine: {'line': b'Built target ament_cmake_python_copy_robo_rover\n'}
+[1.712460] (rplidar_ros) JobProgress: {'identifier': 'rplidar_ros', 'progress': 'cmake'}
+[1.716122] (rplidar_ros) JobProgress: {'identifier': 'rplidar_ros', 'progress': 'build'}
+[1.722432] (rplidar_ros) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/tne/ros2_ws/build/rplidar_ros', '--', '-j4', '-l4'], 'cwd': '/home/tne/ros2_ws/build/rplidar_ros', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'tne'), ('SSH_CLIENT', '100.123.29.116 51445 22'), ('XDG_SESSION_TYPE', 'tty'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/tne'), ('OLDPWD', '/home/tne'), ('SSH_TTY', '/dev/pts/2'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLCON_PREFIX_PATH', '/home/tne/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'tne'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm'), ('XDG_SESSION_ID', '7'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/tne/.local/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('LANG', 'en_US.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/home/tne/ros2_ws/install/rplidar_ros:/home/tne/ros2_ws/install/robo_rover:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/tne/ros2_ws/build/rplidar_ros'), ('LC_ALL', 'en_US.UTF-8'), ('SSH_CONNECTION', '100.123.29.116 51445 100.114.240.40 22'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/tne/ros2_ws/install/robo_rover/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/tne/ros2_ws/install/rplidar_ros:/home/tne/ros2_ws/install/robo_rover:/opt/ros/humble')]), 'shell': False}
+[1.734408] (-) TimerEvent: {}
+[1.835761] (-) TimerEvent: {}
+[1.839615] (robo_rover) StdoutLine: {'line': b'running egg_info\n'}
+[1.846353] (robo_rover) StdoutLine: {'line': b'writing robo_rover.egg-info/PKG-INFO\n'}
+[1.849135] (robo_rover) StdoutLine: {'line': b'writing dependency_links to robo_rover.egg-info/dependency_links.txt\n'}
+[1.849753] (robo_rover) StdoutLine: {'line': b'writing top-level names to robo_rover.egg-info/top_level.txt\n'}
+[1.926869] (robo_rover) StdoutLine: {'line': b"reading manifest file 'robo_rover.egg-info/SOURCES.txt'\n"}
+[1.932997] (robo_rover) StdoutLine: {'line': b"writing manifest file 'robo_rover.egg-info/SOURCES.txt'\n"}
+[1.938699] (-) TimerEvent: {}
+[2.041474] (-) TimerEvent: {}
+[2.144306] (-) TimerEvent: {}
+[2.177280] (robo_rover) StdoutLine: {'line': b'Built target ament_cmake_python_build_robo_rover_egg\n'}
+[2.222219] (rplidar_ros) StdoutLine: {'line': b'[ 39%] Built target rplidar_client\n'}
+[2.240214] (rplidar_ros) StdoutLine: {'line': b'[ 52%] Built target rplidar_node\n'}
+[2.249122] (robo_rover) CommandEnded: {'returncode': 0}
+[2.253034] (-) TimerEvent: {}
+[2.254176] (robo_rover) JobProgress: {'identifier': 'robo_rover', 'progress': 'install'}
+[2.269153] (rplidar_ros) StdoutLine: {'line': b'[100%] Built target rplidar_composition\n'}
+[2.299916] (robo_rover) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/tne/ros2_ws/build/robo_rover'], 'cwd': '/home/tne/ros2_ws/build/robo_rover', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'tne'), ('SSH_CLIENT', '100.123.29.116 51445 22'), ('XDG_SESSION_TYPE', 'tty'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/tne'), ('OLDPWD', '/home/tne'), ('SSH_TTY', '/dev/pts/2'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLCON_PREFIX_PATH', '/home/tne/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'tne'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm'), ('XDG_SESSION_ID', '7'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/tne/.local/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('LANG', 'en_US.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/home/tne/ros2_ws/install/rplidar_ros:/home/tne/ros2_ws/install/robo_rover:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/tne/ros2_ws/build/robo_rover'), ('LC_ALL', 'en_US.UTF-8'), ('SSH_CONNECTION', '100.123.29.116 51445 100.114.240.40 22'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/tne/ros2_ws/install/robo_rover/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/tne/ros2_ws/install/rplidar_ros:/home/tne/ros2_ws/install/robo_rover:/opt/ros/humble')]), 'shell': False}
+[2.329209] (rplidar_ros) CommandEnded: {'returncode': 0}
+[2.335331] (rplidar_ros) JobProgress: {'identifier': 'rplidar_ros', 'progress': 'install'}
+[2.337848] (rplidar_ros) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/tne/ros2_ws/build/rplidar_ros'], 'cwd': '/home/tne/ros2_ws/build/rplidar_ros', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'tne'), ('SSH_CLIENT', '100.123.29.116 51445 22'), ('XDG_SESSION_TYPE', 'tty'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/tne'), ('OLDPWD', '/home/tne'), ('SSH_TTY', '/dev/pts/2'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLCON_PREFIX_PATH', '/home/tne/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'tne'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm'), ('XDG_SESSION_ID', '7'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/tne/.local/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('LANG', 'en_US.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/home/tne/ros2_ws/install/rplidar_ros:/home/tne/ros2_ws/install/robo_rover:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/tne/ros2_ws/build/rplidar_ros'), ('LC_ALL', 'en_US.UTF-8'), ('SSH_CONNECTION', '100.123.29.116 51445 100.114.240.40 22'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/tne/ros2_ws/install/robo_rover/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/tne/ros2_ws/install/rplidar_ros:/home/tne/ros2_ws/install/robo_rover:/opt/ros/humble')]), 'shell': False}
+[2.351279] (robo_rover) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[2.368913] (-) TimerEvent: {}
+[2.371740] (robo_rover) StdoutLine: {'line': b'-- Up-to-date: /home/tne/ros2_ws/install/robo_rover/share/robo_rover/environment/pythonpath.sh\n'}
+[2.376455] (robo_rover) StdoutLine: {'line': b'-- Up-to-date: /home/tne/ros2_ws/install/robo_rover/share/robo_rover/environment/pythonpath.dsv\n'}
+[2.381511] (robo_rover) StdoutLine: {'line': b'-- Up-to-date: /home/tne/ros2_ws/install/robo_rover/local/lib/python3.10/dist-packages/robo_rover-1.0.0-py3.10.egg-info\n'}
+[2.386582] (robo_rover) StdoutLine: {'line': b'-- Installing: /home/tne/ros2_ws/install/robo_rover/local/lib/python3.10/dist-packages/robo_rover-1.0.0-py3.10.egg-info/PKG-INFO\n'}
+[2.391347] (robo_rover) StdoutLine: {'line': b'-- Installing: /home/tne/ros2_ws/install/robo_rover/local/lib/python3.10/dist-packages/robo_rover-1.0.0-py3.10.egg-info/top_level.txt\n'}
+[2.395691] (robo_rover) StdoutLine: {'line': b'-- Installing: /home/tne/ros2_ws/install/robo_rover/local/lib/python3.10/dist-packages/robo_rover-1.0.0-py3.10.egg-info/dependency_links.txt\n'}
+[2.400090] (robo_rover) StdoutLine: {'line': b'-- Installing: /home/tne/ros2_ws/install/robo_rover/local/lib/python3.10/dist-packages/robo_rover-1.0.0-py3.10.egg-info/SOURCES.txt\n'}
+[2.404490] (robo_rover) StdoutLine: {'line': b'-- Up-to-date: /home/tne/ros2_ws/install/robo_rover/local/lib/python3.10/dist-packages/robo_rover\n'}
+[2.408463] (robo_rover) StdoutLine: {'line': b'-- Up-to-date: /home/tne/ros2_ws/install/robo_rover/local/lib/python3.10/dist-packages/robo_rover/__init__.py\n'}
+[2.413275] (robo_rover) StdoutLine: {'line': b'-- Up-to-date: /home/tne/ros2_ws/install/robo_rover/local/lib/python3.10/dist-packages/robo_rover/rover_node.py\n'}
+[2.419827] (rplidar_ros) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[2.426741] (rplidar_ros) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[2.432737] (rplidar_ros) StdoutLine: {'line': b'-- Up-to-date symlink: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/launch/rplidar_a1_launch.py\n'}
+[2.438819] (rplidar_ros) StdoutLine: {'line': b'-- Up-to-date symlink: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/launch/rplidar_a2m12_launch.py\n'}
+[2.443482] (rplidar_ros) StdoutLine: {'line': b'-- Up-to-date symlink: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/launch/rplidar_a2m7_launch.py\n'}
+[2.448012] (rplidar_ros) StdoutLine: {'line': b'-- Up-to-date symlink: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/launch/rplidar_a2m8_launch.py\n'}
+[2.455547] (rplidar_ros) StdoutLine: {'line': b'-- Up-to-date symlink: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/launch/rplidar_a3_launch.py\n'}
+[2.462092] (rplidar_ros) StdoutLine: {'line': b'-- Up-to-date symlink: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/launch/rplidar_c1_launch.py\n'}
+[2.469136] (-) TimerEvent: {}
+[2.471213] (rplidar_ros) StdoutLine: {'line': b'-- Up-to-date symlink: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/launch/rplidar_s1_launch.py\n'}
+[2.476983] (rplidar_ros) StdoutLine: {'line': b'-- Up-to-date symlink: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/launch/rplidar_s1_tcp_launch.py\n'}
+[2.483560] (rplidar_ros) StdoutLine: {'line': b'-- Up-to-date symlink: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/launch/rplidar_s2_launch.py\n'}
+[2.489237] (rplidar_ros) StdoutLine: {'line': b'-- Up-to-date symlink: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/launch/rplidar_s2e_launch.py\n'}
+[2.496970] (rplidar_ros) StdoutLine: {'line': b'-- Up-to-date symlink: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/launch/rplidar_s3_launch.py\n'}
+[2.503703] (rplidar_ros) StdoutLine: {'line': b'-- Up-to-date symlink: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/launch/rplidar_t1_launch.py\n'}
+[2.511435] (rplidar_ros) StdoutLine: {'line': b'-- Up-to-date symlink: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/launch/view_rplidar_a1_launch.py\n'}
+[2.516852] (rplidar_ros) StdoutLine: {'line': b'-- Up-to-date symlink: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/launch/view_rplidar_a2m12_launch.py\n'}
+[2.518747] (rplidar_ros) StdoutLine: {'line': b'-- Up-to-date symlink: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/launch/view_rplidar_a2m7_launch.py\n'}
+[2.519440] (rplidar_ros) StdoutLine: {'line': b'-- Up-to-date symlink: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/launch/view_rplidar_a2m8_launch.py\n'}
+[2.520075] (rplidar_ros) StdoutLine: {'line': b'-- Up-to-date symlink: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/launch/view_rplidar_a3_launch.py\n'}
+[2.523439] (rplidar_ros) StdoutLine: {'line': b'-- Up-to-date symlink: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/launch/view_rplidar_c1_launch.py\n'}
+[2.524207] (rplidar_ros) StdoutLine: {'line': b'-- Up-to-date symlink: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/launch/view_rplidar_s1_launch.py\n'}
+[2.524826] (rplidar_ros) StdoutLine: {'line': b'-- Up-to-date symlink: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/launch/view_rplidar_s1_tcp_launch.py\n'}
+[2.525435] (rplidar_ros) StdoutLine: {'line': b'-- Up-to-date symlink: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/launch/view_rplidar_s2_launch.py\n'}
+[2.528846] (rplidar_ros) StdoutLine: {'line': b'-- Up-to-date symlink: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/launch/view_rplidar_s2e_launch.py\n'}
+[2.529483] (rplidar_ros) StdoutLine: {'line': b'-- Up-to-date symlink: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/launch/view_rplidar_s3_launch.py\n'}
+[2.529995] (rplidar_ros) StdoutLine: {'line': b'-- Up-to-date symlink: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/launch/view_rplidar_t1_launch.py\n'}
+[2.530468] (rplidar_ros) StdoutLine: {'line': b'-- Up-to-date symlink: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/rviz/rplidar_ros.rviz\n'}
+[2.530884] (rplidar_ros) StdoutLine: {'line': b'-- Up-to-date symlink: /home/tne/ros2_ws/install/rplidar_ros/lib/rplidar_ros/rplidar_node\n'}
+[2.531361] (rplidar_ros) StdoutLine: {'line': b'-- Up-to-date symlink: /home/tne/ros2_ws/install/rplidar_ros/lib/rplidar_ros/rplidar_composition\n'}
+[2.531779] (rplidar_ros) StdoutLine: {'line': b'-- Up-to-date symlink: /home/tne/ros2_ws/install/rplidar_ros/lib/rplidar_ros/rplidar_client\n'}
+[2.532314] (rplidar_ros) StdoutLine: {'line': b'-- Up-to-date symlink: /home/tne/ros2_ws/install/rplidar_ros/share/ament_index/resource_index/package_run_dependencies/rplidar_ros\n'}
+[2.532781] (rplidar_ros) StdoutLine: {'line': b'-- Up-to-date symlink: /home/tne/ros2_ws/install/rplidar_ros/share/ament_index/resource_index/parent_prefix_path/rplidar_ros\n'}
+[2.533174] (rplidar_ros) StdoutLine: {'line': b'-- Up-to-date symlink: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/environment/ament_prefix_path.sh\n'}
+[2.533552] (rplidar_ros) StdoutLine: {'line': b'-- Up-to-date symlink: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/environment/ament_prefix_path.dsv\n'}
+[2.541196] (rplidar_ros) StdoutLine: {'line': b'-- Up-to-date symlink: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/environment/path.sh\n'}
+[2.542050] (rplidar_ros) StdoutLine: {'line': b'-- Up-to-date symlink: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/environment/path.dsv\n'}
+[2.542713] (rplidar_ros) StdoutLine: {'line': b'-- Up-to-date symlink: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/local_setup.bash\n'}
+[2.544000] (rplidar_ros) StdoutLine: {'line': b'-- Up-to-date symlink: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/local_setup.sh\n'}
+[2.544989] (rplidar_ros) StdoutLine: {'line': b'-- Up-to-date symlink: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/local_setup.zsh\n'}
+[2.546159] (rplidar_ros) StdoutLine: {'line': b'-- Up-to-date symlink: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/local_setup.dsv\n'}
+[2.546687] (rplidar_ros) StdoutLine: {'line': b'-- Symlinking: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/package.dsv\n'}
+[2.569372] (-) TimerEvent: {}
+[2.590915] (rplidar_ros) StdoutLine: {'line': b'-- Up-to-date symlink: /home/tne/ros2_ws/install/rplidar_ros/share/ament_index/resource_index/packages/rplidar_ros\n'}
+[2.595760] (rplidar_ros) StdoutLine: {'line': b'-- Up-to-date symlink: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[2.601732] (rplidar_ros) StdoutLine: {'line': b'-- Up-to-date symlink: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[2.605993] (rplidar_ros) StdoutLine: {'line': b'-- Up-to-date symlink: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/cmake/rplidar_rosConfig.cmake\n'}
+[2.608215] (rplidar_ros) StdoutLine: {'line': b'-- Up-to-date symlink: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/cmake/rplidar_rosConfig-version.cmake\n'}
+[2.611706] (robo_rover) StdoutLine: {'line': b"Listing '/home/tne/ros2_ws/install/robo_rover/local/lib/python3.10/dist-packages/robo_rover'...\n"}
+[2.618356] (rplidar_ros) StdoutLine: {'line': b'-- Up-to-date symlink: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/package.xml\n'}
+[2.634503] (rplidar_ros) CommandEnded: {'returncode': 0}
+[2.669710] (-) TimerEvent: {}
+[2.695734] (robo_rover) StdoutLine: {'line': b'-- Up-to-date: /home/tne/ros2_ws/install/robo_rover/lib/robo_rover/rover_node\n'}
+[2.698014] (robo_rover) StdoutLine: {'line': b'-- Up-to-date: /home/tne/ros2_ws/install/robo_rover/share/robo_rover/launch\n'}
+[2.701277] (robo_rover) StdoutLine: {'line': b'-- Up-to-date: /home/tne/ros2_ws/install/robo_rover/share/robo_rover/launch/rover_launch.py\n'}
+[2.705402] (robo_rover) StdoutLine: {'line': b'-- Up-to-date: /home/tne/ros2_ws/install/robo_rover/share/ament_index/resource_index/package_run_dependencies/robo_rover\n'}
+[2.708863] (robo_rover) StdoutLine: {'line': b'-- Up-to-date: /home/tne/ros2_ws/install/robo_rover/share/ament_index/resource_index/parent_prefix_path/robo_rover\n'}
+[2.718662] (robo_rover) StdoutLine: {'line': b'-- Up-to-date: /home/tne/ros2_ws/install/robo_rover/share/robo_rover/environment/ament_prefix_path.sh\n'}
+[2.719620] (robo_rover) StdoutLine: {'line': b'-- Up-to-date: /home/tne/ros2_ws/install/robo_rover/share/robo_rover/environment/ament_prefix_path.dsv\n'}
+[2.721515] (robo_rover) StdoutLine: {'line': b'-- Up-to-date: /home/tne/ros2_ws/install/robo_rover/share/robo_rover/environment/path.sh\n'}
+[2.722395] (robo_rover) StdoutLine: {'line': b'-- Up-to-date: /home/tne/ros2_ws/install/robo_rover/share/robo_rover/environment/path.dsv\n'}
+[2.727647] (robo_rover) StdoutLine: {'line': b'-- Up-to-date: /home/tne/ros2_ws/install/robo_rover/share/robo_rover/local_setup.bash\n'}
+[2.728755] (robo_rover) StdoutLine: {'line': b'-- Up-to-date: /home/tne/ros2_ws/install/robo_rover/share/robo_rover/local_setup.sh\n'}
+[2.729515] (robo_rover) StdoutLine: {'line': b'-- Up-to-date: /home/tne/ros2_ws/install/robo_rover/share/robo_rover/local_setup.zsh\n'}
+[2.730533] (robo_rover) StdoutLine: {'line': b'-- Up-to-date: /home/tne/ros2_ws/install/robo_rover/share/robo_rover/local_setup.dsv\n'}
+[2.731251] (robo_rover) StdoutLine: {'line': b'-- Installing: /home/tne/ros2_ws/install/robo_rover/share/robo_rover/package.dsv\n'}
+[2.742339] (robo_rover) StdoutLine: {'line': b'-- Up-to-date: /home/tne/ros2_ws/install/robo_rover/share/ament_index/resource_index/packages/robo_rover\n'}
+[2.743396] (robo_rover) StdoutLine: {'line': b'-- Up-to-date: /home/tne/ros2_ws/install/robo_rover/share/robo_rover/cmake/robo_roverConfig.cmake\n'}
+[2.744214] (robo_rover) StdoutLine: {'line': b'-- Up-to-date: /home/tne/ros2_ws/install/robo_rover/share/robo_rover/cmake/robo_roverConfig-version.cmake\n'}
+[2.745066] (robo_rover) StdoutLine: {'line': b'-- Up-to-date: /home/tne/ros2_ws/install/robo_rover/share/robo_rover/package.xml\n'}
+[2.770660] (-) TimerEvent: {}
+[2.810090] (rplidar_ros) JobEnded: {'identifier': 'rplidar_ros', 'rc': 0}
+[2.822082] (robo_rover) CommandEnded: {'returncode': 0}
+[2.871193] (-) TimerEvent: {}
+[2.952556] (robo_rover) JobEnded: {'identifier': 'robo_rover', 'rc': 0}
+[2.971690] (-) TimerEvent: {}
+[3.072458] (-) TimerEvent: {}
+[3.173253] (-) TimerEvent: {}
+[3.274135] (-) TimerEvent: {}
+[3.374886] (-) TimerEvent: {}
+[3.475659] (-) TimerEvent: {}
+[3.576440] (-) TimerEvent: {}
+[3.677159] (-) TimerEvent: {}
+[3.777991] (-) TimerEvent: {}
+[3.878818] (-) TimerEvent: {}
+[3.979616] (-) TimerEvent: {}
+[4.080447] (-) TimerEvent: {}
+[4.138569] (rover_controller) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/rover_controller', 'build', '--build-base', '/home/tne/ros2_ws/build/rover_controller/build', 'install', '--record', '/home/tne/ros2_ws/build/rover_controller/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/tne/ros2_ws/src/rover_controller', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'tne', 'SSH_CLIENT': '100.123.29.116 51445 22', 'XDG_SESSION_TYPE': 'tty', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib', 'MOTD_SHOWN': 'pam', 'HOME': '/home/tne', 'OLDPWD': '/home/tne', 'SSH_TTY': '/dev/pts/2', 'ROS_PYTHON_VERSION': '3', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLCON_PREFIX_PATH': '/home/tne/ros2_ws/install', 'ROS_DISTRO': 'humble', 'LOGNAME': 'tne', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm', 'XDG_SESSION_ID': '7', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/home/tne/.local/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'XDG_RUNTIME_DIR': '/run/user/1000', 'LANG': 'en_US.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'AMENT_PREFIX_PATH': '/home/tne/ros2_ws/install/rplidar_ros:/home/tne/ros2_ws/install/robo_rover:/opt/ros/humble', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'PWD': '/home/tne/ros2_ws/build/rover_controller', 'LC_ALL': 'en_US.UTF-8', 'SSH_CONNECTION': '100.123.29.116 51445 100.114.240.40 22', 'XDG_DATA_DIRS': '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/tne/ros2_ws/build/rover_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tne/ros2_ws/install/rover_controller/lib/python3.10/site-packages:/home/tne/ros2_ws/install/robo_rover/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/home/tne/ros2_ws/install/rplidar_ros:/home/tne/ros2_ws/install/robo_rover'}, 'shell': False}
+[4.180713] (-) TimerEvent: {}
+[4.281543] (-) TimerEvent: {}
+[4.382691] (-) TimerEvent: {}
+[4.483585] (-) TimerEvent: {}
+[4.584349] (-) TimerEvent: {}
+[4.685092] (-) TimerEvent: {}
+[4.785804] (-) TimerEvent: {}
+[4.886557] (-) TimerEvent: {}
+[4.987358] (-) TimerEvent: {}
+[5.088147] (-) TimerEvent: {}
+[5.188943] (-) TimerEvent: {}
+[5.289703] (-) TimerEvent: {}
+[5.358716] (rover_controller) StdoutLine: {'line': b'running egg_info\n'}
+[5.361776] (rover_controller) StdoutLine: {'line': b'writing ../../build/rover_controller/rover_controller.egg-info/PKG-INFO\n'}
+[5.363093] (rover_controller) StdoutLine: {'line': b'writing dependency_links to ../../build/rover_controller/rover_controller.egg-info/dependency_links.txt\n'}
+[5.364172] (rover_controller) StdoutLine: {'line': b'writing entry points to ../../build/rover_controller/rover_controller.egg-info/entry_points.txt\n'}
+[5.365143] (rover_controller) StdoutLine: {'line': b'writing requirements to ../../build/rover_controller/rover_controller.egg-info/requires.txt\n'}
+[5.366207] (rover_controller) StdoutLine: {'line': b'writing top-level names to ../../build/rover_controller/rover_controller.egg-info/top_level.txt\n'}
+[5.374247] (rover_controller) StdoutLine: {'line': b"reading manifest file '../../build/rover_controller/rover_controller.egg-info/SOURCES.txt'\n"}
+[5.379114] (rover_controller) StdoutLine: {'line': b"writing manifest file '../../build/rover_controller/rover_controller.egg-info/SOURCES.txt'\n"}
+[5.380124] (rover_controller) StdoutLine: {'line': b'running build\n'}
+[5.380633] (rover_controller) StdoutLine: {'line': b'running build_py\n'}
+[5.381326] (rover_controller) StdoutLine: {'line': b'running install\n'}
+[5.382706] (rover_controller) StdoutLine: {'line': b'running install_lib\n'}
+[5.388454] (rover_controller) StdoutLine: {'line': b'running install_data\n'}
+[5.389459] (rover_controller) StdoutLine: {'line': b'running install_egg_info\n'}
+[5.390167] (-) TimerEvent: {}
+[5.397055] (rover_controller) StdoutLine: {'line': b"removing '/home/tne/ros2_ws/install/rover_controller/lib/python3.10/site-packages/rover_controller-0.0.0-py3.10.egg-info' (and everything under it)\n"}
+[5.399020] (rover_controller) StdoutLine: {'line': b'Copying ../../build/rover_controller/rover_controller.egg-info to /home/tne/ros2_ws/install/rover_controller/lib/python3.10/site-packages/rover_controller-0.0.0-py3.10.egg-info\n'}
+[5.405698] (rover_controller) StdoutLine: {'line': b'running install_scripts\n'}
+[5.490334] (-) TimerEvent: {}
+[5.491786] (rover_controller) StdoutLine: {'line': b'Installing robo_teleop script to /home/tne/ros2_ws/install/rover_controller/lib/rover_controller\n'}
+[5.493649] (rover_controller) StdoutLine: {'line': b"writing list of installed files to '/home/tne/ros2_ws/build/rover_controller/install.log'\n"}
+[5.590651] (-) TimerEvent: {}
+[5.634366] (rover_controller) CommandEnded: {'returncode': 0}
+[5.675698] (rover_controller) JobEnded: {'identifier': 'rover_controller', 'rc': 0}
+[5.679319] (-) EventReactorShutdown: {}

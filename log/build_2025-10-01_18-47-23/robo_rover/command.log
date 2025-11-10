@@ -1,0 +1,4 @@
+Invoking command in '/home/tne/ros2_ws/build/robo_rover': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/tne/ros2_ws/build/robo_rover -- -j4 -l4
+Invoked command in '/home/tne/ros2_ws/build/robo_rover' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/tne/ros2_ws/build/robo_rover -- -j4 -l4
+Invoking command in '/home/tne/ros2_ws/build/robo_rover': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/tne/ros2_ws/build/robo_rover
+Invoked command in '/home/tne/ros2_ws/build/robo_rover' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/tne/ros2_ws/build/robo_rover

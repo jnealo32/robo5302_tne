@@ -1,0 +1,3 @@
+[console_scripts]
+lidar_test = lidar_test.lidar_test:main
+

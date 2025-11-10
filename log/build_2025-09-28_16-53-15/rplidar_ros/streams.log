@@ -1,0 +1,1055 @@
+[0.051s] Invoking command in '/home/tne/ros2_ws/build/rplidar_ros': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/tne/ros2_ws/src/rplidar_ros -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/tne/ros2_ws/install/rplidar_ros
+[0.337s] -- The C compiler identification is GNU 11.4.0
+[0.603s] -- The CXX compiler identification is GNU 11.4.0
+[0.636s] -- Detecting C compiler ABI info
+[0.964s] -- Detecting C compiler ABI info - done
+[0.990s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.991s] -- Detecting C compile features
+[0.992s] -- Detecting C compile features - done
+[1.004s] -- Detecting CXX compiler ABI info
+[1.373s] -- Detecting CXX compiler ABI info - done
+[1.399s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.401s] -- Detecting CXX compile features
+[1.402s] -- Detecting CXX compile features - done
+[1.428s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[2.171s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[2.467s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[2.723s] -- Found rclcpp: 16.0.14 (/opt/ros/humble/share/rclcpp/cmake)
+[3.048s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[3.088s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[3.140s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[3.212s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[3.308s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[3.573s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[3.593s] -- Found rmw_fastrtps_cpp: 6.2.8 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[4.147s] -- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[4.399s] -- Found FastRTPS: /opt/ros/humble/include  
+[4.803s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[4.869s] -- Looking for pthread.h
+[5.216s] -- Looking for pthread.h - found
+[5.218s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[5.568s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[5.573s] -- Found Threads: TRUE  
+[5.825s] -- Found sensor_msgs: 4.9.0 (/opt/ros/humble/share/sensor_msgs/cmake)
+[5.971s] -- Found std_srvs: 4.9.0 (/opt/ros/humble/share/std_srvs/cmake)
+[6.356s] -- Configuring done
+[6.459s] -- Generating done
+[6.490s] -- Build files have been written to: /home/tne/ros2_ws/build/rplidar_ros
+[6.526s] Invoked command in '/home/tne/ros2_ws/build/rplidar_ros' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/tne/ros2_ws/src/rplidar_ros -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/tne/ros2_ws/install/rplidar_ros
+[6.536s] Invoking command in '/home/tne/ros2_ws/build/rplidar_ros': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/tne/ros2_ws/build/rplidar_ros -- -j4 -l4
+[6.763s] [  5%] [32mBuilding CXX object CMakeFiles/rplidar_node.dir/src/rplidar_node.cpp.o[0m
+[6.764s] [  5%] [32mBuilding CXX object CMakeFiles/rplidar_node.dir/sdk/src/arch/linux/net_serial.cpp.o[0m
+[6.766s] [ 10%] [32mBuilding CXX object CMakeFiles/rplidar_composition.dir/src/rplidar_node.cpp.o[0m
+[6.769s] [ 10%] [32mBuilding CXX object CMakeFiles/rplidar_client.dir/src/rplidar_client.cpp.o[0m
+[10.218s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/arch/linux/net_serial.cpp:[m[K In member function ‘[01m[Kbool rp::arch::net::raw_serial::open(const char*, uint32_t, uint32_t)[m[K’:
+[10.219s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/arch/linux/net_serial.cpp:97:74:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kflags[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[10.220s]    97 | bool raw_serial::open(const char * portname, uint32_t baudrate, [01;35m[Kuint32_t flags[m[K)
+[10.222s]       |                                                                 [01;35m[K~~~~~~~~~^~~~~[m[K
+[10.224s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/arch/linux/net_serial.cpp:[m[K In member function ‘[01m[Kvirtual void rp::arch::net::raw_serial::flush(_u32)[m[K’:
+[10.236s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/arch/linux/net_serial.cpp:281:30:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kflags[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[10.237s]   281 | void raw_serial::flush( [01;35m[K_u32 flags[m[K)
+[10.238s]       |                         [01;35m[K~~~~~^~~~~[m[K
+[10.239s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/arch/linux/net_serial.cpp:[m[K In member function ‘[01m[Kvirtual int rp::arch::net::raw_serial::waitforsent(_u32, size_t*)[m[K’:
+[10.240s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/arch/linux/net_serial.cpp:286:34:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ktimeout[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[10.241s]   286 | int raw_serial::waitforsent([01;35m[K_u32 timeout[m[K, size_t * returned_size)
+[10.242s]       |                             [01;35m[K~~~~~^~~~~~~[m[K
+[10.243s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/arch/linux/net_serial.cpp:[m[K In member function ‘[01m[Kvirtual int rp::arch::net::raw_serial::waitforrecv(_u32, size_t*)[m[K’:
+[10.244s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/arch/linux/net_serial.cpp:292:34:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ktimeout[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[10.245s]   292 | int raw_serial::waitforrecv([01;35m[K_u32 timeout[m[K, size_t * returned_size)
+[10.246s]       |                             [01;35m[K~~~~~^~~~~~~[m[K
+[10.247s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/arch/linux/net_serial.cpp:[m[K In member function ‘[01m[Kvirtual void rp::arch::net::raw_serial::cancelOperation()[m[K’:
+[10.248s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/arch/linux/net_serial.cpp:427:5:[m[K [01;35m[Kwarning: [m[Kvalue computed is not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-value-Wunused-value]8;;[m[K]
+[10.249s]   427 |     [01;35m[K(int)::write(_selfpipe[1], "x", 1)[m[K;
+[10.250s]       |     [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[10.938s] [ 13%] [32mBuilding CXX object CMakeFiles/rplidar_node.dir/sdk/src/arch/linux/net_socket.cpp.o[0m
+[14.101s] In file included from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/rplidar_protocol.h:36[m[K,
+[14.102s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/rplidar.h:39[m[K,
+[14.103s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sdkcommon.h:49[m[K,
+[14.104s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/arch/linux/net_socket.cpp:10[m[K:
+[14.105s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/sl_lidar_protocol.h:66:16:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kdata[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[14.106s]    66 |     sl_u8 data[[01;35m[K0[m[K];
+[14.107s]       |                [01;35m[K^[m[K
+[14.108s] In file included from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/rplidar_cmd.h:36[m[K,
+[14.109s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/rplidar.h:40[m[K,
+[14.109s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sdkcommon.h:49[m[K,
+[14.110s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/arch/linux/net_socket.cpp:10[m[K:
+[14.111s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/sl_lidar_cmd.h:324:20:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kpayload[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[14.112s]   324 |     sl_u8  payload[[01;35m[K0[m[K];
+[14.113s]       |                    [01;35m[K^[m[K
+[14.504s] In file included from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/arch/linux/arch_linux.h:42[m[K,
+[14.505s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sdkcommon.h:41[m[K,
+[14.506s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/arch/linux/net_socket.cpp:10[m[K:
+[14.506s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/arch/linux/net_socket.cpp:[m[K In member function ‘[01m[Kvirtual u_result rp::arch::net::DGramSocketImpl::sendTo(const rp::net::SocketAddress*, const void*, size_t)[m[K’:
+[14.507s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/arch/linux/net_socket.cpp:733:24:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Ksize_t[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[14.508s]   733 |             assert([01;35m[Kans == len[m[K);
+[14.509s]       |                    [01;35m[K~~~~^~~~~~[m[K
+[15.552s] [ 15%] [32mBuilding CXX object CMakeFiles/rplidar_node.dir/sdk/src/arch/linux/timer.cpp.o[0m
+[18.885s] [ 18%] [32mBuilding CXX object CMakeFiles/rplidar_node.dir/sdk/src/dataunpacker/dataunpacker.cpp.o[0m
+[22.188s] In file included from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/rplidar_protocol.h:36[m[K,
+[22.190s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/rplidar.h:39[m[K,
+[22.191s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sdkcommon.h:49[m[K,
+[22.193s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/dataunnpacker_commondef.h:41[m[K,
+[22.194s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/dataunpacker.cpp:39[m[K:
+[22.196s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/sl_lidar_protocol.h:66:16:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kdata[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[22.197s]    66 |     sl_u8 data[[01;35m[K0[m[K];
+[22.199s]       |                [01;35m[K^[m[K
+[22.203s] In file included from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/rplidar_cmd.h:36[m[K,
+[22.205s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/rplidar.h:40[m[K,
+[22.206s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sdkcommon.h:49[m[K,
+[22.208s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/dataunnpacker_commondef.h:41[m[K,
+[22.221s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/dataunpacker.cpp:39[m[K:
+[22.221s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/sl_lidar_cmd.h:324:20:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kpayload[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[22.223s]   324 |     sl_u8  payload[[01;35m[K0[m[K];
+[22.223s]       |                    [01;35m[K^[m[K
+[23.275s] In file included from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/sl_lidar_cmd.h:41[m[K,
+[23.276s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/sl_lidar_driver.h:54[m[K,
+[23.277s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/sl_lidar.h:36[m[K,
+[23.278s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/src/rplidar_node.cpp:38[m[K:
+[23.279s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/sl_lidar_protocol.h:66:16:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kdata[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[23.280s]    66 |     sl_u8 data[[01;35m[K0[m[K];
+[23.281s]       |                [01;35m[K^[m[K
+[23.282s] In file included from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/sl_lidar_driver.h:54[m[K,
+[23.283s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/sl_lidar.h:36[m[K,
+[23.284s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/src/rplidar_node.cpp:38[m[K:
+[23.286s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/sl_lidar_cmd.h:324:20:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kpayload[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[23.286s]   324 |     sl_u8  payload[[01;35m[K0[m[K];
+[23.287s]       |                    [01;35m[K^[m[K
+[23.517s] In file included from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/dataunpacker.cpp:40[m[K:
+[23.518s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/dataunpacker.h:[m[K In member function ‘[01m[Kvirtual void sl::internal::LIDARSampleDataListener::onCustomSampleDataDecoded(_u8, _u32, const void*, size_t)[m[K’:
+[23.519s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/dataunpacker.h:54:52:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KansType[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[23.520s]    54 |         virtual void onCustomSampleDataDecoded([01;35m[K_u8 ansType[m[K, _u32 customCode, const void* data, size_t size) {}
+[23.521s]       |                                                [01;35m[K~~~~^~~~~~~[m[K
+[23.523s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/dataunpacker.h:54:66:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KcustomCode[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[23.524s]    54 |         virtual void onCustomSampleDataDecoded(_u8 ansType, [01;35m[K_u32 customCode[m[K, const void* data, size_t size) {}
+[23.525s]       |                                                             [01;35m[K~~~~~^~~~~~~~~~[m[K
+[23.526s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/dataunpacker.h:54:90:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kdata[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[23.526s]    54 |         virtual void onCustomSampleDataDecoded(_u8 ansType, _u32 customCode, [01;35m[Kconst void* data[m[K, size_t size) {}
+[23.527s]       |                                                                              [01;35m[K~~~~~~~~~~~~^~~~[m[K
+[23.537s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/dataunpacker.h:54:103:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ksize[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[23.538s]    54 |         virtual void onCustomSampleDataDecoded(_u8 ansType, _u32 customCode, const void* data, [01;35m[Ksize_t size[m[K) {}
+[23.539s]       |                                                                                                [01;35m[K~~~~~~~^~~~[m[K
+[23.540s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/dataunpacker.h:[m[K In member function ‘[01m[Kvirtual void sl::internal::LIDARSampleDataListener::onDecodingError(int, _u8, const void*, size_t)[m[K’:
+[23.541s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/dataunpacker.h:56:42:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KerrMsg[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[23.542s]    56 |         virtual void onDecodingError([01;35m[Kint errMsg[m[K, _u8 ansType, const void* payload, size_t size) {}
+[23.543s]       |                                      [01;35m[K~~~~^~~~~~[m[K
+[23.556s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/dataunpacker.h:56:54:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KansType[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[23.558s]    56 |         virtual void onDecodingError(int errMsg, [01;35m[K_u8 ansType[m[K, const void* payload, size_t size) {}
+[23.559s]       |                                                  [01;35m[K~~~~^~~~~~~[m[K
+[23.560s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/dataunpacker.h:56:75:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kpayload[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[23.561s]    56 |         virtual void onDecodingError(int errMsg, _u8 ansType, [01;35m[Kconst void* payload[m[K, size_t size) {}
+[23.562s]       |                                                               [01;35m[K~~~~~~~~~~~~^~~~~~~[m[K
+[23.562s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/dataunpacker.h:56:91:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ksize[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[23.563s]    56 |         virtual void onDecodingError(int errMsg, _u8 ansType, const void* payload, [01;35m[Ksize_t size[m[K) {}
+[23.564s]       |                                                                                    [01;35m[K~~~~~~~^~~~[m[K
+[23.646s] In file included from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/sl_lidar_cmd.h:41[m[K,
+[23.647s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/sl_lidar_driver.h:54[m[K,
+[23.648s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/sl_lidar.h:36[m[K,
+[23.649s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/src/rplidar_node.cpp:38[m[K:
+[23.650s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/sl_lidar_protocol.h:66:16:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kdata[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[23.651s]    66 |     sl_u8 data[[01;35m[K0[m[K];
+[23.652s]       |                [01;35m[K^[m[K
+[23.653s] In file included from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/sl_lidar_driver.h:54[m[K,
+[23.654s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/sl_lidar.h:36[m[K,
+[23.654s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/src/rplidar_node.cpp:38[m[K:
+[23.656s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/sl_lidar_cmd.h:324:20:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kpayload[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[23.657s]   324 |     sl_u8  payload[[01;35m[K0[m[K];
+[23.669s]       |                    [01;35m[K^[m[K
+[24.903s] [ 21%] [32mBuilding CXX object CMakeFiles/rplidar_node.dir/sdk/src/dataunpacker/unpacker/handler_capsules.cpp.o[0m
+[27.772s] In file included from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/rplidar_protocol.h:36[m[K,
+[27.773s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/rplidar.h:39[m[K,
+[27.775s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sdkcommon.h:49[m[K,
+[27.776s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunnpacker_commondef.h:41[m[K,
+[27.778s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/unpacker/handler_capsules.cpp:39[m[K:
+[27.779s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/sl_lidar_protocol.h:66:16:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kdata[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[27.780s]    66 |     sl_u8 data[[01;35m[K0[m[K];
+[27.782s]       |                [01;35m[K^[m[K
+[27.786s] In file included from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/rplidar_cmd.h:36[m[K,
+[27.787s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/rplidar.h:40[m[K,
+[27.789s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sdkcommon.h:49[m[K,
+[27.790s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunnpacker_commondef.h:41[m[K,
+[27.792s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/unpacker/handler_capsules.cpp:39[m[K:
+[27.793s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/sl_lidar_cmd.h:324:20:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kpayload[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[27.794s]   324 |     sl_u8  payload[[01;35m[K0[m[K];
+[27.805s]       |                    [01;35m[K^[m[K
+[29.050s] In file included from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/unpacker/handler_capsules.cpp:40[m[K:
+[29.051s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:[m[K In member function ‘[01m[Kvirtual void sl::internal::LIDARSampleDataListener::onCustomSampleDataDecoded(_u8, _u32, const void*, size_t)[m[K’:
+[29.053s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:54:52:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KansType[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[29.055s]    54 |         virtual void onCustomSampleDataDecoded([01;35m[K_u8 ansType[m[K, _u32 customCode, const void* data, size_t size) {}
+[29.056s]       |                                                [01;35m[K~~~~^~~~~~~[m[K
+[29.059s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:54:66:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KcustomCode[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[29.060s]    54 |         virtual void onCustomSampleDataDecoded(_u8 ansType, [01;35m[K_u32 customCode[m[K, const void* data, size_t size) {}
+[29.062s]       |                                                             [01;35m[K~~~~~^~~~~~~~~~[m[K
+[29.063s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:54:90:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kdata[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[29.066s]    54 |         virtual void onCustomSampleDataDecoded(_u8 ansType, _u32 customCode, [01;35m[Kconst void* data[m[K, size_t size) {}
+[29.067s]       |                                                                              [01;35m[K~~~~~~~~~~~~^~~~[m[K
+[29.068s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:54:103:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ksize[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[29.069s]    54 |         virtual void onCustomSampleDataDecoded(_u8 ansType, _u32 customCode, const void* data, [01;35m[Ksize_t size[m[K) {}
+[29.070s]       |                                                                                                [01;35m[K~~~~~~~^~~~[m[K
+[29.085s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:[m[K In member function ‘[01m[Kvirtual void sl::internal::LIDARSampleDataListener::onDecodingError(int, _u8, const void*, size_t)[m[K’:
+[29.085s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:56:42:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KerrMsg[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[29.086s]    56 |         virtual void onDecodingError([01;35m[Kint errMsg[m[K, _u8 ansType, const void* payload, size_t size) {}
+[29.087s]       |                                      [01;35m[K~~~~^~~~~~[m[K
+[29.088s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:56:54:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KansType[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[29.089s]    56 |         virtual void onDecodingError(int errMsg, [01;35m[K_u8 ansType[m[K, const void* payload, size_t size) {}
+[29.090s]       |                                                  [01;35m[K~~~~^~~~~~~[m[K
+[29.091s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:56:75:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kpayload[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[29.092s]    56 |         virtual void onDecodingError(int errMsg, _u8 ansType, [01;35m[Kconst void* payload[m[K, size_t size) {}
+[29.092s]       |                                                               [01;35m[K~~~~~~~~~~~~^~~~~~~[m[K
+[29.093s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:56:91:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ksize[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[29.094s]    56 |         virtual void onDecodingError(int errMsg, _u8 ansType, const void* payload, [01;35m[Ksize_t size[m[K) {}
+[29.108s]       |                                                                                    [01;35m[K~~~~~~~^~~~[m[K
+[29.164s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/unpacker/handler_capsules.cpp:[m[K In member function ‘[01m[Kvoid sl::internal::unpacker::UnpackerHandler_DenseCapsuleNode::_onScanNodeDenseCapsuleData(rplidar_response_dense_capsule_measurement_nodes_t&, sl::internal::LIDARSampleDataUnpackerInner*)[m[K’:
+[29.166s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/unpacker/handler_capsules.cpp:763:30:[m[K [01;35m[Kwarning: [m[Ktype qualifiers ignored on cast result type [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wignored-qualifiers-Wignored-qualifiers]8;;[m[K]
+[29.169s]   763 |             const int dist = [01;35m[Kstatic_cast<const int>(_cached_previous_dense_capsuledata.cabins[pos].distance)[m[K;
+[29.171s]       |                              [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[30.306s] [ 23%] [32mBuilding CXX object CMakeFiles/rplidar_node.dir/sdk/src/dataunpacker/unpacker/handler_hqnode.cpp.o[0m
+[33.749s] In file included from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/rplidar_protocol.h:36[m[K,
+[33.750s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/rplidar.h:39[m[K,
+[33.751s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sdkcommon.h:49[m[K,
+[33.752s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunnpacker_commondef.h:41[m[K,
+[33.754s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/unpacker/handler_hqnode.cpp:39[m[K:
+[33.755s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/sl_lidar_protocol.h:66:16:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kdata[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[33.756s]    66 |     sl_u8 data[[01;35m[K0[m[K];
+[33.757s]       |                [01;35m[K^[m[K
+[33.758s] In file included from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/rplidar_cmd.h:36[m[K,
+[33.759s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/rplidar.h:40[m[K,
+[33.760s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sdkcommon.h:49[m[K,
+[33.761s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunnpacker_commondef.h:41[m[K,
+[33.762s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/unpacker/handler_hqnode.cpp:39[m[K:
+[33.763s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/sl_lidar_cmd.h:324:20:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kpayload[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[33.764s]   324 |     sl_u8  payload[[01;35m[K0[m[K];
+[33.774s]       |                    [01;35m[K^[m[K
+[35.396s] In file included from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/unpacker/handler_hqnode.cpp:40[m[K:
+[35.397s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:[m[K In member function ‘[01m[Kvirtual void sl::internal::LIDARSampleDataListener::onCustomSampleDataDecoded(_u8, _u32, const void*, size_t)[m[K’:
+[35.399s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:54:52:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KansType[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[35.399s]    54 |         virtual void onCustomSampleDataDecoded([01;35m[K_u8 ansType[m[K, _u32 customCode, const void* data, size_t size) {}
+[35.400s]       |                                                [01;35m[K~~~~^~~~~~~[m[K
+[35.401s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:54:66:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KcustomCode[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[35.402s]    54 |         virtual void onCustomSampleDataDecoded(_u8 ansType, [01;35m[K_u32 customCode[m[K, const void* data, size_t size) {}
+[35.403s]       |                                                             [01;35m[K~~~~~^~~~~~~~~~[m[K
+[35.404s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:54:90:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kdata[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[35.405s]    54 |         virtual void onCustomSampleDataDecoded(_u8 ansType, _u32 customCode, [01;35m[Kconst void* data[m[K, size_t size) {}
+[35.405s]       |                                                                              [01;35m[K~~~~~~~~~~~~^~~~[m[K
+[35.406s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:54:103:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ksize[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[35.407s]    54 |         virtual void onCustomSampleDataDecoded(_u8 ansType, _u32 customCode, const void* data, [01;35m[Ksize_t size[m[K) {}
+[35.420s]       |                                                                                                [01;35m[K~~~~~~~^~~~[m[K
+[35.421s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:[m[K In member function ‘[01m[Kvirtual void sl::internal::LIDARSampleDataListener::onDecodingError(int, _u8, const void*, size_t)[m[K’:
+[35.422s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:56:42:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KerrMsg[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[35.423s]    56 |         virtual void onDecodingError([01;35m[Kint errMsg[m[K, _u8 ansType, const void* payload, size_t size) {}
+[35.423s]       |                                      [01;35m[K~~~~^~~~~~[m[K
+[35.424s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:56:54:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KansType[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[35.425s]    56 |         virtual void onDecodingError(int errMsg, [01;35m[K_u8 ansType[m[K, const void* payload, size_t size) {}
+[35.427s]       |                                                  [01;35m[K~~~~^~~~~~~[m[K
+[35.428s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:56:75:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kpayload[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[35.429s]    56 |         virtual void onDecodingError(int errMsg, _u8 ansType, [01;35m[Kconst void* payload[m[K, size_t size) {}
+[35.429s]       |                                                               [01;35m[K~~~~~~~~~~~~^~~~~~~[m[K
+[35.430s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:56:91:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ksize[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[35.431s]    56 |         virtual void onDecodingError(int errMsg, _u8 ansType, const void* payload, [01;35m[Ksize_t size[m[K) {}
+[35.444s]       |                                                                                    [01;35m[K~~~~~~~^~~~[m[K
+[36.195s] [ 26%] [32mBuilding CXX object CMakeFiles/rplidar_node.dir/sdk/src/dataunpacker/unpacker/handler_normalnode.cpp.o[0m
+[39.323s] In file included from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/rplidar_protocol.h:36[m[K,
+[39.324s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/rplidar.h:39[m[K,
+[39.325s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sdkcommon.h:49[m[K,
+[39.326s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunnpacker_commondef.h:41[m[K,
+[39.327s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/unpacker/handler_normalnode.cpp:39[m[K:
+[39.329s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/sl_lidar_protocol.h:66:16:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kdata[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[39.330s]    66 |     sl_u8 data[[01;35m[K0[m[K];
+[39.331s]       |                [01;35m[K^[m[K
+[39.332s] In file included from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/rplidar_cmd.h:36[m[K,
+[39.333s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/rplidar.h:40[m[K,
+[39.333s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sdkcommon.h:49[m[K,
+[39.334s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunnpacker_commondef.h:41[m[K,
+[39.335s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/unpacker/handler_normalnode.cpp:39[m[K:
+[39.336s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/sl_lidar_cmd.h:324:20:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kpayload[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[39.337s]   324 |     sl_u8  payload[[01;35m[K0[m[K];
+[39.337s]       |                    [01;35m[K^[m[K
+[40.953s] In file included from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/unpacker/handler_normalnode.cpp:40[m[K:
+[40.953s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:[m[K In member function ‘[01m[Kvirtual void sl::internal::LIDARSampleDataListener::onCustomSampleDataDecoded(_u8, _u32, const void*, size_t)[m[K’:
+[40.954s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:54:52:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KansType[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[40.955s]    54 |         virtual void onCustomSampleDataDecoded([01;35m[K_u8 ansType[m[K, _u32 customCode, const void* data, size_t size) {}
+[40.956s]       |                                                [01;35m[K~~~~^~~~~~~[m[K
+[40.957s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:54:66:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KcustomCode[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[40.958s]    54 |         virtual void onCustomSampleDataDecoded(_u8 ansType, [01;35m[K_u32 customCode[m[K, const void* data, size_t size) {}
+[40.959s]       |                                                             [01;35m[K~~~~~^~~~~~~~~~[m[K
+[40.960s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:54:90:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kdata[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[40.960s]    54 |         virtual void onCustomSampleDataDecoded(_u8 ansType, _u32 customCode, [01;35m[Kconst void* data[m[K, size_t size) {}
+[40.961s]       |                                                                              [01;35m[K~~~~~~~~~~~~^~~~[m[K
+[40.962s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:54:103:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ksize[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[40.963s]    54 |         virtual void onCustomSampleDataDecoded(_u8 ansType, _u32 customCode, const void* data, [01;35m[Ksize_t size[m[K) {}
+[40.963s]       |                                                                                                [01;35m[K~~~~~~~^~~~[m[K
+[40.964s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:[m[K In member function ‘[01m[Kvirtual void sl::internal::LIDARSampleDataListener::onDecodingError(int, _u8, const void*, size_t)[m[K’:
+[40.965s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:56:42:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KerrMsg[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[40.965s]    56 |         virtual void onDecodingError([01;35m[Kint errMsg[m[K, _u8 ansType, const void* payload, size_t size) {}
+[40.966s]       |                                      [01;35m[K~~~~^~~~~~[m[K
+[40.967s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:56:54:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KansType[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[40.968s]    56 |         virtual void onDecodingError(int errMsg, [01;35m[K_u8 ansType[m[K, const void* payload, size_t size) {}
+[40.968s]       |                                                  [01;35m[K~~~~^~~~~~~[m[K
+[40.969s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:56:75:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kpayload[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[40.970s]    56 |         virtual void onDecodingError(int errMsg, _u8 ansType, [01;35m[Kconst void* payload[m[K, size_t size) {}
+[40.970s]       |                                                               [01;35m[K~~~~~~~~~~~~^~~~~~~[m[K
+[40.971s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:56:91:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ksize[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[40.992s]    56 |         virtual void onDecodingError(int errMsg, _u8 ansType, const void* payload, [01;35m[Ksize_t size[m[K) {}
+[40.993s]       |                                                                                    [01;35m[K~~~~~~~^~~~[m[K
+[41.883s] [ 28%] [32mBuilding CXX object CMakeFiles/rplidar_composition.dir/sdk/src/arch/linux/net_serial.cpp.o[0m
+[41.897s] [ 31%] [32mBuilding CXX object CMakeFiles/rplidar_node.dir/sdk/src/hal/thread.cpp.o[0m
+[42.195s] [ 34%] [32mBuilding CXX object CMakeFiles/rplidar_node.dir/sdk/src/rplidar_driver.cpp.o[0m
+[44.915s] In file included from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/rplidar_protocol.h:36[m[K,
+[44.917s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/rplidar.h:39[m[K,
+[44.919s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sdkcommon.h:49[m[K,
+[44.921s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/hal/thread.cpp:35[m[K:
+[44.922s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/sl_lidar_protocol.h:66:16:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kdata[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[44.924s]    66 |     sl_u8 data[[01;35m[K0[m[K];
+[44.925s]       |                [01;35m[K^[m[K
+[44.929s] In file included from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/rplidar_cmd.h:36[m[K,
+[44.931s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/rplidar.h:40[m[K,
+[44.932s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sdkcommon.h:49[m[K,
+[44.934s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/hal/thread.cpp:35[m[K:
+[44.935s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/sl_lidar_cmd.h:324:20:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kpayload[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[44.941s]   324 |     sl_u8  payload[[01;35m[K0[m[K];
+[44.941s]       |                    [01;35m[K^[m[K
+[45.275s] In file included from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/rplidar_protocol.h:36[m[K,
+[45.276s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/rplidar.h:39[m[K,
+[45.277s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sdkcommon.h:49[m[K,
+[45.278s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/rplidar_driver.cpp:33[m[K:
+[45.278s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/sl_lidar_protocol.h:66:16:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kdata[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[45.279s]    66 |     sl_u8 data[[01;35m[K0[m[K];
+[45.280s]       |                [01;35m[K^[m[K
+[45.281s] In file included from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/rplidar_cmd.h:36[m[K,
+[45.282s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/rplidar.h:40[m[K,
+[45.283s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sdkcommon.h:49[m[K,
+[45.284s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/rplidar_driver.cpp:33[m[K:
+[45.285s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/sl_lidar_cmd.h:324:20:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kpayload[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[45.289s]   324 |     sl_u8  payload[[01;35m[K0[m[K];
+[45.290s]       |                    [01;35m[K^[m[K
+[45.315s] In file included from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/hal/thread.cpp:43[m[K:
+[45.315s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/arch/linux/thread.hpp:[m[K In static member function ‘[01m[Kstatic rp::hal::Thread rp::hal::Thread::create(thread_proc_t, void*)[m[K’:
+[45.316s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/arch/linux/thread.hpp:52:57:[m[K [01;35m[Kwarning: [m[Kcast between incompatible function types from ‘[01m[Kthread_proc_t[m[K’ {aka ‘[01m[Klong unsigned int (*)(void*)[m[K’} to ‘[01m[Kvoid* (*)(void*)[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wcast-function-type-Wcast-function-type]8;;[m[K]
+[45.317s]    52 |     pthread_create((pthread_t *)&newborn._handle, NULL, [01;35m[K(void * (*)(void *))proc[m[K, data);
+[45.318s]       |                                                         [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[45.324s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/arch/linux/thread.hpp:[m[K In member function ‘[01m[Ku_result rp::hal::Thread::join(long unsigned int)[m[K’:
+[45.326s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/arch/linux/thread.hpp:176:37:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ktimeout[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[45.328s]   176 | u_result Thread::join([01;35m[Kunsigned long timeout[m[K)
+[45.329s]       |                       [01;35m[K~~~~~~~~~~~~~~^~~~~~~[m[K
+[45.859s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/arch/linux/net_serial.cpp:[m[K In member function ‘[01m[Kbool rp::arch::net::raw_serial::open(const char*, uint32_t, uint32_t)[m[K’:
+[45.859s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/arch/linux/net_serial.cpp:97:74:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kflags[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[45.860s]    97 | bool raw_serial::open(const char * portname, uint32_t baudrate, [01;35m[Kuint32_t flags[m[K)
+[45.861s]       |                                                                 [01;35m[K~~~~~~~~~^~~~~[m[K
+[45.866s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/arch/linux/net_serial.cpp:[m[K In member function ‘[01m[Kvirtual void rp::arch::net::raw_serial::flush(_u32)[m[K’:
+[45.867s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/arch/linux/net_serial.cpp:281:30:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kflags[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[45.870s]   281 | void raw_serial::flush( [01;35m[K_u32 flags[m[K)
+[45.872s]       |                         [01;35m[K~~~~~^~~~~[m[K
+[45.874s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/arch/linux/net_serial.cpp:[m[K In member function ‘[01m[Kvirtual int rp::arch::net::raw_serial::waitforsent(_u32, size_t*)[m[K’:
+[45.875s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/arch/linux/net_serial.cpp:286:34:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ktimeout[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[45.877s]   286 | int raw_serial::waitforsent([01;35m[K_u32 timeout[m[K, size_t * returned_size)
+[45.878s]       |                             [01;35m[K~~~~~^~~~~~~[m[K
+[45.881s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/arch/linux/net_serial.cpp:[m[K In member function ‘[01m[Kvirtual int rp::arch::net::raw_serial::waitforrecv(_u32, size_t*)[m[K’:
+[45.882s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/arch/linux/net_serial.cpp:292:34:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ktimeout[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[45.887s]   292 | int raw_serial::waitforrecv([01;35m[K_u32 timeout[m[K, size_t * returned_size)
+[45.887s]       |                             [01;35m[K~~~~~^~~~~~~[m[K
+[45.899s] [ 36%] [32mBuilding CXX object CMakeFiles/rplidar_node.dir/sdk/src/sl_async_transceiver.cpp.o[0m
+[45.903s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/arch/linux/net_serial.cpp:[m[K In member function ‘[01m[Kvirtual void rp::arch::net::raw_serial::cancelOperation()[m[K’:
+[45.905s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/arch/linux/net_serial.cpp:427:5:[m[K [01;35m[Kwarning: [m[Kvalue computed is not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-value-Wunused-value]8;;[m[K]
+[45.906s]   427 |     [01;35m[K(int)::write(_selfpipe[1], "x", 1)[m[K;
+[45.906s]       |     [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[46.314s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/rplidar_driver.cpp:[m[K In member function ‘[01m[Ku_result rp::standalone::rplidar::RPlidarDriver::connect(const char*, _u32, _u32)[m[K’:
+[46.315s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/rplidar_driver.cpp:67:77:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kflag[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[46.315s]    67 | lt RPlidarDriver::connect(const char *path, _u32 portOrBaud, [01;35m[K_u32 flag[m[K)
+[46.316s]       |                                                              [01;35m[K~~~~~^~~~[m[K
+[46.317s] 
+[46.318s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/rplidar_driver.cpp:[m[K In member function ‘[01m[Ku_result rp::standalone::rplidar::RPlidarDriver::reset(_u32)[m[K’:
+[46.318s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/rplidar_driver.cpp:101:40:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ktimeout[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[46.319s]   101 |     u_result RPlidarDriver::reset([01;35m[K_u32 timeout[m[K)
+[46.320s]       |                                   [01;35m[K~~~~~^~~~~~~[m[K
+[46.323s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/rplidar_driver.cpp:[m[K In member function ‘[01m[Ku_result rp::standalone::rplidar::RPlidarDriver::getScanDataWithInterval(rplidar_response_measurement_node_t*, size_t&)[m[K’:
+[46.324s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/rplidar_driver.cpp:180:91:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Knodebuffer[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[46.325s]   180 | tScanDataWithInterval([01;35m[Krplidar_response_measurement_node_t * nodebuffer[m[K, size_t & count)
+[46.325s]       |                       [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~[m[K
+[46.326s] 
+[46.327s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/rplidar_driver.cpp:180:112:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kcount[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[46.327s]   180 | erval(rplidar_response_measurement_node_t * nodebuffer, [01;35m[Ksize_t & count[m[K)
+[46.328s]       |                                                         [01;35m[K~~~~~~~~~^~~~~[m[K
+[46.329s] 
+[46.542s] [ 39%] [32mBuilding CXX object CMakeFiles/rplidar_composition.dir/sdk/src/arch/linux/net_socket.cpp.o[0m
+[46.939s] [ 42%] [32mBuilding CXX object CMakeFiles/rplidar_node.dir/sdk/src/sl_crc.cpp.o[0m
+[47.070s] In file included from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/sl_lidar_cmd.h:41[m[K,
+[47.072s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/sl_crc.h:36[m[K,
+[47.073s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sl_crc.cpp:33[m[K:
+[47.074s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/sl_lidar_protocol.h:66:16:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kdata[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[47.074s]    66 |     sl_u8 data[[01;35m[K0[m[K];
+[47.075s]       |                [01;35m[K^[m[K
+[47.076s] In file included from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/sl_crc.h:36[m[K,
+[47.077s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sl_crc.cpp:33[m[K:
+[47.078s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/sl_lidar_cmd.h:324:20:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kpayload[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[47.079s]   324 |     sl_u8  payload[[01;35m[K0[m[K];
+[47.088s]       |                    [01;35m[K^[m[K
+[47.183s] [ 44%] [32mBuilding CXX object CMakeFiles/rplidar_composition.dir/sdk/src/arch/linux/timer.cpp.o[0m
+[48.677s] In file included from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/rplidar_protocol.h:36[m[K,
+[48.677s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/rplidar.h:39[m[K,
+[48.678s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sdkcommon.h:49[m[K,
+[48.679s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sl_async_transceiver.cpp:35[m[K:
+[48.680s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/sl_lidar_protocol.h:66:16:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kdata[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[48.681s]    66 |     sl_u8 data[[01;35m[K0[m[K];
+[48.682s]       |                [01;35m[K^[m[K
+[48.682s] In file included from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/rplidar_cmd.h:36[m[K,
+[48.683s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/rplidar.h:40[m[K,
+[48.684s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sdkcommon.h:49[m[K,
+[48.685s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sl_async_transceiver.cpp:35[m[K:
+[48.686s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/sl_lidar_cmd.h:324:20:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kpayload[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[48.687s]   324 |     sl_u8  payload[[01;35m[K0[m[K];
+[48.687s]       |                    [01;35m[K^[m[K
+[49.475s] In file included from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/rplidar_protocol.h:36[m[K,
+[49.476s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/rplidar.h:39[m[K,
+[49.477s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sdkcommon.h:49[m[K,
+[49.478s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/arch/linux/net_socket.cpp:10[m[K:
+[49.480s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/sl_lidar_protocol.h:66:16:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kdata[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[49.481s]    66 |     sl_u8 data[[01;35m[K0[m[K];
+[49.481s]       |                [01;35m[K^[m[K
+[49.482s] In file included from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/rplidar_cmd.h:36[m[K,
+[49.483s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/rplidar.h:40[m[K,
+[49.484s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sdkcommon.h:49[m[K,
+[49.485s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/arch/linux/net_socket.cpp:10[m[K:
+[49.486s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/sl_lidar_cmd.h:324:20:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kpayload[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[49.486s]   324 |     sl_u8  payload[[01;35m[K0[m[K];
+[49.487s]       |                    [01;35m[K^[m[K
+[49.551s] In file included from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sl_async_transceiver.cpp:44[m[K:
+[49.552s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sl_async_transceiver.h:[m[K In member function ‘[01m[Kvirtual void sl::internal::IAsyncProtocolCodec::onChannelError(u_result)[m[K’:
+[49.553s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sl_async_transceiver.h:90:48:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KerrCode[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[49.554s]    90 |         virtual void   onChannelError([01;35m[Ku_result errCode[m[K) {}
+[49.555s]       |                                       [01;35m[K~~~~~~~~~^~~~~~~[m[K
+[49.912s] In file included from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/arch/linux/arch_linux.h:42[m[K,
+[49.913s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sdkcommon.h:41[m[K,
+[49.914s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/arch/linux/net_socket.cpp:10[m[K:
+[49.914s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/arch/linux/net_socket.cpp:[m[K In member function ‘[01m[Kvirtual u_result rp::arch::net::DGramSocketImpl::sendTo(const rp::net::SocketAddress*, const void*, size_t)[m[K’:
+[49.915s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/arch/linux/net_socket.cpp:733:24:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Ksize_t[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[49.916s]   733 |             assert([01;35m[Kans == len[m[K);
+[49.917s]       |                    [01;35m[K~~~~^~~~~~[m[K
+[50.359s] [ 47%] [32mBuilding CXX object CMakeFiles/rplidar_composition.dir/sdk/src/dataunpacker/dataunpacker.cpp.o[0m
+[50.540s] [ 50%] [32mBuilding CXX object CMakeFiles/rplidar_node.dir/sdk/src/sl_lidar_driver.cpp.o[0m
+[50.863s] [ 52%] [32mBuilding CXX object CMakeFiles/rplidar_composition.dir/sdk/src/dataunpacker/unpacker/handler_capsules.cpp.o[0m
+[53.403s] In file included from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/rplidar_protocol.h:36[m[K,
+[53.404s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/rplidar.h:39[m[K,
+[53.405s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sdkcommon.h:49[m[K,
+[53.406s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/dataunnpacker_commondef.h:41[m[K,
+[53.407s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/dataunpacker.cpp:39[m[K:
+[53.408s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/sl_lidar_protocol.h:66:16:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kdata[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[53.409s]    66 |     sl_u8 data[[01;35m[K0[m[K];
+[53.409s]       |                [01;35m[K^[m[K
+[53.410s] In file included from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/rplidar_cmd.h:36[m[K,
+[53.411s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/rplidar.h:40[m[K,
+[53.411s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sdkcommon.h:49[m[K,
+[53.412s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/dataunnpacker_commondef.h:41[m[K,
+[53.413s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/dataunpacker.cpp:39[m[K:
+[53.414s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/sl_lidar_cmd.h:324:20:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kpayload[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[53.415s]   324 |     sl_u8  payload[[01;35m[K0[m[K];
+[53.433s]       |                    [01;35m[K^[m[K
+[53.449s] In file included from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/rplidar_protocol.h:36[m[K,
+[53.451s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/rplidar.h:39[m[K,
+[53.452s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sdkcommon.h:49[m[K,
+[53.453s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sl_lidar_driver.cpp:33[m[K:
+[53.455s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/sl_lidar_protocol.h:66:16:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kdata[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[53.456s]    66 |     sl_u8 data[[01;35m[K0[m[K];
+[53.458s]       |                [01;35m[K^[m[K
+[53.462s] In file included from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/rplidar_cmd.h:36[m[K,
+[53.464s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/rplidar.h:40[m[K,
+[53.466s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sdkcommon.h:49[m[K,
+[53.467s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sl_lidar_driver.cpp:33[m[K:
+[53.468s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/sl_lidar_cmd.h:324:20:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kpayload[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[53.472s]   324 |     sl_u8  payload[[01;35m[K0[m[K];
+[53.473s]       |                    [01;35m[K^[m[K
+[53.867s] In file included from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/rplidar_protocol.h:36[m[K,
+[53.867s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/rplidar.h:39[m[K,
+[53.868s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sdkcommon.h:49[m[K,
+[53.870s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunnpacker_commondef.h:41[m[K,
+[53.871s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/unpacker/handler_capsules.cpp:39[m[K:
+[53.871s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/sl_lidar_protocol.h:66:16:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kdata[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[53.872s]    66 |     sl_u8 data[[01;35m[K0[m[K];
+[53.873s]       |                [01;35m[K^[m[K
+[53.874s] In file included from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/rplidar_cmd.h:36[m[K,
+[53.875s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/rplidar.h:40[m[K,
+[53.875s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sdkcommon.h:49[m[K,
+[53.876s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunnpacker_commondef.h:41[m[K,
+[53.877s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/unpacker/handler_capsules.cpp:39[m[K:
+[53.878s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/sl_lidar_cmd.h:324:20:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kpayload[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[53.884s]   324 |     sl_u8  payload[[01;35m[K0[m[K];
+[53.885s]       |                    [01;35m[K^[m[K
+[54.795s] In file included from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/dataunpacker.cpp:40[m[K:
+[54.796s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/dataunpacker.h:[m[K In member function ‘[01m[Kvirtual void sl::internal::LIDARSampleDataListener::onCustomSampleDataDecoded(_u8, _u32, const void*, size_t)[m[K’:
+[54.797s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/dataunpacker.h:54:52:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KansType[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[54.798s]    54 |         virtual void onCustomSampleDataDecoded([01;35m[K_u8 ansType[m[K, _u32 customCode, const void* data, size_t size) {}
+[54.799s]       |                                                [01;35m[K~~~~^~~~~~~[m[K
+[54.801s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/dataunpacker.h:54:66:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KcustomCode[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[54.802s]    54 |         virtual void onCustomSampleDataDecoded(_u8 ansType, [01;35m[K_u32 customCode[m[K, const void* data, size_t size) {}
+[54.803s]       |                                                             [01;35m[K~~~~~^~~~~~~~~~[m[K
+[54.804s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/dataunpacker.h:54:90:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kdata[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[54.804s]    54 |         virtual void onCustomSampleDataDecoded(_u8 ansType, _u32 customCode, [01;35m[Kconst void* data[m[K, size_t size) {}
+[54.805s]       |                                                                              [01;35m[K~~~~~~~~~~~~^~~~[m[K
+[54.806s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/dataunpacker.h:54:103:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ksize[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[54.807s]    54 |         virtual void onCustomSampleDataDecoded(_u8 ansType, _u32 customCode, const void* data, [01;35m[Ksize_t size[m[K) {}
+[54.808s]       |                                                                                                [01;35m[K~~~~~~~^~~~[m[K
+[54.808s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/dataunpacker.h:[m[K In member function ‘[01m[Kvirtual void sl::internal::LIDARSampleDataListener::onDecodingError(int, _u8, const void*, size_t)[m[K’:
+[54.809s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/dataunpacker.h:56:42:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KerrMsg[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[54.810s]    56 |         virtual void onDecodingError([01;35m[Kint errMsg[m[K, _u8 ansType, const void* payload, size_t size) {}
+[54.811s]       |                                      [01;35m[K~~~~^~~~~~[m[K
+[54.811s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/dataunpacker.h:56:54:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KansType[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[54.824s]    56 |         virtual void onDecodingError(int errMsg, [01;35m[K_u8 ansType[m[K, const void* payload, size_t size) {}
+[54.825s]       |                                                  [01;35m[K~~~~^~~~~~~[m[K
+[54.826s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/dataunpacker.h:56:75:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kpayload[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[54.827s]    56 |         virtual void onDecodingError(int errMsg, _u8 ansType, [01;35m[Kconst void* payload[m[K, size_t size) {}
+[54.828s]       |                                                               [01;35m[K~~~~~~~~~~~~^~~~~~~[m[K
+[54.828s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/dataunpacker.h:56:91:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ksize[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[54.829s]    56 |         virtual void onDecodingError(int errMsg, _u8 ansType, const void* payload, [01;35m[Ksize_t size[m[K) {}
+[54.830s]       |                                                                                    [01;35m[K~~~~~~~^~~~[m[K
+[55.117s] In file included from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sl_lidar_driver.cpp:50[m[K:
+[55.119s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/dataunpacker.h:[m[K In member function ‘[01m[Kvirtual void sl::internal::LIDARSampleDataListener::onCustomSampleDataDecoded(_u8, _u32, const void*, size_t)[m[K’:
+[55.120s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/dataunpacker.h:54:52:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KansType[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[55.121s]    54 |         virtual void onCustomSampleDataDecoded([01;35m[K_u8 ansType[m[K, _u32 customCode, const void* data, size_t size) {}
+[55.122s]       |                                                [01;35m[K~~~~^~~~~~~[m[K
+[55.123s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/dataunpacker.h:54:66:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KcustomCode[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[55.123s]    54 |    virtual void onCustomSampleDataDecoded(_u8 ansType, [01;35m[K_u32 customCode[m[K, const void* data, size_t size) {}
+[55.124s]       |                                                        [01;35m[K~~~~~^~~~~~~~~~[m[K
+[55.125s] 
+[55.126s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/dataunpacker.h:54:90:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kdata[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[55.127s]    54 | SampleDataDecoded(_u8 ansType, _u32 customCode, [01;35m[Kconst void* data[m[K, size_t size) {}
+[55.127s]       |                                                 [01;35m[K~~~~~~~~~~~~^~~~[m[K
+[55.137s] 
+[55.138s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/dataunpacker.h:54:103:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ksize[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[55.139s]    54 | Decoded(_u8 ansType, _u32 customCode, const void* data, [01;35m[Ksize_t size[m[K) {}
+[55.139s]       |                                                         [01;35m[K~~~~~~~^~~~[m[K
+[55.140s] 
+[55.141s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/dataunpacker.h:[m[K In member function ‘[01m[Kvirtual void sl::internal::LIDARSampleDataListener::onDecodingError(int, _u8, const void*, size_t)[m[K’:
+[55.142s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/dataunpacker.h:56:42:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KerrMsg[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[55.143s]    56 |         virtual void onDecodingError([01;35m[Kint errMsg[m[K, _u8 ansType, const void* payload, size_t size) {}
+[55.144s]       |                                      [01;35m[K~~~~^~~~~~[m[K
+[55.145s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/dataunpacker.h:56:54:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KansType[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[55.146s]    56 |         virtual void onDecodingError(int errMsg, [01;35m[K_u8 ansType[m[K, const void* payload, size_t size) {}
+[55.147s]       |                                                  [01;35m[K~~~~^~~~~~~[m[K
+[55.148s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/dataunpacker.h:56:75:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kpayload[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[55.149s]    56 | l void onDecodingError(int errMsg, _u8 ansType, [01;35m[Kconst void* payload[m[K, size_t size) {}
+[55.149s]       |                                                 [01;35m[K~~~~~~~~~~~~^~~~~~~[m[K
+[55.150s] 
+[55.151s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/dataunpacker.h:56:91:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ksize[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[55.168s]    56 | dingError(int errMsg, _u8 ansType, const void* payload, [01;35m[Ksize_t size[m[K) {}
+[55.169s]       |                                                         [01;35m[K~~~~~~~^~~~[m[K
+[55.170s] 
+[55.202s] In file included from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sl_lidar_driver.cpp:51[m[K:
+[55.203s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sl_async_transceiver.h:[m[K In member function ‘[01m[Kvirtual void sl::internal::IAsyncProtocolCodec::onChannelError(u_result)[m[K’:
+[55.204s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sl_async_transceiver.h:90:48:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KerrCode[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[55.206s]    90 |         virtual void   onChannelError([01;35m[Ku_result errCode[m[K) {}
+[55.207s]       |                                       [01;35m[K~~~~~~~~~^~~~~~~[m[K
+[55.281s] In file included from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/unpacker/handler_capsules.cpp:40[m[K:
+[55.282s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:[m[K In member function ‘[01m[Kvirtual void sl::internal::LIDARSampleDataListener::onCustomSampleDataDecoded(_u8, _u32, const void*, size_t)[m[K’:
+[55.284s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:54:52:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KansType[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[55.285s]    54 |         virtual void onCustomSampleDataDecoded([01;35m[K_u8 ansType[m[K, _u32 customCode, const void* data, size_t size) {}
+[55.286s]       |                                                [01;35m[K~~~~^~~~~~~[m[K
+[55.287s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:54:66:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KcustomCode[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[55.287s]    54 |         virtual void onCustomSampleDataDecoded(_u8 ansType, [01;35m[K_u32 customCode[m[K, const void* data, size_t size) {}
+[55.288s]       |                                                             [01;35m[K~~~~~^~~~~~~~~~[m[K
+[55.289s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:54:90:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kdata[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[55.290s]    54 |         virtual void onCustomSampleDataDecoded(_u8 ansType, _u32 customCode, [01;35m[Kconst void* data[m[K, size_t size) {}
+[55.291s]       |                                                                              [01;35m[K~~~~~~~~~~~~^~~~[m[K
+[55.292s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:54:103:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ksize[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[55.292s]    54 |         virtual void onCustomSampleDataDecoded(_u8 ansType, _u32 customCode, const void* data, [01;35m[Ksize_t size[m[K) {}
+[55.293s]       |                                                                                                [01;35m[K~~~~~~~^~~~[m[K
+[55.294s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:[m[K In member function ‘[01m[Kvirtual void sl::internal::LIDARSampleDataListener::onDecodingError(int, _u8, const void*, size_t)[m[K’:
+[55.295s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:56:42:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KerrMsg[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[55.295s]    56 |         virtual void onDecodingError([01;35m[Kint errMsg[m[K, _u8 ansType, const void* payload, size_t size) {}
+[55.308s]       |                                      [01;35m[K~~~~^~~~~~[m[K
+[55.309s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:56:54:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KansType[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[55.310s]    56 |         virtual void onDecodingError(int errMsg, [01;35m[K_u8 ansType[m[K, const void* payload, size_t size) {}
+[55.311s]       |                                                  [01;35m[K~~~~^~~~~~~[m[K
+[55.311s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:56:75:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kpayload[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[55.312s]    56 |         virtual void onDecodingError(int errMsg, _u8 ansType, [01;35m[Kconst void* payload[m[K, size_t size) {}
+[55.313s]       |                                                               [01;35m[K~~~~~~~~~~~~^~~~~~~[m[K
+[55.314s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:56:91:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ksize[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[55.314s]    56 |         virtual void onDecodingError(int errMsg, _u8 ansType, const void* payload, [01;35m[Ksize_t size[m[K) {}
+[55.315s]       |                                                                                    [01;35m[K~~~~~~~^~~~[m[K
+[55.352s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/unpacker/handler_capsules.cpp:[m[K In member function ‘[01m[Kvoid sl::internal::unpacker::UnpackerHandler_DenseCapsuleNode::_onScanNodeDenseCapsuleData(rplidar_response_dense_capsule_measurement_nodes_t&, sl::internal::LIDARSampleDataUnpackerInner*)[m[K’:
+[55.353s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/unpacker/handler_capsules.cpp:763:30:[m[K [01;35m[Kwarning: [m[Ktype qualifiers ignored on cast result type [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wignored-qualifiers-Wignored-qualifiers]8;;[m[K]
+[55.353s]   763 |             const int dist = [01;35m[Kstatic_cast<const int>(_cached_previous_dense_capsuledata.cabins[pos].distance)[m[K;
+[55.354s]       |                              [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[55.365s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sl_lidar_driver.cpp:[m[K In member function ‘[01m[Kvirtual sl_result sl::SlamtecLidarDriver::reset(sl_u32)[m[K’:
+[55.366s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sl_lidar_driver.cpp:511:32:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KtimeoutInMs[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[55.367s]   511 |         sl_result reset([01;35m[Ksl_u32 timeoutInMs = DEFAULT_TIMEOUT[m[K)
+[55.368s]       |                         [01;35m[K~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[55.389s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sl_lidar_driver.cpp:[m[K In member function ‘[01m[Kvirtual sl_result sl::SlamtecLidarDriver::startScan(bool, bool, sl_u32, sl::LidarScanMode*)[m[K’:
+[55.390s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sl_lidar_driver.cpp:586:69:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Koptions[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[55.391s]   586 | sl_result startScan(bool force, bool useTypicalScan, [01;35m[Ksl_u32 options = 0[m[K, LidarScanMode* outUsedScanMode = nullptr)
+[55.392s]       |                                                      [01;35m[K~~~~~~~^~~~~~~~~~~[m[K
+[55.392s] 
+[55.406s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sl_lidar_driver.cpp:[m[K In member function ‘[01m[Kvirtual sl_result sl::SlamtecLidarDriver::stop(sl_u32)[m[K’:
+[55.407s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sl_lidar_driver.cpp:763:31:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ktimeout[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[55.407s]   763 |         sl_result stop([01;35m[Ksl_u32 timeout = DEFAULT_TIMEOUT[m[K)
+[55.408s]       |                        [01;35m[K~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[55.420s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sl_lidar_driver.cpp:[m[K In member function ‘[01m[Kvirtual sl_result sl::SlamtecLidarDriver::getFrequency(const sl::LidarScanMode&, const sl_lidar_response_measurement_node_hq_t*, size_t, float&)[m[K’:
+[55.422s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sl_lidar_driver.cpp:880:110:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Knodes[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[55.423s]   880 | e& scanMode, [01;35m[Kconst sl_lidar_response_measurement_node_hq_t* nodes[m[K, size_t count, float& frequency)
+[55.425s]       |              [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~[m[K
+[55.426s] 
+[55.442s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sl_lidar_driver.cpp:[m[K In member function ‘[01m[Kvirtual sl_result sl::SlamtecLidarDriver::getMotorInfo(sl::LidarMotorInfo&, sl_u32)[m[K’:
+[55.443s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sl_lidar_driver.cpp:1023:66:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KtimeoutInMs[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[55.444s]  1023 |    sl_result getMotorInfo(LidarMotorInfo &motorInfo, [01;35m[Ksl_u32 timeoutInMs[m[K)
+[55.444s]       |                                                      [01;35m[K~~~~~~~^~~~~~~~~~~[m[K
+[55.445s] 
+[55.454s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sl_lidar_driver.cpp:[m[K In member function ‘[01m[Ku_result sl::SlamtecLidarDriver::getScanModeCount(sl_u16&, sl_u32)[m[K’:
+[55.455s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sl_lidar_driver.cpp:1199:61:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KtimeoutInMs[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[55.455s]  1199 |         u_result getScanModeCount(sl_u16& modeCount, [01;35m[Ksl_u32 timeoutInMs = DEFAULT_TIMEOUT[m[K)
+[55.456s]       |                                                      [01;35m[K~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[55.721s] /home/tne/ros2_ws/src/rplidar_ros/sdk/src/sl_lidar_driver.cpp: In instantiation of ‘[01m[Kvoid sl::RawSampleNodeHolder<T>::pushNode(_u64, const T*) [with T = sl_lidar_response_measurement_node_hq_t; _u64 = long unsigned int][m[K’:
+[55.722s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sl_lidar_driver.cpp:1648:42:[m[K   required from here
+[55.723s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sl_lidar_driver.cpp:202:28:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ktimestamp_uS[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[55.725s]   202 |         void pushNode([01;35m[K_u64 timestamp_uS[m[K, const T* node)
+[55.726s]       |                       [01;35m[K~~~~~^~~~~~~~~~~~[m[K
+[56.272s] [ 55%] [32mBuilding CXX object CMakeFiles/rplidar_composition.dir/sdk/src/dataunpacker/unpacker/handler_hqnode.cpp.o[0m
+[56.345s] [ 57%] [32mBuilding CXX object CMakeFiles/rplidar_composition.dir/sdk/src/dataunpacker/unpacker/handler_normalnode.cpp.o[0m
+[56.496s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sl_lidar_driver.cpp:[m[K At global scope:
+[56.497s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sl_lidar_driver.cpp:83:17:[m[K [01;35m[Kwarning: [m[K‘[01m[Kvoid sl::convert(const sl_lidar_response_measurement_node_hq_t&, sl_lidar_response_measurement_node_t&)[m[K’ defined but not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-function-Wunused-function]8;;[m[K]
+[56.497s]    83 |     static void [01;35m[Kconvert[m[K(const sl_lidar_response_measurement_node_hq_t& from, sl_lidar_response_measurement_node_t& to)
+[56.498s]       |                 [01;35m[K^~~~~~~[m[K
+[56.499s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sl_lidar_driver.cpp:75:17:[m[K [01;35m[Kwarning: [m[K‘[01m[Kvoid sl::convert(const sl_lidar_response_measurement_node_t&, sl_lidar_response_measurement_node_hq_t&)[m[K’ defined but not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-function-Wunused-function]8;;[m[K]
+[56.499s]    75 |     static void [01;35m[Kconvert[m[K(const sl_lidar_response_measurement_node_t& from, sl_lidar_response_measurement_node_hq_t& to)
+[56.500s]       |                 [01;35m[K^~~~~~~[m[K
+[56.501s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sl_lidar_driver.cpp:70:17:[m[K [01;35m[Kwarning: [m[K‘[01m[Kvoid sl::printDeprecationWarn(const char*, const char*)[m[K’ defined but not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-function-Wunused-function]8;;[m[K]
+[56.501s]    70 |     static void [01;35m[KprintDeprecationWarn[m[K(const char* fn, const char* replacement)
+[56.502s]       |                 [01;35m[K^~~~~~~~~~~~~~~~~~~~[m[K
+[58.593s] [ 60%] [32mBuilding CXX object CMakeFiles/rplidar_node.dir/sdk/src/sl_lidarprotocol_codec.cpp.o[0m
+[59.420s] In file included from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/rplidar_protocol.h:36[m[K,
+[59.421s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/rplidar.h:39[m[K,
+[59.422s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sdkcommon.h:49[m[K,
+[59.423s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunnpacker_commondef.h:41[m[K,
+[59.425s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/unpacker/handler_normalnode.cpp:39[m[K:
+[59.426s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/sl_lidar_protocol.h:66:16:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kdata[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[59.427s]    66 |     sl_u8 data[[01;35m[K0[m[K];
+[59.428s]       |                [01;35m[K^[m[K
+[59.431s] In file included from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/rplidar_cmd.h:36[m[K,
+[59.434s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/rplidar.h:40[m[K,
+[59.434s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sdkcommon.h:49[m[K,
+[59.435s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunnpacker_commondef.h:41[m[K,
+[59.436s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/unpacker/handler_normalnode.cpp:39[m[K:
+[59.438s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/sl_lidar_cmd.h:324:20:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kpayload[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[59.439s]   324 |     sl_u8  payload[[01;35m[K0[m[K];
+[59.445s]       |                    [01;35m[K^[m[K
+[59.488s] In file included from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/rplidar_protocol.h:36[m[K,
+[59.489s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/rplidar.h:39[m[K,
+[59.489s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sdkcommon.h:49[m[K,
+[59.490s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunnpacker_commondef.h:41[m[K,
+[59.491s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/unpacker/handler_hqnode.cpp:39[m[K:
+[59.492s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/sl_lidar_protocol.h:66:16:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kdata[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[59.493s]    66 |     sl_u8 data[[01;35m[K0[m[K];
+[59.493s]       |                [01;35m[K^[m[K
+[59.494s] In file included from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/rplidar_cmd.h:36[m[K,
+[59.495s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/rplidar.h:40[m[K,
+[59.495s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sdkcommon.h:49[m[K,
+[59.496s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunnpacker_commondef.h:41[m[K,
+[59.496s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/unpacker/handler_hqnode.cpp:39[m[K:
+[59.497s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/sl_lidar_cmd.h:324:20:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kpayload[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[59.497s]   324 |     sl_u8  payload[[01;35m[K0[m[K];
+[59.498s]       |                    [01;35m[K^[m[K
+[60.609s] In file included from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/unpacker/handler_normalnode.cpp:40[m[K:
+[60.610s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:[m[K In member function ‘[01m[Kvirtual void sl::internal::LIDARSampleDataListener::onCustomSampleDataDecoded(_u8, _u32, const void*, size_t)[m[K’:
+[60.611s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:54:52:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KansType[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[60.612s]    54 |         virtual void onCustomSampleDataDecoded([01;35m[K_u8 ansType[m[K, _u32 customCode, const void* data, size_t size) {}
+[60.613s]       |                                                [01;35m[K~~~~^~~~~~~[m[K
+[60.613s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:54:66:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KcustomCode[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[60.614s]    54 |         virtual void onCustomSampleDataDecoded(_u8 ansType, [01;35m[K_u32 customCode[m[K, const void* data, size_t size) {}
+[60.615s]       |                                                             [01;35m[K~~~~~^~~~~~~~~~[m[K
+[60.615s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:54:90:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kdata[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[60.616s]    54 |         virtual void onCustomSampleDataDecoded(_u8 ansType, _u32 customCode, [01;35m[Kconst void* data[m[K, size_t size) {}
+[60.617s]       |                                                                              [01;35m[K~~~~~~~~~~~~^~~~[m[K
+[60.618s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:54:103:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ksize[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[60.618s]    54 |         virtual void onCustomSampleDataDecoded(_u8 ansType, _u32 customCode, const void* data, [01;35m[Ksize_t size[m[K) {}
+[60.619s]       |                                                                                                [01;35m[K~~~~~~~^~~~[m[K
+[60.620s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:[m[K In member function ‘[01m[Kvirtual void sl::internal::LIDARSampleDataListener::onDecodingError(int, _u8, const void*, size_t)[m[K’:
+[60.621s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:56:42:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KerrMsg[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[60.622s]    56 |         virtual void onDecodingError([01;35m[Kint errMsg[m[K, _u8 ansType, const void* payload, size_t size) {}
+[60.622s]       |                                      [01;35m[K~~~~^~~~~~[m[K
+[60.623s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:56:54:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KansType[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[60.637s]    56 |         virtual void onDecodingError(int errMsg, [01;35m[K_u8 ansType[m[K, const void* payload, size_t size) {}
+[60.637s]       |                                                  [01;35m[K~~~~^~~~~~~[m[K
+[60.638s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:56:75:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kpayload[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[60.639s]    56 |         virtual void onDecodingError(int errMsg, _u8 ansType, [01;35m[Kconst void* payload[m[K, size_t size) {}
+[60.640s]       |                                                               [01;35m[K~~~~~~~~~~~~^~~~~~~[m[K
+[60.641s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:56:91:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ksize[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[60.642s]    56 |         virtual void onDecodingError(int errMsg, _u8 ansType, const void* payload, [01;35m[Ksize_t size[m[K) {}
+[60.642s]       |                                                                                    [01;35m[K~~~~~~~^~~~[m[K
+[60.679s] In file included from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/unpacker/handler_hqnode.cpp:40[m[K:
+[60.680s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:[m[K In member function ‘[01m[Kvirtual void sl::internal::LIDARSampleDataListener::onCustomSampleDataDecoded(_u8, _u32, const void*, size_t)[m[K’:
+[60.681s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:54:52:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KansType[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[60.682s]    54 |         virtual void onCustomSampleDataDecoded([01;35m[K_u8 ansType[m[K, _u32 customCode, const void* data, size_t size) {}
+[60.682s]       |                                                [01;35m[K~~~~^~~~~~~[m[K
+[60.683s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:54:66:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KcustomCode[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[60.684s]    54 |         virtual void onCustomSampleDataDecoded(_u8 ansType, [01;35m[K_u32 customCode[m[K, const void* data, size_t size) {}
+[60.686s]       |                                                             [01;35m[K~~~~~^~~~~~~~~~[m[K
+[60.687s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:54:90:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kdata[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[60.688s]    54 |         virtual void onCustomSampleDataDecoded(_u8 ansType, _u32 customCode, [01;35m[Kconst void* data[m[K, size_t size) {}
+[60.689s]       |                                                                              [01;35m[K~~~~~~~~~~~~^~~~[m[K
+[60.690s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:54:103:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ksize[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[60.690s]    54 |         virtual void onCustomSampleDataDecoded(_u8 ansType, _u32 customCode, const void* data, [01;35m[Ksize_t size[m[K) {}
+[60.691s]       |                                                                                                [01;35m[K~~~~~~~^~~~[m[K
+[60.692s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:[m[K In member function ‘[01m[Kvirtual void sl::internal::LIDARSampleDataListener::onDecodingError(int, _u8, const void*, size_t)[m[K’:
+[60.709s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:56:42:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KerrMsg[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[60.709s]    56 |         virtual void onDecodingError([01;35m[Kint errMsg[m[K, _u8 ansType, const void* payload, size_t size) {}
+[60.710s]       |                                      [01;35m[K~~~~^~~~~~[m[K
+[60.711s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:56:54:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KansType[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[60.712s]    56 |         virtual void onDecodingError(int errMsg, [01;35m[K_u8 ansType[m[K, const void* payload, size_t size) {}
+[60.712s]       |                                                  [01;35m[K~~~~^~~~~~~[m[K
+[60.713s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:56:75:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kpayload[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[60.714s]    56 |         virtual void onDecodingError(int errMsg, _u8 ansType, [01;35m[Kconst void* payload[m[K, size_t size) {}
+[60.715s]       |                                                               [01;35m[K~~~~~~~~~~~~^~~~~~~[m[K
+[60.715s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:56:91:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ksize[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[60.716s]    56 |         virtual void onDecodingError(int errMsg, _u8 ansType, const void* payload, [01;35m[Ksize_t size[m[K) {}
+[60.717s]       |                                                                                    [01;35m[K~~~~~~~^~~~[m[K
+[61.329s] [ 63%] [32mBuilding CXX object CMakeFiles/rplidar_composition.dir/sdk/src/hal/thread.cpp.o[0m
+[61.450s] [ 65%] [32mBuilding CXX object CMakeFiles/rplidar_composition.dir/sdk/src/rplidar_driver.cpp.o[0m
+[61.825s] In file included from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/rplidar_protocol.h:36[m[K,
+[61.826s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/rplidar.h:39[m[K,
+[61.826s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sdkcommon.h:49[m[K,
+[61.827s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sl_lidarprotocol_codec.cpp:35[m[K:
+[61.827s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/sl_lidar_protocol.h:66:16:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kdata[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[61.829s]    66 |     sl_u8 data[[01;35m[K0[m[K];
+[61.829s]       |                [01;35m[K^[m[K
+[61.830s] In file included from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/rplidar_cmd.h:36[m[K,
+[61.830s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/rplidar.h:40[m[K,
+[61.831s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sdkcommon.h:49[m[K,
+[61.831s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sl_lidarprotocol_codec.cpp:35[m[K:
+[61.832s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/sl_lidar_cmd.h:324:20:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kpayload[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[61.833s]   324 |     sl_u8  payload[[01;35m[K0[m[K];
+[61.834s]       |                    [01;35m[K^[m[K
+[63.170s] In file included from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sl_lidarprotocol_codec.cpp:49[m[K:
+[63.171s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sl_async_transceiver.h:[m[K In member function ‘[01m[Kvirtual void sl::internal::IAsyncProtocolCodec::onChannelError(u_result)[m[K’:
+[63.172s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sl_async_transceiver.h:90:48:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KerrCode[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[63.173s]    90 |         virtual void   onChannelError([01;35m[Ku_result errCode[m[K) {}
+[63.174s]       |                                       [01;35m[K~~~~~~~~~^~~~~~~[m[K
+[63.737s] [ 68%] [32m[1mLinking CXX executable rplidar_client[0m
+[63.900s] [ 71%] [32mBuilding CXX object CMakeFiles/rplidar_node.dir/sdk/src/sl_serial_channel.cpp.o[0m
+[64.427s] In file included from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/rplidar_protocol.h:36[m[K,
+[64.428s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/rplidar.h:39[m[K,
+[64.429s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sdkcommon.h:49[m[K,
+[64.430s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/hal/thread.cpp:35[m[K:
+[64.431s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/sl_lidar_protocol.h:66:16:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kdata[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[64.434s]    66 |     sl_u8 data[[01;35m[K0[m[K];
+[64.435s]       |                [01;35m[K^[m[K
+[64.444s] In file included from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/rplidar_cmd.h:36[m[K,
+[64.445s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/rplidar.h:40[m[K,
+[64.447s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sdkcommon.h:49[m[K,
+[64.448s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/hal/thread.cpp:35[m[K:
+[64.450s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/sl_lidar_cmd.h:324:20:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kpayload[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[64.451s]   324 |     sl_u8  payload[[01;35m[K0[m[K];
+[64.461s]       |                    [01;35m[K^[m[K
+[64.916s] In file included from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/rplidar_protocol.h:36[m[K,
+[64.918s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/rplidar.h:39[m[K,
+[64.920s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sdkcommon.h:49[m[K,
+[64.922s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/rplidar_driver.cpp:33[m[K:
+[64.924s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/sl_lidar_protocol.h:66:16:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kdata[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[64.925s]    66 |     sl_u8 data[[01;35m[K0[m[K];
+[64.926s]       |                [01;35m[K^[m[K
+[64.928s] In file included from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/rplidar_cmd.h:36[m[K,
+[64.930s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/rplidar.h:40[m[K,
+[64.931s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sdkcommon.h:49[m[K,
+[64.945s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/rplidar_driver.cpp:33[m[K:
+[64.946s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/sl_lidar_cmd.h:324:20:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kpayload[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[64.947s]   324 |     sl_u8  payload[[01;35m[K0[m[K];
+[64.948s]       |                    [01;35m[K^[m[K
+[64.989s] In file included from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/hal/thread.cpp:43[m[K:
+[64.990s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/arch/linux/thread.hpp:[m[K In static member function ‘[01m[Kstatic rp::hal::Thread rp::hal::Thread::create(thread_proc_t, void*)[m[K’:
+[64.992s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/arch/linux/thread.hpp:52:57:[m[K [01;35m[Kwarning: [m[Kcast between incompatible function types from ‘[01m[Kthread_proc_t[m[K’ {aka ‘[01m[Klong unsigned int (*)(void*)[m[K’} to ‘[01m[Kvoid* (*)(void*)[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wcast-function-type-Wcast-function-type]8;;[m[K]
+[64.994s]    52 |     pthread_create((pthread_t *)&newborn._handle, NULL, [01;35m[K(void * (*)(void *))proc[m[K, data);
+[64.995s]       |                                                         [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[65.004s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/arch/linux/thread.hpp:[m[K In member function ‘[01m[Ku_result rp::hal::Thread::join(long unsigned int)[m[K’:
+[65.006s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/arch/linux/thread.hpp:176:37:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ktimeout[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[65.008s]   176 | u_result Thread::join([01;35m[Kunsigned long timeout[m[K)
+[65.009s]       |                       [01;35m[K~~~~~~~~~~~~~~^~~~~~~[m[K
+[65.605s] [ 73%] [32mBuilding CXX object CMakeFiles/rplidar_composition.dir/sdk/src/sl_async_transceiver.cpp.o[0m
+[65.989s] In file included from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/sl_lidar_cmd.h:41[m[K,
+[65.990s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/sl_lidar_driver.h:54[m[K,
+[65.992s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sl_serial_channel.cpp:33[m[K:
+[65.993s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/sl_lidar_protocol.h:66:16:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kdata[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[65.995s]    66 |     sl_u8 data[[01;35m[K0[m[K];
+[65.997s]       |                [01;35m[K^[m[K
+[66.002s] In file included from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/sl_lidar_driver.h:54[m[K,
+[66.004s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sl_serial_channel.cpp:33[m[K:
+[66.005s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/sl_lidar_cmd.h:324:20:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kpayload[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[66.007s]   324 |     sl_u8  payload[[01;35m[K0[m[K];
+[66.008s]       |                    [01;35m[K^[m[K
+[66.025s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/rplidar_driver.cpp:[m[K In member function ‘[01m[Ku_result rp::standalone::rplidar::RPlidarDriver::connect(const char*, _u32, _u32)[m[K’:
+[66.026s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/rplidar_driver.cpp:67:77:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kflag[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[66.029s]    67 |     u_result RPlidarDriver::connect(const char *path, _u32 portOrBaud, [01;35m[K_u32 flag[m[K)
+[66.030s]       |                                                                        [01;35m[K~~~~~^~~~[m[K
+[66.031s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/rplidar_driver.cpp:[m[K In member function ‘[01m[Ku_result rp::standalone::rplidar::RPlidarDriver::reset(_u32)[m[K’:
+[66.032s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/rplidar_driver.cpp:101:40:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ktimeout[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[66.033s]   101 |     u_result RPlidarDriver::reset([01;35m[K_u32 timeout[m[K)
+[66.034s]       |                                   [01;35m[K~~~~~^~~~~~~[m[K
+[66.036s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/rplidar_driver.cpp:[m[K In member function ‘[01m[Ku_result rp::standalone::rplidar::RPlidarDriver::getScanDataWithInterval(rplidar_response_measurement_node_t*, size_t&)[m[K’:
+[66.037s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/rplidar_driver.cpp:180:91:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Knodebuffer[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[66.038s]   180 |     u_result RPlidarDriver::getScanDataWithInterval([01;35m[Krplidar_response_measurement_node_t * nodebuffer[m[K, size_t & count)
+[66.039s]       |                                                     [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~[m[K
+[66.040s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/rplidar_driver.cpp:180:112:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kcount[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[66.041s]   180 |     u_result RPlidarDriver::getScanDataWithInterval(rplidar_response_measurement_node_t * nodebuffer, [01;35m[Ksize_t & count[m[K)
+[66.042s]       |                                                                                                       [01;35m[K~~~~~~~~~^~~~~[m[K
+[66.425s] [ 76%] [32mBuilding CXX object CMakeFiles/rplidar_node.dir/sdk/src/sl_tcp_channel.cpp.o[0m
+[66.517s] [ 76%] Built target rplidar_client
+[66.562s] [ 78%] [32mBuilding CXX object CMakeFiles/rplidar_composition.dir/sdk/src/sl_crc.cpp.o[0m
+[66.690s] In file included from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/sl_lidar_cmd.h:41[m[K,
+[66.690s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/sl_crc.h:36[m[K,
+[66.691s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sl_crc.cpp:33[m[K:
+[66.691s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/sl_lidar_protocol.h:66:16:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kdata[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[66.692s]    66 |     sl_u8 data[[01;35m[K0[m[K];
+[66.693s]       |                [01;35m[K^[m[K
+[66.694s] In file included from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/sl_crc.h:36[m[K,
+[66.695s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sl_crc.cpp:33[m[K:
+[66.696s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/sl_lidar_cmd.h:324:20:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kpayload[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[66.697s]   324 |     sl_u8  payload[[01;35m[K0[m[K];
+[66.697s]       |                    [01;35m[K^[m[K
+[66.735s] [ 81%] [32mBuilding CXX object CMakeFiles/rplidar_composition.dir/sdk/src/sl_lidar_driver.cpp.o[0m
+[66.792s] [ 84%] [32mBuilding CXX object CMakeFiles/rplidar_composition.dir/sdk/src/sl_lidarprotocol_codec.cpp.o[0m
+[68.003s] In file included from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/sl_lidar_cmd.h:41[m[K,
+[68.004s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/sl_lidar_driver.h:54[m[K,
+[68.005s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sl_tcp_channel.cpp:33[m[K:
+[68.007s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/sl_lidar_protocol.h:66:16:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kdata[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[68.008s]    66 |     sl_u8 data[[01;35m[K0[m[K];
+[68.009s]       |                [01;35m[K^[m[K
+[68.013s] In file included from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/sl_lidar_driver.h:54[m[K,
+[68.014s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sl_tcp_channel.cpp:33[m[K:
+[68.016s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/sl_lidar_cmd.h:324:20:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kpayload[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[68.018s]   324 |     sl_u8  payload[[01;35m[K0[m[K];
+[68.019s]       |                    [01;35m[K^[m[K
+[68.047s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sl_tcp_channel.cpp:[m[K In member function ‘[01m[Kvoid sl::TcpChannel::setStatus(_u32)[m[K’:
+[68.048s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sl_tcp_channel.cpp:109:29:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kflag[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[68.050s]   109 |         void setStatus([01;35m[K_u32 flag[m[K){}
+[68.051s]       |                        [01;35m[K~~~~~^~~~[m[K
+[68.364s] In file included from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/rplidar_protocol.h:36[m[K,
+[68.365s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/rplidar.h:39[m[K,
+[68.365s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sdkcommon.h:49[m[K,
+[68.366s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sl_async_transceiver.cpp:35[m[K:
+[68.367s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/sl_lidar_protocol.h:66:16:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kdata[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[68.368s]    66 |     sl_u8 data[[01;35m[K0[m[K];
+[68.369s]       |                [01;35m[K^[m[K
+[68.370s] In file included from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/rplidar_cmd.h:36[m[K,
+[68.371s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/rplidar.h:40[m[K,
+[68.372s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sdkcommon.h:49[m[K,
+[68.373s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sl_async_transceiver.cpp:35[m[K:
+[68.374s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/sl_lidar_cmd.h:324:20:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kpayload[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[68.375s]   324 |     sl_u8  payload[[01;35m[K0[m[K];
+[68.375s]       |                    [01;35m[K^[m[K
+[68.477s] [ 86%] [32mBuilding CXX object CMakeFiles/rplidar_node.dir/sdk/src/sl_udp_channel.cpp.o[0m
+[69.086s] In file included from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sl_async_transceiver.cpp:44[m[K:
+[69.087s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sl_async_transceiver.h:[m[K In member function ‘[01m[Kvirtual void sl::internal::IAsyncProtocolCodec::onChannelError(u_result)[m[K’:
+[69.088s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sl_async_transceiver.h:90:48:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KerrCode[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[69.089s]    90 |         virtual void   onChannelError([01;35m[Ku_result errCode[m[K) {}
+[69.090s]       |                                       [01;35m[K~~~~~~~~~^~~~~~~[m[K
+[69.591s] In file included from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/rplidar_protocol.h:36[m[K,
+[69.592s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/rplidar.h:39[m[K,
+[69.594s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sdkcommon.h:49[m[K,
+[69.595s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sl_lidarprotocol_codec.cpp:35[m[K:
+[69.596s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/sl_lidar_protocol.h:66:16:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kdata[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[69.597s]    66 |     sl_u8 data[[01;35m[K0[m[K];
+[69.597s]       |                [01;35m[K^[m[K
+[69.598s] In file included from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/rplidar_cmd.h:36[m[K,
+[69.599s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/rplidar.h:40[m[K,
+[69.612s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sdkcommon.h:49[m[K,
+[69.614s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sl_lidarprotocol_codec.cpp:35[m[K:
+[69.614s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/sl_lidar_cmd.h:324:20:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kpayload[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[69.615s]   324 |     sl_u8  payload[[01;35m[K0[m[K];
+[69.616s]       |                    [01;35m[K^[m[K
+[69.677s] In file included from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/rplidar_protocol.h:36[m[K,
+[69.678s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/rplidar.h:39[m[K,
+[69.679s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sdkcommon.h:49[m[K,
+[69.680s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sl_lidar_driver.cpp:33[m[K:
+[69.681s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/sl_lidar_protocol.h:66:16:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kdata[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[69.681s]    66 |     sl_u8 data[[01;35m[K0[m[K];
+[69.682s]       |                [01;35m[K^[m[K
+[69.683s] In file included from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/rplidar_cmd.h:36[m[K,
+[69.684s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/rplidar.h:40[m[K,
+[69.685s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sdkcommon.h:49[m[K,
+[69.685s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sl_lidar_driver.cpp:33[m[K:
+[69.686s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/sl_lidar_cmd.h:324:20:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kpayload[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[69.687s]   324 |     sl_u8  payload[[01;35m[K0[m[K];
+[69.687s]       |                    [01;35m[K^[m[K
+[70.146s] [ 89%] [32mBuilding CXX object CMakeFiles/rplidar_composition.dir/sdk/src/sl_serial_channel.cpp.o[0m
+[70.333s] In file included from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/sl_lidar_cmd.h:41[m[K,
+[70.334s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/sl_lidar_driver.h:54[m[K,
+[70.336s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sl_udp_channel.cpp:33[m[K:
+[70.338s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/sl_lidar_protocol.h:66:16:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kdata[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[70.340s]    66 |     sl_u8 data[[01;35m[K0[m[K];
+[70.342s]       |                [01;35m[K^[m[K
+[70.345s] In file included from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/sl_lidar_driver.h:54[m[K,
+[70.347s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sl_udp_channel.cpp:33[m[K:
+[70.348s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/sl_lidar_cmd.h:324:20:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kpayload[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[70.349s]   324 |     sl_u8  payload[[01;35m[K0[m[K];
+[70.350s]       |                    [01;35m[K^[m[K
+[70.376s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sl_udp_channel.cpp:[m[K In member function ‘[01m[Kvoid sl::UdpChannel::setStatus(_u32)[m[K’:
+[70.377s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sl_udp_channel.cpp:112:29:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kflag[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[70.379s]   112 |         void setStatus([01;35m[K_u32 flag[m[K){}
+[70.380s]       |                        [01;35m[K~~~~~^~~~[m[K
+[70.711s] [ 92%] [32m[1mLinking CXX executable rplidar_node[0m
+[70.882s] In file included from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sl_lidarprotocol_codec.cpp:49[m[K:
+[70.883s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sl_async_transceiver.h:[m[K In member function ‘[01m[Kvirtual void sl::internal::IAsyncProtocolCodec::onChannelError(u_result)[m[K’:
+[70.884s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sl_async_transceiver.h:90:48:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KerrCode[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[70.885s]    90 |         virtual void   onChannelError([01;35m[Ku_result errCode[m[K) {}
+[70.886s]       |                                       [01;35m[K~~~~~~~~~^~~~~~~[m[K
+[71.234s] In file included from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sl_lidar_driver.cpp:50[m[K:
+[71.235s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/dataunpacker.h:[m[K In member function ‘[01m[Kvirtual void sl::internal::LIDARSampleDataListener::onCustomSampleDataDecoded(_u8, _u32, const void*, size_t)[m[K’:
+[71.237s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/dataunpacker.h:54:52:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KansType[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[71.239s]    54 |         virtual void onCustomSampleDataDecoded([01;35m[K_u8 ansType[m[K, _u32 customCode, const void* data, size_t size) {}
+[71.240s]       |                                                [01;35m[K~~~~^~~~~~~[m[K
+[71.240s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/dataunpacker.h:54:66:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KcustomCode[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[71.241s]    54 |         virtual void onCustomSampleDataDecoded(_u8 ansType, [01;35m[K_u32 customCode[m[K, const void* data, size_t size) {}
+[71.242s]       |                                                             [01;35m[K~~~~~^~~~~~~~~~[m[K
+[71.243s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/dataunpacker.h:54:90:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kdata[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[71.244s]    54 |         virtual void onCustomSampleDataDecoded(_u8 ansType, _u32 customCode, [01;35m[Kconst void* data[m[K, size_t size) {}
+[71.245s]       |                                                                              [01;35m[K~~~~~~~~~~~~^~~~[m[K
+[71.245s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/dataunpacker.h:54:103:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ksize[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[71.246s]    54 |         virtual void onCustomSampleDataDecoded(_u8 ansType, _u32 customCode, const void* data, [01;35m[Ksize_t size[m[K) {}
+[71.247s]       |                                                                                                [01;35m[K~~~~~~~^~~~[m[K
+[71.260s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/dataunpacker.h:[m[K In member function ‘[01m[Kvirtual void sl::internal::LIDARSampleDataListener::onDecodingError(int, _u8, const void*, size_t)[m[K’:
+[71.261s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/dataunpacker.h:56:42:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KerrMsg[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[71.262s]    56 |         virtual void onDecodingError([01;35m[Kint errMsg[m[K, _u8 ansType, const void* payload, size_t size) {}
+[71.262s]       |                                      [01;35m[K~~~~^~~~~~[m[K
+[71.263s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/dataunpacker.h:56:54:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KansType[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[71.264s]    56 |         virtual void onDecodingError(int errMsg, [01;35m[K_u8 ansType[m[K, const void* payload, size_t size) {}
+[71.265s]       |                                                  [01;35m[K~~~~^~~~~~~[m[K
+[71.267s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/dataunpacker.h:56:75:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kpayload[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[71.267s]    56 |         virtual void onDecodingError(int errMsg, _u8 ansType, [01;35m[Kconst void* payload[m[K, size_t size) {}
+[71.268s]       |                                                               [01;35m[K~~~~~~~~~~~~^~~~~~~[m[K
+[71.269s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/dataunpacker/dataunpacker.h:56:91:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ksize[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[71.285s]    56 |         virtual void onDecodingError(int errMsg, _u8 ansType, const void* payload, [01;35m[Ksize_t size[m[K) {}
+[71.285s]       |                                                                                    [01;35m[K~~~~~~~^~~~[m[K
+[71.317s] In file included from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sl_lidar_driver.cpp:51[m[K:
+[71.318s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sl_async_transceiver.h:[m[K In member function ‘[01m[Kvirtual void sl::internal::IAsyncProtocolCodec::onChannelError(u_result)[m[K’:
+[71.319s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sl_async_transceiver.h:90:48:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KerrCode[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[71.320s]    90 |         virtual void   onChannelError([01;35m[Ku_result errCode[m[K) {}
+[71.320s]       |                                       [01;35m[K~~~~~~~~~^~~~~~~[m[K
+[71.509s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sl_lidar_driver.cpp:[m[K In member function ‘[01m[Kvirtual sl_result sl::SlamtecLidarDriver::reset(sl_u32)[m[K’:
+[71.510s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sl_lidar_driver.cpp:511:32:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KtimeoutInMs[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[71.511s]   511 |         sl_result reset([01;35m[Ksl_u32 timeoutInMs = DEFAULT_TIMEOUT[m[K)
+[71.512s]       |                         [01;35m[K~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[71.539s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sl_lidar_driver.cpp:[m[K In member function ‘[01m[Kvirtual sl_result sl::SlamtecLidarDriver::startScan(bool, bool, sl_u32, sl::LidarScanMode*)[m[K’:
+[71.540s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sl_lidar_driver.cpp:586:69:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Koptions[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[71.541s]   586 |         sl_result startScan(bool force, bool useTypicalScan, [01;35m[Ksl_u32 options = 0[m[K, LidarScanMode* outUsedScanMode = nullptr)
+[71.541s]       |                                                              [01;35m[K~~~~~~~^~~~~~~~~~~[m[K
+[71.556s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sl_lidar_driver.cpp:[m[K In member function ‘[01m[Kvirtual sl_result sl::SlamtecLidarDriver::stop(sl_u32)[m[K’:
+[71.557s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sl_lidar_driver.cpp:763:31:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ktimeout[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[71.558s]   763 |         sl_result stop([01;35m[Ksl_u32 timeout = DEFAULT_TIMEOUT[m[K)
+[71.559s]       |                        [01;35m[K~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[71.573s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sl_lidar_driver.cpp:[m[K In member function ‘[01m[Kvirtual sl_result sl::SlamtecLidarDriver::getFrequency(const sl::LidarScanMode&, const sl_lidar_response_measurement_node_hq_t*, size_t, float&)[m[K’:
+[71.574s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sl_lidar_driver.cpp:880:110:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Knodes[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[71.575s]   880 |         sl_result getFrequency(const LidarScanMode& scanMode, [01;35m[Kconst sl_lidar_response_measurement_node_hq_t* nodes[m[K, size_t count, float& frequency)
+[71.575s]       |                                                               [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~[m[K
+[71.595s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sl_lidar_driver.cpp:[m[K In member function ‘[01m[Kvirtual sl_result sl::SlamtecLidarDriver::getMotorInfo(sl::LidarMotorInfo&, sl_u32)[m[K’:
+[71.596s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sl_lidar_driver.cpp:1023:66:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KtimeoutInMs[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[71.597s]  1023 |         sl_result getMotorInfo(LidarMotorInfo &motorInfo, [01;35m[Ksl_u32 timeoutInMs[m[K)
+[71.598s]       |                                                           [01;35m[K~~~~~~~^~~~~~~~~~~[m[K
+[71.619s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sl_lidar_driver.cpp:[m[K In member function ‘[01m[Ku_result sl::SlamtecLidarDriver::getScanModeCount(sl_u16&, sl_u32)[m[K’:
+[71.620s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sl_lidar_driver.cpp:1199:61:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KtimeoutInMs[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[71.621s]  1199 |         u_result getScanModeCount(sl_u16& modeCount, [01;35m[Ksl_u32 timeoutInMs = DEFAULT_TIMEOUT[m[K)
+[71.622s]       |                                                      [01;35m[K~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[71.793s] [ 94%] [32mBuilding CXX object CMakeFiles/rplidar_composition.dir/sdk/src/sl_tcp_channel.cpp.o[0m
+[72.020s] /home/tne/ros2_ws/src/rplidar_ros/sdk/src/sl_lidar_driver.cpp: In instantiation of ‘[01m[Kvoid sl::RawSampleNodeHolder<T>::pushNode(_u64, const T*) [with T = sl_lidar_response_measurement_node_hq_t; _u64 = long unsigned int][m[K’:
+[72.021s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sl_lidar_driver.cpp:1648:42:[m[K   required from here
+[72.021s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sl_lidar_driver.cpp:202:28:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ktimestamp_uS[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[72.022s]   202 |         void pushNode([01;35m[K_u64 timestamp_uS[m[K, const T* node)
+[72.023s]       |                       [01;35m[K~~~~~^~~~~~~~~~~~[m[K
+[72.312s] In file included from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/sl_lidar_cmd.h:41[m[K,
+[72.313s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/sl_lidar_driver.h:54[m[K,
+[72.314s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sl_serial_channel.cpp:33[m[K:
+[72.319s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/sl_lidar_protocol.h:66:16:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kdata[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[72.320s]    66 |     sl_u8 data[[01;35m[K0[m[K];
+[72.321s]       |                [01;35m[K^[m[K
+[72.321s] In file included from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/sl_lidar_driver.h:54[m[K,
+[72.322s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sl_serial_channel.cpp:33[m[K:
+[72.323s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/sl_lidar_cmd.h:324:20:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kpayload[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[72.323s]   324 |     sl_u8  payload[[01;35m[K0[m[K];
+[72.324s]       |                    [01;35m[K^[m[K
+[72.754s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sl_lidar_driver.cpp:[m[K At global scope:
+[72.756s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sl_lidar_driver.cpp:83:17:[m[K [01;35m[Kwarning: [m[K‘[01m[Kvoid sl::convert(const sl_lidar_response_measurement_node_hq_t&, sl_lidar_response_measurement_node_t&)[m[K’ defined but not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-function-Wunused-function]8;;[m[K]
+[72.758s]    83 |     static void [01;35m[Kconvert[m[K(const sl_lidar_response_measurement_node_hq_t& from, sl_lidar_response_measurement_node_t& to)
+[72.759s]       |                 [01;35m[K^~~~~~~[m[K
+[72.761s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sl_lidar_driver.cpp:75:17:[m[K [01;35m[Kwarning: [m[K‘[01m[Kvoid sl::convert(const sl_lidar_response_measurement_node_t&, sl_lidar_response_measurement_node_hq_t&)[m[K’ defined but not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-function-Wunused-function]8;;[m[K]
+[72.762s]    75 |     static void [01;35m[Kconvert[m[K(const sl_lidar_response_measurement_node_t& from, sl_lidar_response_measurement_node_hq_t& to)
+[72.763s]       |                 [01;35m[K^~~~~~~[m[K
+[72.766s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sl_lidar_driver.cpp:70:17:[m[K [01;35m[Kwarning: [m[K‘[01m[Kvoid sl::printDeprecationWarn(const char*, const char*)[m[K’ defined but not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-function-Wunused-function]8;;[m[K]
+[72.767s]    70 |     static void [01;35m[KprintDeprecationWarn[m[K(const char* fn, const char* replacement)
+[72.772s] [ 97%] [32mBuilding CXX object CMakeFiles/rplidar_composition.dir/sdk/src/sl_udp_channel.cpp.o[0m
+[72.773s]       |                 [01;35m[K^~~~~~~~~~~~~~~~~~~~[m[K
+[72.831s] [ 97%] Built target rplidar_node
+[73.576s] In file included from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/sl_lidar_cmd.h:41[m[K,
+[73.577s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/sl_lidar_driver.h:54[m[K,
+[73.578s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sl_tcp_channel.cpp:33[m[K:
+[73.579s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/sl_lidar_protocol.h:66:16:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kdata[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[73.580s]    66 |     sl_u8 data[[01;35m[K0[m[K];
+[73.580s]       |                [01;35m[K^[m[K
+[73.582s] In file included from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/sl_lidar_driver.h:54[m[K,
+[73.582s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sl_tcp_channel.cpp:33[m[K:
+[73.583s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/sl_lidar_cmd.h:324:20:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kpayload[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[73.584s]   324 |     sl_u8  payload[[01;35m[K0[m[K];
+[73.586s]       |                    [01;35m[K^[m[K
+[73.603s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sl_tcp_channel.cpp:[m[K In member function ‘[01m[Kvoid sl::TcpChannel::setStatus(_u32)[m[K’:
+[73.604s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sl_tcp_channel.cpp:109:29:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kflag[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[73.605s]   109 |         void setStatus([01;35m[K_u32 flag[m[K){}
+[73.606s]       |                        [01;35m[K~~~~~^~~~[m[K
+[74.327s] In file included from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/sl_lidar_cmd.h:41[m[K,
+[74.328s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/sl_lidar_driver.h:54[m[K,
+[74.329s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sl_udp_channel.cpp:33[m[K:
+[74.330s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/sl_lidar_protocol.h:66:16:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kdata[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[74.330s]    66 |     sl_u8 data[[01;35m[K0[m[K];
+[74.331s]       |                [01;35m[K^[m[K
+[74.331s] In file included from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/sl_lidar_driver.h:54[m[K,
+[74.332s]                  from [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sl_udp_channel.cpp:33[m[K:
+[74.334s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/include/sl_lidar_cmd.h:324:20:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kpayload[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[74.337s]   324 |     sl_u8  payload[[01;35m[K0[m[K];
+[74.337s]       |                    [01;35m[K^[m[K
+[74.353s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sl_udp_channel.cpp:[m[K In member function ‘[01m[Kvoid sl::UdpChannel::setStatus(_u32)[m[K’:
+[74.354s] [01m[K/home/tne/ros2_ws/src/rplidar_ros/sdk/src/sl_udp_channel.cpp:112:29:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kflag[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[74.354s]   112 |         void setStatus([01;35m[K_u32 flag[m[K){}
+[74.355s]       |                        [01;35m[K~~~~~^~~~[m[K
+[74.745s] [100%] [32m[1mLinking CXX executable rplidar_composition[0m
+[76.238s] [100%] Built target rplidar_composition
+[76.284s] Invoked command in '/home/tne/ros2_ws/build/rplidar_ros' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/tne/ros2_ws/build/rplidar_ros -- -j4 -l4
+[76.329s] Invoking command in '/home/tne/ros2_ws/build/rplidar_ros': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/tne/ros2_ws/build/rplidar_ros
+[76.363s] -- Install configuration: ""
+[76.365s] -- Execute custom install script
+[76.369s] -- Symlinking: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/launch/rplidar_a1_launch.py
+[76.402s] -- Symlinking: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/launch/rplidar_a2m12_launch.py
+[76.433s] -- Symlinking: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/launch/rplidar_a2m7_launch.py
+[76.468s] -- Symlinking: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/launch/rplidar_a2m8_launch.py
+[76.499s] -- Symlinking: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/launch/rplidar_a3_launch.py
+[76.531s] -- Symlinking: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/launch/rplidar_c1_launch.py
+[76.565s] -- Symlinking: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/launch/rplidar_s1_launch.py
+[76.598s] -- Symlinking: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/launch/rplidar_s1_tcp_launch.py
+[76.631s] -- Symlinking: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/launch/rplidar_s2_launch.py
+[76.665s] -- Symlinking: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/launch/rplidar_s2e_launch.py
+[76.698s] -- Symlinking: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/launch/rplidar_s3_launch.py
+[76.730s] -- Symlinking: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/launch/rplidar_t1_launch.py
+[76.766s] -- Symlinking: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/launch/view_rplidar_a1_launch.py
+[76.799s] -- Symlinking: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/launch/view_rplidar_a2m12_launch.py
+[76.831s] -- Symlinking: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/launch/view_rplidar_a2m7_launch.py
+[76.868s] -- Symlinking: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/launch/view_rplidar_a2m8_launch.py
+[76.902s] -- Symlinking: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/launch/view_rplidar_a3_launch.py
+[76.934s] -- Symlinking: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/launch/view_rplidar_c1_launch.py
+[76.969s] -- Symlinking: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/launch/view_rplidar_s1_launch.py
+[77.003s] -- Symlinking: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/launch/view_rplidar_s1_tcp_launch.py
+[77.035s] -- Symlinking: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/launch/view_rplidar_s2_launch.py
+[77.070s] -- Symlinking: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/launch/view_rplidar_s2e_launch.py
+[77.103s] -- Symlinking: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/launch/view_rplidar_s3_launch.py
+[77.135s] -- Symlinking: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/launch/view_rplidar_t1_launch.py
+[77.171s] -- Symlinking: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/rviz/rplidar_ros.rviz
+[77.205s] -- Symlinking: /home/tne/ros2_ws/install/rplidar_ros/lib/rplidar_ros/rplidar_node
+[77.239s] -- Symlinking: /home/tne/ros2_ws/install/rplidar_ros/lib/rplidar_ros/rplidar_composition
+[77.274s] -- Symlinking: /home/tne/ros2_ws/install/rplidar_ros/lib/rplidar_ros/rplidar_client
+[77.307s] -- Symlinking: /home/tne/ros2_ws/install/rplidar_ros/share/ament_index/resource_index/package_run_dependencies/rplidar_ros
+[77.341s] -- Symlinking: /home/tne/ros2_ws/install/rplidar_ros/share/ament_index/resource_index/parent_prefix_path/rplidar_ros
+[77.376s] -- Symlinking: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/environment/ament_prefix_path.sh
+[77.408s] -- Symlinking: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/environment/ament_prefix_path.dsv
+[77.442s] -- Symlinking: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/environment/path.sh
+[77.476s] -- Symlinking: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/environment/path.dsv
+[77.510s] -- Symlinking: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/local_setup.bash
+[77.544s] -- Symlinking: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/local_setup.sh
+[77.577s] -- Symlinking: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/local_setup.zsh
+[77.609s] -- Symlinking: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/local_setup.dsv
+[77.642s] -- Symlinking: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/package.dsv
+[77.677s] -- Symlinking: /home/tne/ros2_ws/install/rplidar_ros/share/ament_index/resource_index/packages/rplidar_ros
+[77.710s] -- Symlinking: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/cmake/ament_cmake_export_dependencies-extras.cmake
+[77.757s] -- Symlinking: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/cmake/ament_cmake_export_include_directories-extras.cmake
+[77.793s] -- Symlinking: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/cmake/rplidar_rosConfig.cmake
+[77.826s] -- Symlinking: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/cmake/rplidar_rosConfig-version.cmake
+[77.860s] -- Symlinking: /home/tne/ros2_ws/install/rplidar_ros/share/rplidar_ros/package.xml
+[77.897s] Invoked command in '/home/tne/ros2_ws/build/rplidar_ros' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/tne/ros2_ws/build/rplidar_ros

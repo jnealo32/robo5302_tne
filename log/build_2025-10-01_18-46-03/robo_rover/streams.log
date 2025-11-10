@@ -1,0 +1,42 @@
+[0.107s] Invoking command in '/home/tne/ros2_ws/build/robo_rover': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/tne/ros2_ws/build/robo_rover -- -j4 -l4
+[1.698s] Built target ament_cmake_python_copy_robo_rover
+[1.871s] running egg_info
+[1.893s] writing robo_rover.egg-info/PKG-INFO
+[1.893s] writing dependency_links to robo_rover.egg-info/dependency_links.txt
+[1.894s] writing top-level names to robo_rover.egg-info/top_level.txt
+[1.896s] reading manifest file 'robo_rover.egg-info/SOURCES.txt'
+[1.910s] writing manifest file 'robo_rover.egg-info/SOURCES.txt'
+[2.179s] Built target ament_cmake_python_build_robo_rover_egg
+[2.259s] Invoked command in '/home/tne/ros2_ws/build/robo_rover' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/tne/ros2_ws/build/robo_rover -- -j4 -l4
+[2.310s] Invoking command in '/home/tne/ros2_ws/build/robo_rover': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/tne/ros2_ws/build/robo_rover
+[2.346s] -- Install configuration: ""
+[2.347s] -- Up-to-date: /home/tne/ros2_ws/install/robo_rover/share/robo_rover/environment/pythonpath.sh
+[2.349s] -- Up-to-date: /home/tne/ros2_ws/install/robo_rover/share/robo_rover/environment/pythonpath.dsv
+[2.351s] -- Up-to-date: /home/tne/ros2_ws/install/robo_rover/local/lib/python3.10/dist-packages/robo_rover-1.0.0-py3.10.egg-info
+[2.353s] -- Installing: /home/tne/ros2_ws/install/robo_rover/local/lib/python3.10/dist-packages/robo_rover-1.0.0-py3.10.egg-info/PKG-INFO
+[2.360s] -- Installing: /home/tne/ros2_ws/install/robo_rover/local/lib/python3.10/dist-packages/robo_rover-1.0.0-py3.10.egg-info/top_level.txt
+[2.367s] -- Installing: /home/tne/ros2_ws/install/robo_rover/local/lib/python3.10/dist-packages/robo_rover-1.0.0-py3.10.egg-info/dependency_links.txt
+[2.373s] -- Installing: /home/tne/ros2_ws/install/robo_rover/local/lib/python3.10/dist-packages/robo_rover-1.0.0-py3.10.egg-info/SOURCES.txt
+[2.380s] -- Up-to-date: /home/tne/ros2_ws/install/robo_rover/local/lib/python3.10/dist-packages/robo_rover
+[2.381s] -- Up-to-date: /home/tne/ros2_ws/install/robo_rover/local/lib/python3.10/dist-packages/robo_rover/__init__.py
+[2.387s] -- Up-to-date: /home/tne/ros2_ws/install/robo_rover/local/lib/python3.10/dist-packages/robo_rover/rover_node.py
+[2.707s] Listing '/home/tne/ros2_ws/install/robo_rover/local/lib/python3.10/dist-packages/robo_rover'...
+[2.753s] -- Up-to-date: /home/tne/ros2_ws/install/robo_rover/lib/robo_rover/rover_node
+[2.754s] -- Up-to-date: /home/tne/ros2_ws/install/robo_rover/share/robo_rover/launch
+[2.754s] -- Up-to-date: /home/tne/ros2_ws/install/robo_rover/share/robo_rover/launch/rover_launch.py
+[2.756s] -- Up-to-date: /home/tne/ros2_ws/install/robo_rover/share/ament_index/resource_index/package_run_dependencies/robo_rover
+[2.757s] -- Up-to-date: /home/tne/ros2_ws/install/robo_rover/share/ament_index/resource_index/parent_prefix_path/robo_rover
+[2.757s] -- Up-to-date: /home/tne/ros2_ws/install/robo_rover/share/robo_rover/environment/ament_prefix_path.sh
+[2.766s] -- Up-to-date: /home/tne/ros2_ws/install/robo_rover/share/robo_rover/environment/ament_prefix_path.dsv
+[2.767s] -- Up-to-date: /home/tne/ros2_ws/install/robo_rover/share/robo_rover/environment/path.sh
+[2.768s] -- Up-to-date: /home/tne/ros2_ws/install/robo_rover/share/robo_rover/environment/path.dsv
+[2.769s] -- Up-to-date: /home/tne/ros2_ws/install/robo_rover/share/robo_rover/local_setup.bash
+[2.769s] -- Up-to-date: /home/tne/ros2_ws/install/robo_rover/share/robo_rover/local_setup.sh
+[2.770s] -- Up-to-date: /home/tne/ros2_ws/install/robo_rover/share/robo_rover/local_setup.zsh
+[2.771s] -- Up-to-date: /home/tne/ros2_ws/install/robo_rover/share/robo_rover/local_setup.dsv
+[2.772s] -- Installing: /home/tne/ros2_ws/install/robo_rover/share/robo_rover/package.dsv
+[2.786s] -- Up-to-date: /home/tne/ros2_ws/install/robo_rover/share/ament_index/resource_index/packages/robo_rover
+[2.787s] -- Up-to-date: /home/tne/ros2_ws/install/robo_rover/share/robo_rover/cmake/robo_roverConfig.cmake
+[2.787s] -- Up-to-date: /home/tne/ros2_ws/install/robo_rover/share/robo_rover/cmake/robo_roverConfig-version.cmake
+[2.788s] -- Up-to-date: /home/tne/ros2_ws/install/robo_rover/share/robo_rover/package.xml
+[2.788s] Invoked command in '/home/tne/ros2_ws/build/robo_rover' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/tne/ros2_ws/build/robo_rover

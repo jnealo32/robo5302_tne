@@ -1,0 +1,38 @@
+[6.730s] Invoking command in '/home/tne/ros2_ws/src/lidar_test': PYTHONPATH=/home/tne/ros2_ws/build/lidar_test/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tne/ros2_ws/install/lidar_test/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/lidar_test build --build-base /home/tne/ros2_ws/build/lidar_test/build install --record /home/tne/ros2_ws/build/lidar_test/install.log --single-version-externally-managed install_data
+[8.335s] running egg_info
+[8.338s] creating ../../build/lidar_test/lidar_test.egg-info
+[8.341s] writing ../../build/lidar_test/lidar_test.egg-info/PKG-INFO
+[8.342s] writing dependency_links to ../../build/lidar_test/lidar_test.egg-info/dependency_links.txt
+[8.345s] writing entry points to ../../build/lidar_test/lidar_test.egg-info/entry_points.txt
+[8.346s] writing requirements to ../../build/lidar_test/lidar_test.egg-info/requires.txt
+[8.347s] writing top-level names to ../../build/lidar_test/lidar_test.egg-info/top_level.txt
+[8.348s] writing manifest file '../../build/lidar_test/lidar_test.egg-info/SOURCES.txt'
+[8.370s] reading manifest file '../../build/lidar_test/lidar_test.egg-info/SOURCES.txt'
+[8.377s] adding license file 'LICENSE'
+[8.382s] writing manifest file '../../build/lidar_test/lidar_test.egg-info/SOURCES.txt'
+[8.392s] running build
+[8.394s] running build_py
+[8.396s] creating /home/tne/ros2_ws/build/lidar_test/build
+[8.403s] creating /home/tne/ros2_ws/build/lidar_test/build/lib
+[8.406s] creating /home/tne/ros2_ws/build/lidar_test/build/lib/lidar_test
+[8.428s] copying lidar_test/lidar_test.py -> /home/tne/ros2_ws/build/lidar_test/build/lib/lidar_test
+[8.430s] copying lidar_test/__init__.py -> /home/tne/ros2_ws/build/lidar_test/build/lib/lidar_test
+[8.431s] running install
+[8.432s] running install_lib
+[8.439s] creating /home/tne/ros2_ws/install/lidar_test/lib/python3.10/site-packages/lidar_test
+[8.440s] copying /home/tne/ros2_ws/build/lidar_test/build/lib/lidar_test/lidar_test.py -> /home/tne/ros2_ws/install/lidar_test/lib/python3.10/site-packages/lidar_test
+[8.445s] copying /home/tne/ros2_ws/build/lidar_test/build/lib/lidar_test/__init__.py -> /home/tne/ros2_ws/install/lidar_test/lib/python3.10/site-packages/lidar_test
+[8.452s] byte-compiling /home/tne/ros2_ws/install/lidar_test/lib/python3.10/site-packages/lidar_test/lidar_test.py to lidar_test.cpython-310.pyc
+[8.455s] byte-compiling /home/tne/ros2_ws/install/lidar_test/lib/python3.10/site-packages/lidar_test/__init__.py to __init__.cpython-310.pyc
+[8.457s] running install_data
+[8.463s] creating /home/tne/ros2_ws/install/lidar_test/share/ament_index
+[8.466s] creating /home/tne/ros2_ws/install/lidar_test/share/ament_index/resource_index
+[8.473s] creating /home/tne/ros2_ws/install/lidar_test/share/ament_index/resource_index/packages
+[8.474s] copying resource/lidar_test -> /home/tne/ros2_ws/install/lidar_test/share/ament_index/resource_index/packages
+[8.475s] copying package.xml -> /home/tne/ros2_ws/install/lidar_test/share/lidar_test
+[8.476s] running install_egg_info
+[8.482s] Copying ../../build/lidar_test/lidar_test.egg-info to /home/tne/ros2_ws/install/lidar_test/lib/python3.10/site-packages/lidar_test-0.0.0-py3.10.egg-info
+[8.483s] running install_scripts
+[8.511s] Installing lidar_test script to /home/tne/ros2_ws/install/lidar_test/lib/lidar_test
+[8.513s] writing list of installed files to '/home/tne/ros2_ws/build/lidar_test/install.log'
+[8.701s] Invoked command in '/home/tne/ros2_ws/src/lidar_test' returned '0': PYTHONPATH=/home/tne/ros2_ws/build/lidar_test/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tne/ros2_ws/install/lidar_test/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/lidar_test build --build-base /home/tne/ros2_ws/build/lidar_test/build install --record /home/tne/ros2_ws/build/lidar_test/install.log --single-version-externally-managed install_data

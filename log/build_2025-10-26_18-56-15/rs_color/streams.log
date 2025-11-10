@@ -1,0 +1,25 @@
+[3.068s] Invoking command in '/home/tne/ros2_ws/src/rs_color': PYTHONPATH=/home/tne/ros2_ws/build/rs_color/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tne/ros2_ws/install/rs_color/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/rs_color build --build-base /home/tne/ros2_ws/build/rs_color/build install --record /home/tne/ros2_ws/build/rs_color/install.log --single-version-externally-managed install_data
+[4.312s] running egg_info
+[4.314s] writing ../../build/rs_color/rs_color.egg-info/PKG-INFO
+[4.316s] writing dependency_links to ../../build/rs_color/rs_color.egg-info/dependency_links.txt
+[4.317s] writing entry points to ../../build/rs_color/rs_color.egg-info/entry_points.txt
+[4.318s] writing requirements to ../../build/rs_color/rs_color.egg-info/requires.txt
+[4.319s] writing top-level names to ../../build/rs_color/rs_color.egg-info/top_level.txt
+[4.327s] reading manifest file '../../build/rs_color/rs_color.egg-info/SOURCES.txt'
+[4.329s] adding license file 'LICENSE'
+[4.332s] writing manifest file '../../build/rs_color/rs_color.egg-info/SOURCES.txt'
+[4.333s] running build
+[4.334s] running build_py
+[4.335s] copying rs_color/rs_color_tracking_node.py -> /home/tne/ros2_ws/build/rs_color/build/lib/rs_color
+[4.336s] running install
+[4.337s] running install_lib
+[4.340s] copying /home/tne/ros2_ws/build/rs_color/build/lib/rs_color/rs_color_tracking_node.py -> /home/tne/ros2_ws/install/rs_color/lib/python3.10/site-packages/rs_color
+[4.343s] byte-compiling /home/tne/ros2_ws/install/rs_color/lib/python3.10/site-packages/rs_color/rs_color_tracking_node.py to rs_color_tracking_node.cpython-310.pyc
+[4.349s] running install_data
+[4.350s] running install_egg_info
+[4.361s] removing '/home/tne/ros2_ws/install/rs_color/lib/python3.10/site-packages/rs_color-0.0.0-py3.10.egg-info' (and everything under it)
+[4.363s] Copying ../../build/rs_color/rs_color.egg-info to /home/tne/ros2_ws/install/rs_color/lib/python3.10/site-packages/rs_color-0.0.0-py3.10.egg-info
+[4.369s] running install_scripts
+[4.450s] Installing rs_color_tracker script to /home/tne/ros2_ws/install/rs_color/lib/rs_color
+[4.452s] writing list of installed files to '/home/tne/ros2_ws/build/rs_color/install.log'
+[4.577s] Invoked command in '/home/tne/ros2_ws/src/rs_color' returned '0': PYTHONPATH=/home/tne/ros2_ws/build/rs_color/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tne/ros2_ws/install/rs_color/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/rs_color build --build-base /home/tne/ros2_ws/build/rs_color/build install --record /home/tne/ros2_ws/build/rs_color/install.log --single-version-externally-managed install_data

@@ -1,0 +1,34 @@
+[4.625s] Invoking command in '/home/tne/ros2_ws/src/rover_controller': PYTHONPATH=/home/tne/ros2_ws/build/rover_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tne/ros2_ws/install/rover_controller/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/rover_controller build --build-base /home/tne/ros2_ws/build/rover_controller/build install --record /home/tne/ros2_ws/build/rover_controller/install.log --single-version-externally-managed install_data
+[6.317s] running egg_info
+[6.320s] creating ../../build/rover_controller/rover_controller.egg-info
+[6.321s] writing ../../build/rover_controller/rover_controller.egg-info/PKG-INFO
+[6.324s] writing dependency_links to ../../build/rover_controller/rover_controller.egg-info/dependency_links.txt
+[6.325s] writing entry points to ../../build/rover_controller/rover_controller.egg-info/entry_points.txt
+[6.325s] writing requirements to ../../build/rover_controller/rover_controller.egg-info/requires.txt
+[6.326s] writing top-level names to ../../build/rover_controller/rover_controller.egg-info/top_level.txt
+[6.327s] writing manifest file '../../build/rover_controller/rover_controller.egg-info/SOURCES.txt'
+[6.336s] reading manifest file '../../build/rover_controller/rover_controller.egg-info/SOURCES.txt'
+[6.342s] writing manifest file '../../build/rover_controller/rover_controller.egg-info/SOURCES.txt'
+[6.344s] running build
+[6.345s] running build_py
+[6.346s] creating /home/tne/ros2_ws/build/rover_controller/build
+[6.347s] creating /home/tne/ros2_ws/build/rover_controller/build/lib
+[6.347s] creating /home/tne/ros2_ws/build/rover_controller/build/lib/rover_controller
+[6.348s] copying rover_controller/__init__.py -> /home/tne/ros2_ws/build/rover_controller/build/lib/rover_controller
+[6.348s] running install
+[6.349s] running install_lib
+[6.355s] creating /home/tne/ros2_ws/install/rover_controller/lib/python3.10/site-packages/rover_controller
+[6.356s] copying /home/tne/ros2_ws/build/rover_controller/build/lib/rover_controller/__init__.py -> /home/tne/ros2_ws/install/rover_controller/lib/python3.10/site-packages/rover_controller
+[6.357s] byte-compiling /home/tne/ros2_ws/install/rover_controller/lib/python3.10/site-packages/rover_controller/__init__.py to __init__.cpython-310.pyc
+[6.358s] running install_data
+[6.358s] creating /home/tne/ros2_ws/install/rover_controller/share/ament_index
+[6.359s] creating /home/tne/ros2_ws/install/rover_controller/share/ament_index/resource_index
+[6.366s] creating /home/tne/ros2_ws/install/rover_controller/share/ament_index/resource_index/packages
+[6.369s] copying resource/rover_controller -> /home/tne/ros2_ws/install/rover_controller/share/ament_index/resource_index/packages
+[6.369s] copying package.xml -> /home/tne/ros2_ws/install/rover_controller/share/rover_controller
+[6.370s] running install_egg_info
+[6.371s] Copying ../../build/rover_controller/rover_controller.egg-info to /home/tne/ros2_ws/install/rover_controller/lib/python3.10/site-packages/rover_controller-0.0.0-py3.10.egg-info
+[6.376s] running install_scripts
+[6.496s] Installing robo_teleop script to /home/tne/ros2_ws/install/rover_controller/lib/rover_controller
+[6.499s] writing list of installed files to '/home/tne/ros2_ws/build/rover_controller/install.log'
+[6.707s] Invoked command in '/home/tne/ros2_ws/src/rover_controller' returned '0': PYTHONPATH=/home/tne/ros2_ws/build/rover_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tne/ros2_ws/install/rover_controller/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/rover_controller build --build-base /home/tne/ros2_ws/build/rover_controller/build install --record /home/tne/ros2_ws/build/rover_controller/install.log --single-version-externally-managed install_data

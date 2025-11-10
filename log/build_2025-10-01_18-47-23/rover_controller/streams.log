@@ -1,0 +1,21 @@
+[4.116s] Invoking command in '/home/tne/ros2_ws/src/rover_controller': PYTHONPATH=/home/tne/ros2_ws/build/rover_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tne/ros2_ws/install/rover_controller/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/rover_controller build --build-base /home/tne/ros2_ws/build/rover_controller/build install --record /home/tne/ros2_ws/build/rover_controller/install.log --single-version-externally-managed install_data
+[5.326s] running egg_info
+[5.329s] writing ../../build/rover_controller/rover_controller.egg-info/PKG-INFO
+[5.330s] writing dependency_links to ../../build/rover_controller/rover_controller.egg-info/dependency_links.txt
+[5.331s] writing entry points to ../../build/rover_controller/rover_controller.egg-info/entry_points.txt
+[5.332s] writing requirements to ../../build/rover_controller/rover_controller.egg-info/requires.txt
+[5.333s] writing top-level names to ../../build/rover_controller/rover_controller.egg-info/top_level.txt
+[5.341s] reading manifest file '../../build/rover_controller/rover_controller.egg-info/SOURCES.txt'
+[5.346s] writing manifest file '../../build/rover_controller/rover_controller.egg-info/SOURCES.txt'
+[5.347s] running build
+[5.347s] running build_py
+[5.348s] running install
+[5.350s] running install_lib
+[5.355s] running install_data
+[5.356s] running install_egg_info
+[5.364s] removing '/home/tne/ros2_ws/install/rover_controller/lib/python3.10/site-packages/rover_controller-0.0.0-py3.10.egg-info' (and everything under it)
+[5.366s] Copying ../../build/rover_controller/rover_controller.egg-info to /home/tne/ros2_ws/install/rover_controller/lib/python3.10/site-packages/rover_controller-0.0.0-py3.10.egg-info
+[5.373s] running install_scripts
+[5.459s] Installing robo_teleop script to /home/tne/ros2_ws/install/rover_controller/lib/rover_controller
+[5.461s] writing list of installed files to '/home/tne/ros2_ws/build/rover_controller/install.log'
+[5.614s] Invoked command in '/home/tne/ros2_ws/src/rover_controller' returned '0': PYTHONPATH=/home/tne/ros2_ws/build/rover_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tne/ros2_ws/install/rover_controller/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/rover_controller build --build-base /home/tne/ros2_ws/build/rover_controller/build install --record /home/tne/ros2_ws/build/rover_controller/install.log --single-version-externally-managed install_data

@@ -1,0 +1,35 @@
+running egg_info
+creating ../../build/lidar_stop/lidar_stop.egg-info
+writing ../../build/lidar_stop/lidar_stop.egg-info/PKG-INFO
+writing dependency_links to ../../build/lidar_stop/lidar_stop.egg-info/dependency_links.txt
+writing entry points to ../../build/lidar_stop/lidar_stop.egg-info/entry_points.txt
+writing requirements to ../../build/lidar_stop/lidar_stop.egg-info/requires.txt
+writing top-level names to ../../build/lidar_stop/lidar_stop.egg-info/top_level.txt
+writing manifest file '../../build/lidar_stop/lidar_stop.egg-info/SOURCES.txt'
+reading manifest file '../../build/lidar_stop/lidar_stop.egg-info/SOURCES.txt'
+writing manifest file '../../build/lidar_stop/lidar_stop.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/tne/ros2_ws/build/lidar_stop/build
+creating /home/tne/ros2_ws/build/lidar_stop/build/lib
+creating /home/tne/ros2_ws/build/lidar_stop/build/lib/lidar_stop
+copying lidar_stop/lidar_safety_controller.py -> /home/tne/ros2_ws/build/lidar_stop/build/lib/lidar_stop
+copying lidar_stop/__init__.py -> /home/tne/ros2_ws/build/lidar_stop/build/lib/lidar_stop
+running install
+running install_lib
+creating /home/tne/ros2_ws/install/lidar_stop/lib/python3.10/site-packages/lidar_stop
+copying /home/tne/ros2_ws/build/lidar_stop/build/lib/lidar_stop/lidar_safety_controller.py -> /home/tne/ros2_ws/install/lidar_stop/lib/python3.10/site-packages/lidar_stop
+copying /home/tne/ros2_ws/build/lidar_stop/build/lib/lidar_stop/__init__.py -> /home/tne/ros2_ws/install/lidar_stop/lib/python3.10/site-packages/lidar_stop
+byte-compiling /home/tne/ros2_ws/install/lidar_stop/lib/python3.10/site-packages/lidar_stop/lidar_safety_controller.py to lidar_safety_controller.cpython-310.pyc
+byte-compiling /home/tne/ros2_ws/install/lidar_stop/lib/python3.10/site-packages/lidar_stop/__init__.py to __init__.cpython-310.pyc
+running install_data
+creating /home/tne/ros2_ws/install/lidar_stop/share/ament_index
+creating /home/tne/ros2_ws/install/lidar_stop/share/ament_index/resource_index
+creating /home/tne/ros2_ws/install/lidar_stop/share/ament_index/resource_index/packages
+copying resource/lidar_stop -> /home/tne/ros2_ws/install/lidar_stop/share/ament_index/resource_index/packages
+copying package.xml -> /home/tne/ros2_ws/install/lidar_stop/share/lidar_stop
+running install_egg_info
+Copying ../../build/lidar_stop/lidar_stop.egg-info to /home/tne/ros2_ws/install/lidar_stop/lib/python3.10/site-packages/lidar_stop-0.0.0-py3.10.egg-info
+running install_scripts
+Installing lidar_safety_controller script to /home/tne/ros2_ws/install/lidar_stop/lib/lidar_stop
+writing list of installed files to '/home/tne/ros2_ws/build/lidar_stop/install.log'

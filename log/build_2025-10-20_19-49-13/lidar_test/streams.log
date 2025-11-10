@@ -1,0 +1,22 @@
+[6.130s] Invoking command in '/home/tne/ros2_ws/src/lidar_test': PYTHONPATH=/home/tne/ros2_ws/build/lidar_test/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tne/ros2_ws/install/lidar_test/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/lidar_test build --build-base /home/tne/ros2_ws/build/lidar_test/build install --record /home/tne/ros2_ws/build/lidar_test/install.log --single-version-externally-managed install_data
+[7.600s] running egg_info
+[7.605s] writing ../../build/lidar_test/lidar_test.egg-info/PKG-INFO
+[7.609s] writing dependency_links to ../../build/lidar_test/lidar_test.egg-info/dependency_links.txt
+[7.612s] writing entry points to ../../build/lidar_test/lidar_test.egg-info/entry_points.txt
+[7.615s] writing requirements to ../../build/lidar_test/lidar_test.egg-info/requires.txt
+[7.617s] writing top-level names to ../../build/lidar_test/lidar_test.egg-info/top_level.txt
+[7.620s] reading manifest file '../../build/lidar_test/lidar_test.egg-info/SOURCES.txt'
+[7.623s] adding license file 'LICENSE'
+[7.630s] writing manifest file '../../build/lidar_test/lidar_test.egg-info/SOURCES.txt'
+[7.633s] running build
+[7.638s] running build_py
+[7.642s] running install
+[7.647s] running install_lib
+[7.663s] running install_data
+[7.668s] running install_egg_info
+[7.676s] removing '/home/tne/ros2_ws/install/lidar_test/lib/python3.10/site-packages/lidar_test-0.0.0-py3.10.egg-info' (and everything under it)
+[7.684s] Copying ../../build/lidar_test/lidar_test.egg-info to /home/tne/ros2_ws/install/lidar_test/lib/python3.10/site-packages/lidar_test-0.0.0-py3.10.egg-info
+[7.692s] running install_scripts
+[7.827s] Installing lidar_test script to /home/tne/ros2_ws/install/lidar_test/lib/lidar_test
+[7.831s] writing list of installed files to '/home/tne/ros2_ws/build/lidar_test/install.log'
+[7.978s] Invoked command in '/home/tne/ros2_ws/src/lidar_test' returned '0': PYTHONPATH=/home/tne/ros2_ws/build/lidar_test/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tne/ros2_ws/install/lidar_test/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/lidar_test build --build-base /home/tne/ros2_ws/build/lidar_test/build install --record /home/tne/ros2_ws/build/lidar_test/install.log --single-version-externally-managed install_data
